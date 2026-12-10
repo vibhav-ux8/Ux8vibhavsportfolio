@@ -8,6 +8,7 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import CaseStudy from "./pages/CaseStudy";
 import BlogPost from "./pages/BlogPost";
+import Teaching from "./pages/Teaching";
 
 const NotFound = () => (
   <div className="min-h-screen flex items-center justify-center">
@@ -41,6 +42,10 @@ export const router = createBrowserRouter([
   {
     path: "/about",
     element: <About />,
+  },
+  {
+    path: "/teaching",
+    element: <Teaching />,
   },
   {
     path: "/contact",

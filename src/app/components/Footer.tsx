@@ -62,7 +62,7 @@ export function Footer() {
             <div>
               <h3 className="font-medium mb-3">Vibhav Kamat</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Principal Product Designer specializing in AI, enterprise systems, and public-sector digital infrastructure.
+                Designer and design educator. Interaction, systems, spatial and material design, from screen to site.
               </p>
             </div>
 

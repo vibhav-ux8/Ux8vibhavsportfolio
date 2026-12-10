@@ -136,7 +136,10 @@ export default function Home() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    console.log("Form submitted:", formData);
+    // The form has no backend: open the visitor's email app with the message filled in.
+    const subject = encodeURIComponent(`Message from ${formData.name} via ux8.in`);
+    const body = encodeURIComponent(`${formData.message}\n\n${formData.name}\n${formData.email}`);
+    window.location.href = `mailto:vibhav.ux8@gmail.com?subject=${subject}&body=${body}`;
     setSubmitted(true);
     setTimeout(() => {
       setSubmitted(false);
@@ -501,11 +504,11 @@ export default function Home() {
 
                 <div className="grid grid-cols-1 md:grid-cols-5 gap-8 lg:gap-4">
                   {[
-                    { number: "01", title: "Understand Context", desc: "Deep user insights and stakeholder alignment through contextual inquiry" },
-                    { number: "02", title: "Ideate Solutions", desc: "Collaborative exploration of solutions through co-design workshops" },
-                    { number: "03", title: "Build Prototype", desc: "Rapid prototyping with real users ensuring product-market fit" },
-                    { number: "04", title: "Observe User Behavior", desc: "Testing and validation with data-driven insights and user feedback" },
-                    { number: "05", title: "Refine Product", desc: "Scalable systems with measurable impact and continuous iteration" }
+                    { number: "01", title: "Go to the Ground", desc: "Field research with the people who will live with the design, whether analysts, masons or children" },
+                    { number: "02", title: "Frame the Problem", desc: "Turn what was seen into a clear brief, with constraints named early" },
+                    { number: "03", title: "Prototype Early", desc: "Paper, Figma, plywood or a model cottage: something people can touch in the first week" },
+                    { number: "04", title: "Critique Openly", desc: "Start from intent, sort feedback by type, ask for evidence, record decisions" },
+                    { number: "05", title: "Test and Refine", desc: "Put it in front of real people, then change it" }
                   ].map((step, index) => (
                     <motion.div
                       key={step.number}

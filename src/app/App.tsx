@@ -8,6 +8,7 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import CaseStudy from "./pages/CaseStudy";
 import BlogPost from "./pages/BlogPost";
+import Teaching from "./pages/Teaching";
 import AdminLogin from "./pages/AdminLogin";
 import AddProject from "./pages/AddProject";
 import EditProject from "./pages/EditProject";
@@ -47,6 +48,7 @@ export default function App() {
             <Route path="/work" element={<Work />} />
             <Route path="/blog" element={<Blog />} />
             <Route path="/about" element={<About />} />
+            <Route path="/teaching" element={<Teaching />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/work/:id" element={<CaseStudy />} />
             <Route path="/blog/:slug" element={<BlogPost />} />

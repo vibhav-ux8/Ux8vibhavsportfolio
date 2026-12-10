@@ -35,7 +35,10 @@ export default function Contact() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    console.log("Form submitted:", formData);
+    // The form has no backend: open the visitor's email app with the message filled in.
+    const subject = encodeURIComponent(formData.subject || `Message from ${formData.name} via ux8.in`);
+    const body = encodeURIComponent(`${formData.message}\n\n${formData.name}\n${formData.email}`);
+    window.location.href = `mailto:vibhav.ux8@gmail.com?subject=${subject}&body=${body}`;
     setSubmitted(true);
     setTimeout(() => {
       setSubmitted(false);

@@ -1,6 +1,6 @@
 import { Link, useLocation } from "react-router";
 import { Menu, X, Moon, Sun } from "lucide-react";
-import { House, UserCircle, Briefcase, PenNib, EnvelopeSimple } from "@phosphor-icons/react";
+import { House, UserCircle, Briefcase, PenNib, EnvelopeSimple, GraduationCap } from "@phosphor-icons/react";
 import { useState, useEffect } from "react";
 import logoImage from "figma:asset/d817f10c5a8dcea24cbac0c933d18bd131f71370.png";
 import { useTheme } from "../contexts/ThemeContext";
@@ -18,6 +18,7 @@ export function Navigation() {
   const links = [
     { path: "/", label: "Home", Icon: House },
     { path: "/about", label: "About", Icon: UserCircle },
+    { path: "/teaching", label: "Teaching", Icon: GraduationCap },
     { path: "/work", label: "Work", Icon: Briefcase },
     { path: "/blog", label: "Blog", Icon: PenNib },
     { path: "/contact", label: "Contact", Icon: EnvelopeSimple },

@@ -51,7 +51,7 @@ export default function BlogPost() {
 
     // Cleanup: reset title on unmount
     return () => {
-      document.title = "Vibhav Kamat | Principal Product Designer";
+      document.title = "Vibhav Kamat | Designer and Design Educator";
     };
   }, [post]);
 
@@ -365,8 +365,8 @@ export default function BlogPost() {
                 Written by Vibhav Kamat
               </h3>
               <p className="text-muted-foreground mb-6">
-                Principal Product Designer specializing in AI platforms,
-                enterprise systems, and public-sector digital services.
+                Designer and design educator, building the Svadharma Design
+                Programme at Kuteeram.
               </p>
               <Link
                 to="/contact"
