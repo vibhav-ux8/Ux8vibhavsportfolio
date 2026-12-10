@@ -144,14 +144,6 @@ export default function Blog() {
       timeline[year].add(month);
     });
     
-    // Add all months from January to March for 2026
-    if (!timeline['2026']) {
-      timeline['2026'] = new Set();
-    }
-    timeline['2026'].add('January');
-    timeline['2026'].add('February');
-    timeline['2026'].add('March');
-    
     // Convert to sorted array structure
     return Object.keys(timeline)
       .sort((a, b) => parseInt(b) - parseInt(a))
