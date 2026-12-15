@@ -6,10 +6,12 @@ import { Footer } from "../components/Footer";
 import { ShareButton } from "../components/ShareButton";
 import { ArrowLeft, Calendar, Clock } from "lucide-react";
 import { motion } from "motion/react";
+import { useCMS } from "../contexts/CMSContext";
 
 export default function BlogPost() {
   const { slug } = useParams();
-  const blogPosts = getMergedBlogPosts();
+  const { store, loading } = useCMS();
+  const blogPosts = getMergedBlogPosts(store);
   const post = blogPosts.find((p) => p.slug === slug);
 
   // Set Open Graph meta tags for social media sharing
@@ -52,6 +54,11 @@ export default function BlogPost() {
       document.title = "Vibhav Kamat | Principal Product Designer";
     };
   }, [post]);
+
+  // Wait for CMS posts to load before deciding the post doesn't exist
+  if (loading) {
+    return null;
+  }
 
   if (!post) {
     return (
