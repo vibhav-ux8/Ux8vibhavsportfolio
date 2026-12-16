@@ -92,7 +92,7 @@ export default function Blog() {
       setPageTitle(store['blogPageTitle'] ?? DEFAULT_BLOG_TITLE);
       setPageDescription(store['blogPageDescription'] ?? DEFAULT_BLOG_DESC);
     }
-  }, [loading]);
+  }, [loading, store]);
 
   const handleUpdate = useCallback(() => {
     const mergedPosts = getMergedBlogPosts(store);
