@@ -82,8 +82,16 @@ export default function EditBlogPost() {
   };
 
   const handlePublish = async () => {
-    await handleSave(false);
-    alert("Blog post published successfully!");
+    let posts: BlogPost[] = store['cmsBlogPosts'] ?? [];
+    const publishedPost = { ...postData, published: true };
+    const existingIndex = posts.findIndex((p) => p.slug === postData.slug);
+    if (existingIndex >= 0) {
+      posts = posts.map((p, i) => (i === existingIndex ? publishedPost : p));
+    } else {
+      posts = [...posts, publishedPost];
+    }
+    await setStore('cmsBlogPosts', posts);
+    navigate('/blog');
   };
 
   const scrollToTop = () => {
