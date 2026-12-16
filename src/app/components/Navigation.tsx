@@ -1,16 +1,62 @@
 import { Link, useLocation } from "react-router";
-import { Menu, X, Moon, Sun } from "lucide-react";
+import { Menu, X, Moon, Sun, ChevronDown, KeyRound, LogOut, Eye } from "lucide-react";
 import { House, UserCircle, Briefcase, PenNib, EnvelopeSimple } from "@phosphor-icons/react";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import logoImage from "figma:asset/d817f10c5a8dcea24cbac0c933d18bd131f71370.png";
 import { useAdminView } from "../contexts/AdminViewContext";
 import { useTheme } from "../contexts/ThemeContext";
+import { supabase } from "../lib/supabase";
 
 export function Navigation() {
   const location = useLocation();
   const [isOpen, setIsOpen] = useState(false);
+  const [adminMenuOpen, setAdminMenuOpen] = useState(false);
+  const [showPasswordModal, setShowPasswordModal] = useState(false);
+  const [newPassword, setNewPassword] = useState("");
+  const [confirmPassword, setConfirmPassword] = useState("");
+  const [passwordMsg, setPasswordMsg] = useState<{ type: "success" | "error"; text: string } | null>(null);
+  const [passwordLoading, setPasswordLoading] = useState(false);
+  const adminMenuRef = useRef<HTMLDivElement>(null);
   const { isAdminView, isLoggedIn, toggleAdminView } = useAdminView();
   const { theme, toggleTheme } = useTheme();
+
+  useEffect(() => {
+    function handleClickOutside(e: MouseEvent) {
+      if (adminMenuRef.current && !adminMenuRef.current.contains(e.target as Node)) {
+        setAdminMenuOpen(false);
+      }
+    }
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => document.removeEventListener("mousedown", handleClickOutside);
+  }, []);
+
+  const handleUpdatePassword = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (newPassword !== confirmPassword) {
+      setPasswordMsg({ type: "error", text: "Passwords don't match." });
+      return;
+    }
+    if (newPassword.length < 6) {
+      setPasswordMsg({ type: "error", text: "Password must be at least 6 characters." });
+      return;
+    }
+    setPasswordLoading(true);
+    const { error } = await supabase.auth.updateUser({ password: newPassword });
+    setPasswordLoading(false);
+    if (error) {
+      setPasswordMsg({ type: "error", text: error.message });
+    } else {
+      setPasswordMsg({ type: "success", text: "Password updated successfully!" });
+      setNewPassword("");
+      setConfirmPassword("");
+      setTimeout(() => { setShowPasswordModal(false); setPasswordMsg(null); }, 1500);
+    }
+  };
+
+  const handleSignOut = async () => {
+    await supabase.auth.signOut();
+    setAdminMenuOpen(false);
+  };
 
   // Scroll to top on route change
   useEffect(() => {
@@ -28,6 +74,7 @@ export function Navigation() {
   const isActive = (path: string) => location.pathname === path;
 
   return (
+    <>
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         <div className="flex items-center justify-between h-20">
@@ -67,19 +114,48 @@ export function Navigation() {
               </Link>
             ))}
 
-            {/* Admin/Preview toggle when logged in */}
+            {/* Admin dropdown when logged in */}
             {isLoggedIn && (
-              <button
-                onClick={toggleAdminView}
-                className={`text-xs font-medium rounded-full px-3 py-1 border transition-colors duration-300 ${
-                  isAdminView
-                    ? "text-primary border-primary/30 hover:bg-primary/10"
-                    : "text-muted-foreground border-border hover:text-foreground"
-                }`}
-                title={isAdminView ? "Switch to public view" : "Switch to admin view"}
-              >
-                {isAdminView ? "Admin" : "Preview"}
-              </button>
+              <div className="relative" ref={adminMenuRef}>
+                <button
+                  onClick={() => setAdminMenuOpen(o => !o)}
+                  className={`flex items-center gap-1 text-xs font-medium rounded-full px-3 py-1 border transition-colors duration-300 ${
+                    isAdminView
+                      ? "text-primary border-primary/30 hover:bg-primary/10"
+                      : "text-muted-foreground border-border hover:text-foreground"
+                  }`}
+                >
+                  {isAdminView ? "Admin" : "Preview"}
+                  <ChevronDown className="w-3 h-3" />
+                </button>
+
+                {adminMenuOpen && (
+                  <div className="absolute right-0 top-full mt-2 w-48 bg-background border border-border rounded-lg shadow-lg py-1 z-50">
+                    <button
+                      onClick={() => { toggleAdminView(); setAdminMenuOpen(false); }}
+                      className="w-full flex items-center gap-2 px-4 py-2 text-sm text-left hover:bg-muted transition-colors"
+                    >
+                      <Eye className="w-4 h-4 text-muted-foreground" />
+                      {isAdminView ? "Switch to Preview" : "Switch to Admin"}
+                    </button>
+                    <button
+                      onClick={() => { setShowPasswordModal(true); setAdminMenuOpen(false); }}
+                      className="w-full flex items-center gap-2 px-4 py-2 text-sm text-left hover:bg-muted transition-colors"
+                    >
+                      <KeyRound className="w-4 h-4 text-muted-foreground" />
+                      Update Password
+                    </button>
+                    <div className="border-t border-border my-1" />
+                    <button
+                      onClick={handleSignOut}
+                      className="w-full flex items-center gap-2 px-4 py-2 text-sm text-left text-red-600 hover:bg-red-50 transition-colors"
+                    >
+                      <LogOut className="w-4 h-4" />
+                      Sign Out
+                    </button>
+                  </div>
+                )}
+              </div>
             )}
 
             {/* Theme Toggle */}
@@ -147,5 +223,74 @@ export function Navigation() {
         )}
       </div>
     </nav>
+
+      {/* Password Update Modal - rendered outside nav so it overlays the full page */}
+      {showPasswordModal && (
+        <div className="fixed inset-0 z-[200] flex items-center justify-center bg-black/50 backdrop-blur-sm px-4">
+          <div className="w-full max-w-sm bg-background border border-border rounded-2xl p-6 shadow-xl">
+            <div className="flex items-center gap-3 mb-5">
+              <div className="w-9 h-9 rounded-full bg-foreground flex items-center justify-center">
+                <KeyRound className="w-4 h-4 text-background" />
+              </div>
+              <h2 className="text-lg font-medium">Update Password</h2>
+            </div>
+
+            <form onSubmit={handleUpdatePassword} className="space-y-4">
+              {passwordMsg && (
+                <div className={`text-sm px-3 py-2 rounded-lg ${
+                  passwordMsg.type === "success"
+                    ? "bg-green-50 text-green-700 border border-green-200"
+                    : "bg-red-50 text-red-700 border border-red-200"
+                }`}>
+                  {passwordMsg.text}
+                </div>
+              )}
+
+              <div>
+                <label className="block text-sm font-medium mb-1.5">New Password</label>
+                <input
+                  type="password"
+                  value={newPassword}
+                  onChange={e => setNewPassword(e.target.value)}
+                  className="w-full px-3 py-2 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary text-sm"
+                  placeholder="Min. 6 characters"
+                  required
+                  autoFocus
+                />
+              </div>
+
+              <div>
+                <label className="block text-sm font-medium mb-1.5">Confirm Password</label>
+                <input
+                  type="password"
+                  value={confirmPassword}
+                  onChange={e => setConfirmPassword(e.target.value)}
+                  className="w-full px-3 py-2 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary text-sm"
+                  placeholder="Repeat new password"
+                  required
+                />
+              </div>
+
+              <div className="flex gap-2 pt-1">
+                <button
+                  type="button"
+                  onClick={() => { setShowPasswordModal(false); setPasswordMsg(null); setNewPassword(""); setConfirmPassword(""); }}
+                  className="flex-1 py-2 border border-border rounded-lg text-sm hover:bg-muted transition-colors"
+                >
+                  Cancel
+                </button>
+                <button
+                  type="submit"
+                  disabled={passwordLoading}
+                  className="flex-1 py-2 bg-foreground text-background rounded-lg text-sm font-medium hover:bg-foreground/90 transition-colors disabled:opacity-60"
+                >
+                  {passwordLoading ? "Saving…" : "Update"}
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      )}
+    </>
   );
 }
