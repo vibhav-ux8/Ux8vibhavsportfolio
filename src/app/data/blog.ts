@@ -11,6 +11,7 @@ export interface BlogPost {
   slug: string;
   image: string;
   content?: ContentBlock[];
+  published?: boolean;
 }
 
 export interface ContentBlock {

@@ -30,25 +30,25 @@ export default function NewBlogPost() {
     content: [] as ContentBlock[],
   });
 
-  const saveBlogPost = async (redirect: string) => {
+  const saveBlogPost = async (published: boolean) => {
     try {
       const slug = postData.title
         .toLowerCase()
         .replace(/[^a-z0-9]+/g, '-')
         .replace(/^-+|-+$/g, '');
-      const updatedPost = { ...postData, slug };
+      const updatedPost = { ...postData, slug, published };
       const posts: any[] = [...(store['cmsBlogPosts'] ?? [])];
       posts.push(updatedPost);
       await setStore('cmsBlogPosts' as CMSKey, posts);
-      navigate(redirect === 'edit' ? `/blog/edit/${slug}` : '/blog');
+      navigate(published ? '/blog' : `/blog/edit/${slug}`);
     } catch (error) {
       console.error("Error saving blog post:", error);
       alert("Error saving blog post. Please try again.");
     }
   };
 
-  const handleSave = () => saveBlogPost('edit');
-  const handlePublish = () => saveBlogPost('blog');
+  const handleSave = () => saveBlogPost(false);
+  const handlePublish = () => saveBlogPost(true);
 
   // Content Block Management
   const addContentBlock = (type: ContentBlock['type']) => {

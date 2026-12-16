@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback, useRef } from "react";
+import { useState, useEffect, useCallback, useRef, useMemo } from "react";
 import { Navigation } from "../components/Navigation";
 import { Footer } from "../components/Footer";
 import { BlogCard } from "../components/BlogCard";
@@ -75,7 +75,11 @@ export default function Blog() {
   const [currentPage, setCurrentPage] = useState(1);
   const [selectedTimeline, setSelectedTimeline] = useState<string | null>(null);
   const [expandedYears, setExpandedYears] = useState<Set<string>>(new Set(["2026", "2025"]));
-  const [blogPosts, setBlogPosts] = useState(() => getMergedBlogPosts(store));
+  const allBlogPosts = useMemo(() => getMergedBlogPosts(store), [store]);
+  const blogPosts = useMemo(
+    () => isAdminView ? allBlogPosts : allBlogPosts.filter(p => p.published !== false),
+    [allBlogPosts, isAdminView]
+  );
   const [blogOrder, setBlogOrder] = useState<string[]>(() => store['blogOrder'] ?? []);
   const [isEditingTitle, setIsEditingTitle] = useState(false);
   const [isEditingDescription, setIsEditingDescription] = useState(false);
@@ -86,23 +90,19 @@ export default function Blog() {
 
   useEffect(() => {
     if (!loading) {
-      const mergedPosts = getMergedBlogPosts(store);
-      setBlogPosts(mergedPosts);
-      setBlogOrder(store['blogOrder'] ?? mergedPosts.map(p => p.id));
+      setBlogOrder(store['blogOrder'] ?? allBlogPosts.map(p => p.id));
       setPageTitle(store['blogPageTitle'] ?? DEFAULT_BLOG_TITLE);
       setPageDescription(store['blogPageDescription'] ?? DEFAULT_BLOG_DESC);
     }
-  }, [loading, store]);
+  }, [loading, store, allBlogPosts]);
 
   const handleUpdate = useCallback(() => {
-    const mergedPosts = getMergedBlogPosts(store);
-    setBlogPosts(mergedPosts);
     setBlogOrder(prevOrder => {
       const currentIds = new Set(prevOrder);
-      const newIds = mergedPosts.filter(p => !currentIds.has(p.id)).map(p => p.id);
+      const newIds = allBlogPosts.filter(p => !currentIds.has(p.id)).map(p => p.id);
       return [...prevOrder, ...newIds];
     });
-  }, [store]);
+  }, [allBlogPosts]);
 
   // Apply saved order to blog posts
   const orderedBlogPosts = [...blogPosts].sort((a, b) => {
