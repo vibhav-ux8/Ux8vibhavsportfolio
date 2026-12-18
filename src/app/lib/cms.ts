@@ -16,6 +16,13 @@ export const CMS_KEYS = [
   'workPageDescription',
   'blogPageTitle',
   'blogPageDescription',
+  // 2026 copy; the older keys above still hold the previous text.
+  'contactPageTitle2026',
+  'contactPageDescription2026',
+  'workPageTitle2026',
+  'workPageDescription2026',
+  'blogPageTitle2026',
+  'blogPageDescription2026',
   'projectOrder',
   'blogOrder',
   'cmsProjectsData',

@@ -7,6 +7,8 @@ import { ShareButton } from "../components/ShareButton";
 import { ArrowLeft, Calendar, Clock } from "lucide-react";
 import { motion } from "motion/react";
 import { useCMS } from "../contexts/CMSContext";
+import { EssayBody } from "../components/EssayBody";
+import { areaByKey } from "../lib/areas";
 
 export default function BlogPost() {
   const { slug } = useParams();
@@ -165,7 +167,11 @@ export default function BlogPost() {
               <p className="text-xl leading-relaxed">{post.excerpt}</p>
 
               {/* Rich Content Blocks */}
-              {post.content && post.content.length > 0 ? (
+              {post.markdownUrl ? (
+                <div className="pt-8">
+                  <EssayBody url={post.markdownUrl} area={areaByKey(post.area)} slug={post.slug} />
+                </div>
+              ) : post.content && post.content.length > 0 ? (
                 <div className="pt-8 space-y-8">
                   {post.content.map((block) => (
                     <div key={block.id}>
@@ -263,76 +269,7 @@ export default function BlogPost() {
                     </div>
                   ))}
                 </div>
-              ) : (
-                // Fallback mock content if no content blocks exist
-                <div className="pt-8 space-y-8 text-base">
-                  <div>
-                    <h2 className="text-2xl font-medium mb-4 text-foreground">
-                      Introduction
-                    </h2>
-                    <p>
-                      This is where the full article content would appear. In a
-                      production environment, you would store the complete article
-                      text in your data source—whether that's a CMS, Markdown
-                      files, or a database.
-                    </p>
-                  </div>
-
-                  <div>
-                    <h2 className="text-2xl font-medium mb-4 text-foreground">
-                      Key Insights
-                    </h2>
-                    <p>
-                      The article would continue with detailed sections exploring
-                      the topic in depth, sharing insights from real-world
-                      experience, case studies, and actionable recommendations for
-                      designers and product leaders.
-                    </p>
-                    <ul className="list-disc pl-6 space-y-2 mt-4">
-                      <li>First key point with detailed explanation</li>
-                      <li>Second important insight backed by data</li>
-                      <li>Third actionable recommendation</li>
-                      <li>Fourth strategic consideration</li>
-                    </ul>
-                  </div>
-
-                  <div>
-                    <h2 className="text-2xl font-medium mb-4 text-foreground">
-                      Practical Applications
-                    </h2>
-                    <p>
-                      This section would dive into practical, actionable steps
-                      that readers can implement in their own work. It might
-                      include frameworks, checklists, templates, or step-by-step
-                      processes.
-                    </p>
-                  </div>
-
-                  <div>
-                    <h2 className="text-2xl font-medium mb-4 text-foreground">
-                      Lessons Learned
-                    </h2>
-                    <p>
-                      Here, you'd share candid reflections on what worked, what
-                      didn't, and what you'd do differently next time. This
-                      authenticity helps readers learn from both successes and
-                      challenges.
-                    </p>
-                  </div>
-
-                  <div>
-                    <h2 className="text-2xl font-medium mb-4 text-foreground">
-                      Conclusion
-                    </h2>
-                    <p>
-                      The article would conclude by tying together the main
-                      themes, reinforcing key takeaways, and potentially pointing
-                      readers toward additional resources or related topics to
-                      explore.
-                    </p>
-                  </div>
-                </div>
-              )}
+              ) : null}
             </div>
           </motion.div>
 

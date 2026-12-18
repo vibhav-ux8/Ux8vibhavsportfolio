@@ -3,6 +3,7 @@ import { motion } from "motion/react";
 import { ArrowRight, Download, GraduationCap, BookOpen, Compass } from "lucide-react";
 import { Navigation } from "../components/Navigation";
 import { Footer } from "../components/Footer";
+import { studioBriefs, essays } from "../data/essays";
 
 const courses = [
   "Design Foundations",
@@ -103,10 +104,10 @@ export default function Teaching() {
         >
           <h1 className="text-5xl md:text-6xl font-medium mb-8">Teaching & Research</h1>
           <p className="text-xl text-muted-foreground leading-relaxed max-w-3xl">
-            I am preparing to teach design full time. So far my teaching has happened inside practice:
-            mentoring designers through a critique framework I built, designing the Kuteeram Internship,
-            and building the Svadharma Design Programme. This page sets out what I can teach and the
-            questions I want to research.
+            I want to train designers for the contexts that matter: the public and national systems people
+            depend on and cannot leave. So far my teaching has happened inside practice: mentoring designers
+            through a critique framework I built, designing the Kuteeram Internship, building the Svadharma
+            Design Programme, and writing {studioBriefs.length} studio briefs a class can take on.
           </p>
           <div className="flex flex-wrap gap-4 mt-10">
             <a
@@ -135,6 +136,19 @@ export default function Teaching() {
               </li>
             ))}
           </ul>
+        </section>
+
+        <section className="mb-20">
+          <SectionTitle icon={Compass}>Studio briefs</SectionTitle>
+          <p className="text-lg text-muted-foreground leading-relaxed max-w-3xl mb-6">
+            {studioBriefs.length} briefs of 6 to 10 weeks, each built on a real, dated situation in Goa, Maharashtra,
+            Karnataka, Gujarat, Delhi or across India: a stopped benefit payment, an undertrial no one is tracking,
+            crowd safety at the Nashik Kumbh. Each names the user, the design question, what students would make,
+            partners to approach and a week-by-week plan, and each closes one of my {essays.length} essays.
+          </p>
+          <Link to="/briefs" className="inline-flex items-center gap-2 text-primary font-medium hover:underline">
+            Browse the studio briefs <ArrowRight size={16} />
+          </Link>
         </section>
 
         <section className="mb-20">

@@ -9,7 +9,7 @@ import { useCMS } from "../contexts/CMSContext";
 import type { CMSKey } from "../lib/cms";
 
 const DEFAULT_CONTACT_TITLE = "Get in Touch";
-const DEFAULT_CONTACT_DESC = "I'm always interested in hearing about new opportunities, collaborations, or just connecting with fellow designers and product leaders. Feel free to reach out.";
+const DEFAULT_CONTACT_DESC = "I welcome invitations to teach, review studio work, sit on juries and run workshops, and conversations about research on public and national systems. Write to me directly or use the form.";
 
 export default function Contact() {
   const { isAdminView } = useAdminView();
@@ -23,13 +23,13 @@ export default function Contact() {
   const [submitted, setSubmitted] = useState(false);
   const [isEditingTitle, setIsEditingTitle] = useState(false);
   const [isEditingDescription, setIsEditingDescription] = useState(false);
-  const [pageTitle, setPageTitle] = useState(store['contactPageTitle'] ?? DEFAULT_CONTACT_TITLE);
-  const [pageDescription, setPageDescription] = useState(store['contactPageDescription'] ?? DEFAULT_CONTACT_DESC);
+  const [pageTitle, setPageTitle] = useState(store['contactPageTitle2026'] ?? DEFAULT_CONTACT_TITLE);
+  const [pageDescription, setPageDescription] = useState(store['contactPageDescription2026'] ?? DEFAULT_CONTACT_DESC);
 
   useEffect(() => {
     if (!loading) {
-      setPageTitle(store['contactPageTitle'] ?? DEFAULT_CONTACT_TITLE);
-      setPageDescription(store['contactPageDescription'] ?? DEFAULT_CONTACT_DESC);
+      setPageTitle(store['contactPageTitle2026'] ?? DEFAULT_CONTACT_TITLE);
+      setPageDescription(store['contactPageDescription2026'] ?? DEFAULT_CONTACT_DESC);
     }
   }, [loading]);
 
@@ -56,22 +56,22 @@ export default function Contact() {
   };
 
   const handleSaveTitle = async () => {
-    await setStore('contactPageTitle' as CMSKey, pageTitle);
+    await setStore('contactPageTitle2026' as CMSKey, pageTitle);
     setIsEditingTitle(false);
   };
 
   const handleCancelTitle = () => {
-    setPageTitle(store['contactPageTitle'] ?? DEFAULT_CONTACT_TITLE);
+    setPageTitle(store['contactPageTitle2026'] ?? DEFAULT_CONTACT_TITLE);
     setIsEditingTitle(false);
   };
 
   const handleSaveDescription = async () => {
-    await setStore('contactPageDescription' as CMSKey, pageDescription);
+    await setStore('contactPageDescription2026' as CMSKey, pageDescription);
     setIsEditingDescription(false);
   };
 
   const handleCancelDescription = () => {
-    setPageDescription(store['contactPageDescription'] ?? DEFAULT_CONTACT_DESC);
+    setPageDescription(store['contactPageDescription2026'] ?? DEFAULT_CONTACT_DESC);
     setIsEditingDescription(false);
   };
 

@@ -72,7 +72,7 @@ const DraggableCard = ({ project, index, moveProject, onFlip, isFlipped, onUpdat
 };
 
 const DEFAULT_WORK_TITLE = "Work";
-const DEFAULT_WORK_DESC = "Case studies demonstrating strategic product design, systems thinking, and measurable impact across AI platforms, enterprise tools, and public-sector digital services.";
+const DEFAULT_WORK_DESC = "Ten years of practice, grouped by research area: public and national systems, AI and technology, teaching, Indic frameworks, land and making, and play. Some pieces open a case study, others the essay that tells their story.";
 
 export default function Work() {
   const { isAdminView } = useAdminView();
@@ -95,8 +95,8 @@ export default function Work() {
   const [newSectorName, setNewSectorName] = useState("");
   const [isEditingDescription, setIsEditingDescription] = useState(false);
   const [isEditingTitle, setIsEditingTitle] = useState(false);
-  const [pageTitle, setPageTitle] = useState(store['workPageTitle'] ?? DEFAULT_WORK_TITLE);
-  const [pageDescription, setPageDescription] = useState(store['workPageDescription'] ?? DEFAULT_WORK_DESC);
+  const [pageTitle, setPageTitle] = useState(store['workPageTitle2026'] ?? DEFAULT_WORK_TITLE);
+  const [pageDescription, setPageDescription] = useState(store['workPageDescription2026'] ?? DEFAULT_WORK_DESC);
   const projectsPerPage = 15;
 
   // Sync from context once CMS finishes loading
@@ -108,8 +108,8 @@ export default function Work() {
       setAllSectors(getAllSectors(store));
       const savedOrder: string[] = store['projectOrder'] ?? mergedProjects.map(p => p.id);
       setProjectOrder(savedOrder);
-      setPageTitle(store['workPageTitle'] ?? DEFAULT_WORK_TITLE);
-      setPageDescription(store['workPageDescription'] ?? DEFAULT_WORK_DESC);
+      setPageTitle(store['workPageTitle2026'] ?? DEFAULT_WORK_TITLE);
+      setPageDescription(store['workPageDescription2026'] ?? DEFAULT_WORK_DESC);
     }
   }, [loading]);
 
@@ -240,22 +240,22 @@ export default function Work() {
   };
 
   const handleSaveDescription = async () => {
-    await setStore('workPageDescription' as CMSKey, pageDescription);
+    await setStore('workPageDescription2026' as CMSKey, pageDescription);
     setIsEditingDescription(false);
   };
 
   const handleCancelDescription = () => {
-    setPageDescription(store['workPageDescription'] ?? DEFAULT_WORK_DESC);
+    setPageDescription(store['workPageDescription2026'] ?? DEFAULT_WORK_DESC);
     setIsEditingDescription(false);
   };
 
   const handleSaveTitle = async () => {
-    await setStore('workPageTitle' as CMSKey, pageTitle);
+    await setStore('workPageTitle2026' as CMSKey, pageTitle);
     setIsEditingTitle(false);
   };
 
   const handleCancelTitle = () => {
-    setPageTitle(store['workPageTitle'] ?? DEFAULT_WORK_TITLE);
+    setPageTitle(store['workPageTitle2026'] ?? DEFAULT_WORK_TITLE);
     setIsEditingTitle(false);
   };
 

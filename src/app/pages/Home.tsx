@@ -14,17 +14,17 @@ import type { CMSKey } from "../lib/cms";
 
 const defaultHomeData = {
   hero: {
-    heading1: "Envisioning smart UI-UX",
-    heading2: "with contextual awareness",
-    subtitle: "Bridging AI innovation, enterprise systems, and public-sector digital infrastructure through strategic design leadership.",
-    button1: "View Projects",
-    button2: "Let's Connect"
+    heading1: "Designing for contexts",
+    heading2: "that matter",
+    subtitle: "Design for systems people depend on: welfare, policing, health, land records, and the studios that train their designers. NID-trained designer and educator, ten years in high-stakes systems.",
+    button1: "See the work",
+    button2: "Studio briefs"
   },
   approach: {
-    heading: "Design is the bridge between complex problems and elegant solutions that scale",
-    subheading: "I transform organizational challenges into intuitive experiences through strategic systems thinking, rigorous research, and human-centered design.",
-    processTitle: "Quick Design Process",
-    processSubtitle: "A rigorous, iterative approach balancing user needs with business objectives"
+    heading: "Every system has a user who cannot leave",
+    subheading: "The investigator at the console, the woman waiting on a stopped payment, the family whose land record was forged. None of them can switch to a better app. I design for them, and I teach designers to.",
+    processTitle: "How I work and teach",
+    processSubtitle: "Five habits that run through every project, studio and critique"
   },
   organizations: {
     heading: "Impact Beyond Design",
@@ -35,14 +35,14 @@ const defaultHomeData = {
   },
   about: {
     heading: "About",
-    paragraph1: "Design Leader with 10+ years of experience across UI/UX, Product Design, Visual Design, and Strategic Design, delivering digital products designed for scale, performance, and measurable impact across Digital Public Infrastructure, Cybersecurity, Defence, FinTech, Governance, and B2B/B2C platforms.",
-    paragraph2: "I specialise in AI Product Design, Agentic AI Interfaces, Human-AI Interaction, Explainable AI (XAI), Design Systems, and Data-Driven Decision Platforms — translating complex, high-stakes systems into intuitive, secure, and trust-centered user experiences built for global scalability.",
-    paragraph3: "My approach combines first-principles thinking, human-centered design, systems thinking, and responsible AI integration, enabling products that scale across users, geographies, and enterprise environments.",
-    learnMoreText: "Learn more about my background"
+    paragraph1: "I am an NID-trained designer (M.Des, New Media) with ten years of practice, from investigative and security platforms to rural architecture, furniture and light art.",
+    paragraph2: "At Pinaca Technologies I led the central design team, built one design system across three products, and mentored six designers through a critique framework that cut rework by about 30%.",
+    paragraph3: "I have written 43 essays on designing for people who cannot leave, each ending with a studio brief a class can take on. I lead design at Kuteeram in Karnataka and am building the Svadharma Design Programme there.",
+    learnMoreText: "More about my path"
   },
   contact: {
     heading: "Get in Touch",
-    subheading: "I'm always interested in hearing about new opportunities, collaborations, or just connecting with fellow designers and product leaders.",
+    subheading: "I welcome invitations to teach, review studio work, sit on juries and run workshops, and conversations about research on public and national systems.",
     connectLabel: "Connect with me",
     emailLabel: "Email",
     emailText: "vibhav.ux8@gmail.com",
@@ -52,7 +52,7 @@ const defaultHomeData = {
     namePlaceholder: "Your full name",
     emailPlaceholder: "your.email@example.com",
     messageLabel: "Message",
-    messagePlaceholder: "Tell me about your project or opportunity...",
+    messagePlaceholder: "Tell me about the course, studio or collaboration...",
     submitButton: "Send Message",
     successButton: "Message Sent Successfully!",
     successMessage: "Thank you for reaching out! I'll get back to you within 24-48 hours."
@@ -86,13 +86,19 @@ export default function Home() {
     return () => observer.disconnect();
   }, []);
 
-  const mergeCMSData = (saved: any) => ({
+  // Bump when the default copy changes, so older saved copy is set aside.
+  const HOME_CONTENT_VERSION = "2026-12-faculty";
+  const mergeCMSData = (stored: any) => {
+    const saved = stored?.contentVersion === HOME_CONTENT_VERSION ? stored : null;
+    return {
+    contentVersion: HOME_CONTENT_VERSION,
     hero: { ...defaultHomeData.hero, ...(saved?.hero ?? {}) },
     approach: { ...defaultHomeData.approach, ...(saved?.approach ?? {}) },
     organizations: { ...defaultHomeData.organizations, ...(saved?.organizations ?? {}) },
     about: { ...defaultHomeData.about, ...(saved?.about ?? {}) },
     contact: { ...defaultHomeData.contact, ...(saved?.contact ?? {}) },
-  });
+    };
+  };
 
   const [cmsData, setCmsData] = useState<any>(() => mergeCMSData(store['cmsHomeData']));
   const [hasChanges, setHasChanges] = useState(false);
@@ -350,7 +356,7 @@ export default function Home() {
                 </motion.button>
               </Link>
 
-              <Link to="/contact">
+              <Link to="/briefs">
                 <motion.button
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.98 }}

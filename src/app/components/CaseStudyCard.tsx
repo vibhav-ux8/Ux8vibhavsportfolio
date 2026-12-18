@@ -112,7 +112,7 @@ export function CaseStudyCard({ project, isFlipped = false, onFlip, onUpdate }: 
       className="group relative border-2 border-border rounded-2xl hover:border-primary/50 transition-all duration-500 h-full flex flex-col"
     >
       <Link
-        to={`/work/${project.id}`}
+        to={project.link ?? `/work/${project.id}`}
         className="block relative h-full flex flex-col overflow-hidden rounded-[14px]"
       >
         {/* Admin Action Menu */}

@@ -27,38 +27,44 @@ export default function About() {
     hero: {
       name: "Vibhav Kamat",
       lead: "I have always been curious about the relationship between humans, technology, the times and environments we live in.",
-      journey: "My journey in design has been shaped by observing how people interact with systems—social, cultural, and technological.",
+      journey: "My work has moved from screens to sites: from consoles for investigators to spaces for children, from a rural cottage to the studio, always toward the people who depend on a system and cannot leave it.",
       location: "Goa, India",
       education1: "M.Des (New Media)",
-      education1Sub: "National Institute of Design, Gujarat",
+      education1Sub: "National Institute of Design, Gandhinagar",
       education2: "B.F.A (Applied Art)",
       education2Sub: "Goa College of Art, Goa",
-      focus: "AI Systems, Governance, Nation Building"
+      focus: "Public and national systems, design education, Indic frameworks"
     },
     biography: {
       background1: "I graduated from Goa College of Art, where I studied Applied Art and Audio-Visual Communication, and later continued my Master's journey with the National Institute of Design (NID) as part of the New Media Design program. These experiences helped me explore design not merely as visual expression, but as a way of understanding complex relations and interactions between people, technology, policy, economy and culture.",
       background2: "Growing up in Antruz Mahal in Goa, a region deeply rooted in cultural traditions and the temple ecosystem, gave me a unique exposure to an integral and rhythmic community life, social networks and profound meanings. Observing everyday life in such a culturally rich environment cultivated a deep curiosity about nature, ancestral wisdom, human behavior, and the philosophy of technology.",
-      practice1: "Over the years, my work has taken me into the technology sector across critical domains related to nation-building and security. Working with law enforcement agencies, governance systems, and intelligence contexts, I have been involved in designing AI and machine-learning driven tools for high-pressure environments, where decisions carry real-world consequences.",
-      practice2: "These experiences shaped my perspective on technology, not just as innovation, but as responsibility. Designing for such contexts requires clarity, resilience, and a deep understanding of how emerging exponential technologies affect people and institutions.",
-      pullQuote: "My interest lies in building ideas and systems that matter over the long duration, tools and experiences that contribute meaningfully to society, governance, collective progress and prosperity.",
-      closing: "With the impact of AI tools, the domain of design has evolved from research, synthesis, ideation, prototyping and more to direct building, observation and refinement, whereas only some fundamental aspects of human realities remain constant."
+      practice1: "For ten years I designed for high-stakes settings: investigative and security platforms at Pinaca Technologies and Saptang Labs, blockchain fintech at Folium Labs, and enterprise work at Cognizant. I led a central design team, built one design system across three products and mentored six designers.",
+      practice2: "Those rooms taught me that the most important user is often the one who cannot leave: the operator bound to a console, the citizen bound to a public system. I have since written 43 essays on that idea, each closing with a studio brief built on a real situation in India.",
+      pullQuote: "A public system built well is a small act of holding a people together.",
+      closing: "Today I lead design at Kuteeram, a rural estate in Kalaburagi district, Karnataka, and am building the Svadharma Design Programme there. I want to teach designers to take on the contexts that matter: welfare, policing, health, land and learning."
     },
     designApproach: {
-      heading: "Creating scalable solutions through strategic thinking, collaborative leadership, and inclusive design practices.",
-      principle1Title: "Strategic Systems Thinking",
-      principle1Desc: "I design at the intersection of user needs, business goals, and technical constraints—creating scalable solutions that serve diverse stakeholders across complex organizations.",
-      principle2Title: "Cross-Functional Leadership",
-      principle2Desc: "Leading design across product, engineering, and executive teams—driving alignment through clear communication, collaborative workshops, and data-informed decision making.",
-      principle3Title: "Inclusive by Design",
-      principle3Desc: "Championing accessibility and inclusive design practices—ensuring that digital products serve everyone, especially underserved and vulnerable populations."
+      heading: "Teaching through real situations, open critique and the ground we stand on.",
+      principle1Title: "Start from a real situation",
+      principle1Desc: "Every studio begins with a real, dated situation and a user who cannot leave it. Students meet the people involved, then build early and test with them.",
+      principle2Title: "Critique as a shared practice",
+      principle2Desc: "Start from intent, sort feedback by type, ask for evidence and record decisions. I built this framework with my team at Pinaca and it cut rework by about 30%.",
+      principle3Title: "Design from our own ground",
+      principle3Desc: "Indian contexts, materials and ideas are the starting point, not an afterthought, from a village livelihood to a national digital platform."
     }
   };
 
-  const mergeAboutData = (saved: any) => ({
+  // Bump when the default copy changes, so older saved copy is set aside.
+  const ABOUT_CONTENT_VERSION = "2026-12-faculty";
+  const mergeAboutData = (stored: any) => {
+    const saved = stored?.contentVersion === ABOUT_CONTENT_VERSION ? stored : null;
+    return {
+    contentVersion: ABOUT_CONTENT_VERSION,
     hero: { ...defaultData.hero, ...(saved?.hero ?? {}) },
     biography: { ...defaultData.biography, ...(saved?.biography ?? {}) },
     designApproach: { ...defaultData.designApproach, ...(saved?.designApproach ?? {}) },
-  });
+    };
+  };
 
   const [cmsData, setCmsData] = useState<any>(() => mergeAboutData(store['cmsAboutData']));
 

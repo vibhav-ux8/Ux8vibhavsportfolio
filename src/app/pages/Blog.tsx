@@ -64,8 +64,8 @@ const DraggableBlogCard = ({ post, index, moveBlogPost, onUpdate, isAdminView }:
   );
 };
 
-const DEFAULT_BLOG_TITLE = "Insights & Thinking";
-const DEFAULT_BLOG_DESC = "Thoughts on design leadership, systems thinking, AI ethics, accessibility, and building products that serve the public good.";
+const DEFAULT_BLOG_TITLE = "Writing";
+const DEFAULT_BLOG_DESC = "43 essays on designing for people who cannot leave a system: in public services, policing, health, land, learning and play. Each ends with a brief a design studio can take on.";
 
 export default function Blog() {
   const { isAdminView } = useAdminView();
@@ -83,16 +83,16 @@ export default function Blog() {
   const [blogOrder, setBlogOrder] = useState<string[]>(() => store['blogOrder'] ?? []);
   const [isEditingTitle, setIsEditingTitle] = useState(false);
   const [isEditingDescription, setIsEditingDescription] = useState(false);
-  const [pageTitle, setPageTitle] = useState(store['blogPageTitle'] ?? DEFAULT_BLOG_TITLE);
-  const [pageDescription, setPageDescription] = useState(store['blogPageDescription'] ?? DEFAULT_BLOG_DESC);
+  const [pageTitle, setPageTitle] = useState(store['blogPageTitle2026'] ?? DEFAULT_BLOG_TITLE);
+  const [pageDescription, setPageDescription] = useState(store['blogPageDescription2026'] ?? DEFAULT_BLOG_DESC);
   const postsPerPage = 15;
   const allCategories = getAllBlogCategories();
 
   useEffect(() => {
     if (!loading) {
       setBlogOrder(store['blogOrder'] ?? allBlogPosts.map(p => p.id));
-      setPageTitle(store['blogPageTitle'] ?? DEFAULT_BLOG_TITLE);
-      setPageDescription(store['blogPageDescription'] ?? DEFAULT_BLOG_DESC);
+      setPageTitle(store['blogPageTitle2026'] ?? DEFAULT_BLOG_TITLE);
+      setPageDescription(store['blogPageDescription2026'] ?? DEFAULT_BLOG_DESC);
     }
   }, [loading, store, allBlogPosts]);
 
@@ -195,22 +195,22 @@ export default function Blog() {
   };
 
   const handleSaveTitle = async () => {
-    await setStore('blogPageTitle' as CMSKey, pageTitle);
+    await setStore('blogPageTitle2026' as CMSKey, pageTitle);
     setIsEditingTitle(false);
   };
 
   const handleCancelTitle = () => {
-    setPageTitle(store['blogPageTitle'] ?? DEFAULT_BLOG_TITLE);
+    setPageTitle(store['blogPageTitle2026'] ?? DEFAULT_BLOG_TITLE);
     setIsEditingTitle(false);
   };
 
   const handleSaveDescription = async () => {
-    await setStore('blogPageDescription' as CMSKey, pageDescription);
+    await setStore('blogPageDescription2026' as CMSKey, pageDescription);
     setIsEditingDescription(false);
   };
 
   const handleCancelDescription = () => {
-    setPageDescription(store['blogPageDescription'] ?? DEFAULT_BLOG_DESC);
+    setPageDescription(store['blogPageDescription2026'] ?? DEFAULT_BLOG_DESC);
     setIsEditingDescription(false);
   };
 
