@@ -8,6 +8,9 @@ import immuneLogoOverlay from "figma:asset/61524d725f7719b193079141feda829efdb07
 import type { CMSStore, CMSKey } from '../lib/cms';
 import { AREAS } from '../lib/areas';
 
+// Projects whose text was rewritten from CV facts (Dec 2026); their text always comes from code.
+const CV_CHECKED = new Set(['ai-assisted-decision-platform', 'enterprise-design-system', 'healthcare-patient-portal']);
+
 const isAreaCategory = (c: string | string[]) =>
   (Array.isArray(c) ? c : [c]).some((x) => AREAS.some((a) => a.name === x));
 
@@ -178,20 +181,20 @@ export const projects: Project[] = [
   {
     id: "ai-assisted-decision-platform",
     title: "Predict",
-    description: "Comprehensive Investigation and Analysis platform for Law Enforcement Agencies",
+    description: "Investigation and analysis platform for law enforcement agencies",
     tags: ["Law enforcement", "Investigative tools", "Case study", "Digital forensics"],
     category: "Public & national systems",
     sector: "UI-UX Design",
     thumbnail: predictThumbnail,
     logoOverlay: predictLogoOverlay,
     icon: "Search",
-    year: "2024-2026",
-    role: "Principal Product Designer, Cross-functional Lead",
-    context: "Federal agencies needed a unified platform to leverage AI for complex policy decisions while maintaining security, transparency, and compliance with government standards. The challenge was designing for diverse user groups—analysts, policy makers, and IT administrators—each with distinct needs and varying technical literacy.",
-    research: "Conducted 40+ stakeholder interviews across 8 agencies. Led participatory design workshops with analysts and policy makers. Performed comparative analysis of existing government systems. Identified key pain points: lack of transparency in AI recommendations, fragmented workflows across agencies, and complex approval processes that slowed decision making.",
-    designSystem: "Developed a comprehensive design system built on WCAG 2.1 AAA standards and Section 508 compliance. Created a modular component library with 60+ components optimized for accessibility and government branding requirements. Designed adaptive data visualization patterns that scale from simple charts to complex multi-agency dashboards.",
-    prototyping: "Built high-fidelity prototypes in Figma with interactive AI feedback loops. Conducted 5 rounds of usability testing with 50+ government users. Iterated on transparency features, introducing 'AI confidence scores' and 'decision audit trails' that increased user trust by 85% in testing.",
-    outcome: "Platform adopted by 12 federal agencies within 9 months of launch. Reduced average decision-making time from 6 weeks to 10 days. Achieved 92% user satisfaction score. Design system now serves as foundation for 8+ additional government digital products.",
+    year: "Dec 2023 – Feb 2026",
+    role: "Senior UI/UX Designer, Lead of Central Design Team, Pinaca Technologies",
+    context: "Predict helps investigators in law enforcement agencies gather, analyse and act on case information. Its users cannot leave it: the job is done on the tool they are given, often late and under pressure. I worked on it as lead of the central design team at Pinaca Technologies, and later as a consultant to Pinaca and Saptang Labs until February 2026.",
+    research: "Most of the detail of this work is confidential, so this case study covers only the approach and public figures. The work started from how investigators actually move through a case: where they look first, what they check twice, and where the old screens slowed them down.",
+    designSystem: "Predict shares one design system with Pinaca's other products. Across three or more products it brought about 40% fewer UI inconsistencies and release cycles that were 20–25% faster.",
+    prototyping: "I redesigned the investigative dashboards and the case-management flows, then reviewed them through a structured critique framework I built with the team. The framework was adopted across three products and cut rework by about 30%.",
+    outcome: "The redesigned dashboards cut analyst task time by 25–35%, and the case-management flows cut navigation steps by 30%. The essays \"The User Who Cannot Leave\" and \"The Operator's Console\" grew from this work.",
     images: [
       {
         url: predictContextImage,
@@ -202,20 +205,20 @@ export const projects: Project[] = [
   {
     id: "enterprise-design-system",
     title: "Immune",
-    description: "Comprehensive Social Media Threat Monitoring for Government Agencies and Enterprises",
+    description: "Social media threat monitoring for government agencies and enterprises",
     tags: ["Brand Security", "Social Media", "5G warfare", "Case study"],
     category: "Public & national systems",
     sector: "UI-UX Design",
     thumbnail: immuneThumbnail,
     logoOverlay: immuneLogoOverlay,
     icon: "Shield",
-    year: "2024-2026",
-    role: "Principal Designer, Design Systems Lead",
-    context: "A rapidly scaling enterprise SaaS company faced significant design debt, with inconsistent UI patterns across 20+ products. Engineering teams were rebuilding similar components, and design velocity was slowing as the organization grew from 50 to 200+ product team members.",
-    research: "Audited 18 product surfaces, cataloging 300+ UI inconsistencies. Interviewed 45 designers and engineers to understand pain points. Analyzed component reuse patterns and identified 80% overlap in common UI needs. Mapped the organizational structure to understand team dependencies and adoption blockers.",
-    designSystem: "Designed a token-based design system with 8 core themes supporting white-label customization. Built 120+ production-ready components in React and Figma. Established governance model with contribution guidelines and quarterly review cycles. Created comprehensive documentation with live code examples and accessibility annotations.",
-    prototyping: "Developed rapid prototyping toolkit enabling designers to build high-fidelity prototypes 3x faster. Created interactive Figma libraries with auto-layout and variant systems. Built design-to-code pipeline reducing handoff friction by 70%.",
-    outcome: "Achieved 85% adoption rate across product teams within 6 months. Reduced design-to-development time by 60%. Decreased UI-related bugs by 45%. Design system now supports $400M+ ARR product portfolio. Enabled company to scale from 2 to 15 product launches per quarter.",
+    year: "Dec 2023 – Feb 2026",
+    role: "Senior UI/UX Designer, Lead of Central Design Team, Pinaca Technologies",
+    context: "Immune monitors social media for threats on behalf of government agencies and enterprises. Its analysts watch fast-moving streams and must decide quickly what needs attention. I worked on it as part of Pinaca's central design team.",
+    research: "The detail of this work is confidential. This case study covers only the approach and figures that are public.",
+    designSystem: "Immune was one of the three or more products brought onto Pinaca's unified design system. Across them the system brought about 40% fewer UI inconsistencies and release cycles that were 20–25% faster.",
+    prototyping: "Screens were reviewed through the shared critique and UX review framework, which cut rework by about 30% across products.",
+    outcome: "One consistent visual and interaction language across Pinaca's monitoring products. That makes it easier for analysts who move between tools, and faster for the team to ship.",
     images: [
       {
         url: immuneThumbnail,
@@ -230,20 +233,20 @@ export const projects: Project[] = [
   {
     id: "healthcare-patient-portal",
     title: "Kavach",
-    description: "Digital Threat Monitoring for Enterprises and Government Organizations",
+    description: "Digital threat monitoring for enterprises and government organisations",
     tags: ["Cybersecurity", "Zero-Trust"],
     category: "Public & national systems",
     sector: "UI-UX Design",
     thumbnail: kavachThumbnail,
     logoOverlay: kavachLogoOverlay,
     icon: "ShieldCheck",
-    year: "2024-2026",
-    role: "Senior Product Designer, UX Research Lead",
-    context: "Regional healthcare network needed to modernize their patient portal to improve health outcomes and reduce administrative burden. The existing system had low adoption (22%) and high support costs. Patient population included significant Spanish-speaking community and older adults with varying digital literacy.",
-    research: "Conducted contextual inquiry with 60+ patients across urban and rural settings. Led accessibility audits identifying 200+ WCAG violations. Performed diary studies revealing that patients struggled with medical jargon and complex navigation. Partnered with community health centers to understand barriers for underserved populations.",
-    designSystem: "Designed bilingual interface with culturally adapted content and imagery. Created plain-language patterns for medical information with readability scores at 6th-grade level. Built flexible type scale supporting vision-impaired users. Designed progressive disclosure patterns reducing cognitive load for complex health data.",
-    prototyping: "Built mobile-first prototypes tested with 80+ patients including those with disabilities. Conducted usability testing in clinical settings with physicians present to validate medical accuracy. Iterated on appointment scheduling flow, reducing steps from 12 to 4.",
-    outcome: "Patient adoption increased from 22% to 68% within 12 months. Support calls reduced by 52%. Patient satisfaction scores improved from 3.2 to 4.6/5. Portal achieved WCAG 2.1 AAA rating. 45% reduction in missed appointments due to improved reminder and scheduling UX.",
+    year: "Dec 2023 – Feb 2026",
+    role: "Senior UI/UX Designer, Lead of Central Design Team, Pinaca Technologies",
+    context: "Kavach monitors digital threats for enterprises and government organisations. I worked on it as part of Pinaca's central design team.",
+    research: "The detail of this work is confidential. This case study covers only the approach and figures that are public.",
+    designSystem: "Kavach was one of the three or more products brought onto Pinaca's unified design system. Across them the system brought about 40% fewer UI inconsistencies and release cycles that were 20–25% faster.",
+    prototyping: "Screens were reviewed through the shared critique and UX review framework, which cut rework by about 30% across products.",
+    outcome: "A threat-monitoring product that shares one design language with the rest of Pinaca's portfolio.",
     images: [
       {
         url: kavachThumbnail,
@@ -270,6 +273,11 @@ export function getMergedProjects(cmsStore: CMSStore = {}): Project[] {
     if (!edits.thumbnail || edits.thumbnail === '') editedProject.thumbnail = project.thumbnail;
     if (!edits.logoOverlay || edits.logoOverlay === '') editedProject.logoOverlay = project.logoOverlay;
     if (!edits.logo || edits.logo === '') editedProject.logo = project.logo;
+    if (CV_CHECKED.has(project.id)) {
+      for (const k of ['description', 'role', 'year', 'context', 'research', 'designSystem', 'prototyping', 'outcome'] as const) {
+        (editedProject as any)[k] = project[k];
+      }
+    }
     // Categories saved before the move to research areas fall back to the area in code.
     if (!isAreaCategory(editedProject.category)) editedProject.category = project.category;
     return editedProject;
