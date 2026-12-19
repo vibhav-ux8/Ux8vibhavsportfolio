@@ -5,7 +5,8 @@
 //    The originals are 1.5-5 MB PNGs, and WhatsApp skips preview images over
 //    roughly 300 KB.
 // 2. dist/share-meta.json: each case study's id, title, description, the JPG
-//    above and the image it was made from. Covers include images bundled by
+//    above and the image it was made from, plus its written sections for the
+//    plain-HTML pages crawlers read. Covers include images bundled by
 //    Vite (figma:asset imports) and images uploaded in the admin CMS, so this
 //    can only be worked out at build time. Case studies added or re-imaged in
 //    the admin after a deploy use their original image until the next deploy.
@@ -106,7 +107,31 @@ fs.mkdirSync(outDir, { recursive: true });
 const entries = [];
 for (const p of projects) {
   const source = usable(p.coverImage) ?? usable(p.thumbnail);
-  const entry = { id: p.id, title: p.title, description: p.description, source };
+  const entry = {
+    id: p.id,
+    title: p.title,
+    description: p.description,
+    source,
+    // For the plain-HTML case study pages, sitemap and llms.txt (api/_lib).
+    tags: p.tags,
+    category: p.category,
+    sector: p.sector,
+    year: p.year,
+    role: p.role,
+    archived: p.archived === true || undefined,
+    sections: [
+      ['Context', p.context],
+      ['Research', p.research],
+      ['Design system', p.designSystem],
+      ['Prototyping', p.prototyping],
+      ['Outcome', p.outcome],
+    ]
+      .filter(([, text]) => typeof text === 'string' && text.trim())
+      .map(([heading, text]) => ({ heading, text })),
+    images: (p.images ?? [])
+      .filter((img) => usable(img?.url) && !img.url.startsWith('figma:'))
+      .map((img) => ({ url: img.url, caption: img.caption })),
+  };
   if (source) {
     const file = `${String(p.id).replace(/[^a-zA-Z0-9_-]/g, '_')}.jpg`;
     try {
