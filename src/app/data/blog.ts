@@ -1,4 +1,5 @@
 import type { CMSStore } from '../lib/cms';
+import { canonPosts } from './canonPosts';
 
 export interface BlogPost {
   id: string;
@@ -26,6 +27,7 @@ export interface ContentBlock {
 }
 
 export const blogPosts: BlogPost[] = [
+  ...canonPosts,
   {
     id: "1",
     title: "Designing AI Interfaces That Build Trust",
