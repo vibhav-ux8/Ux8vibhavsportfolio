@@ -12,6 +12,7 @@ import { Plus, Settings, Edit2, Trash2, X } from "lucide-react";
 import hikingIcon from "../../imports/hiking.png";
 import { DndProvider, useDrag, useDrop } from "react-dnd";
 import { HTML5Backend } from "react-dnd-html5-backend";
+import { DEFAULT_WORK_TITLE, DEFAULT_WORK_DESC } from '../data/pageDefaults';
 
 interface DraggableCardProps {
   project: any;
@@ -71,8 +72,6 @@ const DraggableCard = ({ project, index, moveProject, onFlip, isFlipped, onUpdat
   );
 };
 
-const DEFAULT_WORK_TITLE = "Work";
-const DEFAULT_WORK_DESC = "Case studies demonstrating strategic product design, systems thinking, and measurable impact across AI platforms, enterprise tools, and public-sector digital services.";
 
 export default function Work() {
   const { isAdminView } = useAdminView();
