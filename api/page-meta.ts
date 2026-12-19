@@ -66,7 +66,10 @@ interface ShareProject {
   id: string;
   title: string;
   description: string;
+  /** Small JPG made at build time (scripts/build-share-meta.mjs). */
   image?: string;
+  /** The image that JPG was made from. */
+  source?: string;
 }
 
 function escapeAttr(value: string): string {
@@ -156,24 +159,20 @@ function findProject(id: string, built: ShareProject[], store: Store): ShareProj
   if (deleted.includes(id)) return undefined;
 
   const base = built.find((p) => p.id === id);
-  if (base) {
-    const edits = (store['cmsProjectsData'] ?? {})[id] ?? {};
-    return {
-      id,
-      title: text(edits.title, base.title),
-      description: text(edits.description, base.description),
-      // An image changed in the admin replaces the built-in share image.
-      image: imageSrc(edits.coverImage) ?? imageSrc(edits.thumbnail) ?? base.image,
-    };
-  }
-
   const added = (store['cmsNewProjects'] ?? []).find((p: any) => p?.id === id);
-  if (!added) return undefined;
+  // Same precedence as getMergedProjects(): admin-added projects as saved,
+  // built-in ones with their admin edits on top.
+  const current = added ?? (base ? { ...base, ...((store['cmsProjectsData'] ?? {})[id] ?? {}) } : undefined);
+  if (!current) return undefined;
+
+  const source = imageSrc(current.coverImage) ?? imageSrc(current.thumbnail) ?? base?.source;
   return {
     id,
-    title: text(added.title, 'Case study'),
-    description: text(added.description, DEFAULT_WORK_DESC),
-    image: imageSrc(added.coverImage) ?? imageSrc(added.thumbnail),
+    title: text(current.title, base?.title ?? 'Case study'),
+    description: text(current.description, base?.description ?? DEFAULT_WORK_DESC),
+    // Use the small build-time JPG while the cover is unchanged since the last
+    // deploy; otherwise the original image.
+    image: base?.image && base.source === source ? base.image : source,
   };
 }
 
