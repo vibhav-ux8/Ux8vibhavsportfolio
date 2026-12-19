@@ -11,12 +11,13 @@ import srujanalayaIcon from "figma:asset/b923f899c2bae651111cebc7798a8737cf20954
 import { useAdminView } from "../contexts/AdminViewContext";
 import { useCMS } from "../contexts/CMSContext";
 import type { CMSKey } from "../lib/cms";
+import { DEFAULT_HOME_HEADING, DEFAULT_HOME_SUBTITLE } from '../data/pageDefaults';
 
 const defaultHomeData = {
   hero: {
-    heading1: "Envisioning smart UI-UX",
+    heading1: DEFAULT_HOME_HEADING,
     heading2: "with contextual awareness",
-    subtitle: "Bridging AI innovation, enterprise systems, and public-sector digital infrastructure through strategic design leadership.",
+    subtitle: DEFAULT_HOME_SUBTITLE,
     button1: "View Projects",
     button2: "Let's Connect"
   },

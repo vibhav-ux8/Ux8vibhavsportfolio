@@ -9,6 +9,7 @@ import { useCMS } from "../contexts/CMSContext";
 import { uploadImage } from "../lib/supabase";
 import type { CMSKey } from "../lib/cms";
 import profileImage from "../../imports/Vibhav_photo_3-1.png";
+import { DEFAULT_ABOUT_LEAD } from '../data/pageDefaults';
 
 export default function About() {
   const { isAdminView } = useAdminView();
@@ -26,7 +27,7 @@ export default function About() {
   const defaultData = {
     hero: {
       name: "Vibhav Kamat",
-      lead: "I have always been curious about the relationship between humans, technology, the times and environments we live in.",
+      lead: DEFAULT_ABOUT_LEAD,
       journey: "My journey in design has been shaped by observing how people interact with systems—social, cultural, and technological.",
       location: "Goa, India",
       education1: "M.Des (New Media)",

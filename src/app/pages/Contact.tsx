@@ -7,9 +7,8 @@ import dealIcon from "../../imports/deal.png";
 import { useAdminView } from "../contexts/AdminViewContext";
 import { useCMS } from "../contexts/CMSContext";
 import type { CMSKey } from "../lib/cms";
+import { DEFAULT_CONTACT_TITLE, DEFAULT_CONTACT_DESC } from '../data/pageDefaults';
 
-const DEFAULT_CONTACT_TITLE = "Get in Touch";
-const DEFAULT_CONTACT_DESC = "I'm always interested in hearing about new opportunities, collaborations, or just connecting with fellow designers and product leaders. Feel free to reach out.";
 
 export default function Contact() {
   const { isAdminView } = useAdminView();

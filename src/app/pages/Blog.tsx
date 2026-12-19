@@ -12,6 +12,7 @@ import { useNavigate } from "react-router";
 import patternLockIcon from "../../imports/pattern-lock.png";
 import { DndProvider, useDrag, useDrop } from "react-dnd";
 import { HTML5Backend } from "react-dnd-html5-backend";
+import { DEFAULT_BLOG_TITLE, DEFAULT_BLOG_DESC } from '../data/pageDefaults';
 
 interface DraggableBlogCardProps {
   post: any;
@@ -64,8 +65,6 @@ const DraggableBlogCard = ({ post, index, moveBlogPost, onUpdate, isAdminView }:
   );
 };
 
-const DEFAULT_BLOG_TITLE = "Insights & Thinking";
-const DEFAULT_BLOG_DESC = "Thoughts on design leadership, systems thinking, AI ethics, accessibility, and building products that serve the public good.";
 
 export default function Blog() {
   const { isAdminView } = useAdminView();

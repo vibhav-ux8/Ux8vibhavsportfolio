@@ -1,6 +1,8 @@
 {
   "rewrites": [
-    { "source": "/blog/:slug", "destination": "/api/blog-meta?slug=:slug" },
-    { "source": "/((?!api/).*)", "destination": "/index.html" }
+    { "source": "/", "destination": "/api/page-meta?path=/" },
+    { "source": "/:section(work|projects|blog|about|contact)", "destination": "/api/page-meta?path=/:section" },
+    { "source": "/:section(work|blog)/:item", "destination": "/api/page-meta?path=/:section/:item" },
+    { "source": "/((?!api/).*)", "destination": "/app-shell.html" }
   ]
 }
