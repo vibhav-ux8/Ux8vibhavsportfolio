@@ -7,6 +7,7 @@ import { ShareButton } from "../components/ShareButton";
 import { ArrowLeft, Calendar, Clock } from "lucide-react";
 import { motion } from "motion/react";
 import { useCMS } from "../contexts/CMSContext";
+import { renderInline } from "../lib/inlineMarkdown";
 
 export default function BlogPost() {
   const { slug } = useParams();
@@ -172,7 +173,7 @@ export default function BlogPost() {
                       {/* Text Block */}
                       {block.type === 'text' && (
                         <p className="text-base text-foreground leading-relaxed whitespace-pre-wrap">
-                          {block.content}
+                          {renderInline(block.content, block.id)}
                         </p>
                       )}
 
