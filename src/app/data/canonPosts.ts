@@ -5,6 +5,1111 @@ import type { BlogPost } from './blog';
 
 export const canonPosts: BlogPost[] = [
   {
+    "id": "canon-002",
+    "title": "Training Designers for the Rooms That Matter",
+    "excerpt": "Forming the consequential designer: what design education, recruitment and institutions must do to prepare designers for the public systems people cannot leave.",
+    "date": "December 19, 2026",
+    "readTime": "26 min read",
+    "tags": [
+      "Public Systems",
+      "Design Education",
+      "Leadership"
+    ],
+    "category": "DPI & Governance",
+    "slug": "training-designers-for-the-rooms-that-matter",
+    "image": "/blog/training-designers-for-the-rooms-that-matter/cover.jpg",
+    "content": [
+      {
+        "id": "tdrm-001",
+        "type": "text",
+        "content": "*Forming the consequential designer*"
+      },
+      {
+        "id": "tdrm-002",
+        "type": "text",
+        "content": "A companion to [The User Who Cannot Leave](/blog/the-user-who-cannot-leave) (Article 001)."
+      },
+      {
+        "id": "tdrm-003",
+        "type": "heading",
+        "content": "I. The Beautiful Portfolio",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tdrm-004",
+        "type": "image",
+        "content": "/blog/training-designers-for-the-rooms-that-matter/fig-01.webp",
+        "metadata": {
+          "alt": "Illustration: a design lead in conversation with two young designers at a table"
+        }
+      },
+      {
+        "id": "tdrm-005",
+        "type": "text",
+        "content": "When I joined the organisation in December 2023, there was no consciously articulated understanding of the kind of designer its work demanded. Before my arrival, the design function had largely depended on interns and very junior practitioners. The company was building technology for consequential environments, but the immediate expectation of design was considerably narrower: engineers needed someone to design the screens."
+      },
+      {
+        "id": "tdrm-006",
+        "type": "text",
+        "content": "The distinction between designing a screen and understanding the world in which that screen would operate had not yet become an organisational concern. Some of the young designers I encountered had come to UX from engineering, through a creative inclination and a certification course. They could work with the tools. What surprised me was how little some knew about the world beyond them. In conversations, I encountered candidates unfamiliar with the location of major Indian cities and states, or with developments in public life that bore directly on the work we were doing."
+      },
+      {
+        "id": "tdrm-007",
+        "type": "text",
+        "content": "This was not a question of scoring well in a general-knowledge examination. A designer need not know every district in India. But a designer who is to work on the country's public systems must possess a curiosity about the country itself: its people, geography, institutions, languages and the conditions under which its citizens live. Without that curiosity, research becomes an assigned procedure rather than a habit of mind."
+      },
+      {
+        "id": "tdrm-008",
+        "type": "text",
+        "content": "When I was entrusted with leading the design team under the CTO, the question became practical. Our resources were limited. Ordinarily, we could afford designers with two or three years of experience at most. We could not simply purchase the maturity the work required. We had to recognise the potential for it."
+      },
+      {
+        "id": "tdrm-009",
+        "type": "heading",
+        "content": "What a portfolio cannot tell you",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tdrm-010",
+        "type": "text",
+        "content": "The recruitment process we developed began well before the design assignment. A structured application asked candidates about their understanding of society, their communication, interest in research, willingness to travel and ability to work across languages and cultures. We then used two design tests and conversations to assess their ability to think, communicate and work with others. Competence in Figma was essential; it was not sufficient."
+      },
+      {
+        "id": "tdrm-011",
+        "type": "text",
+        "content": "We received applications from established institutions, from younger design schools and from the growing UI/UX training ecosystem. Some had beautiful portfolios. Some had polished presentations and excellent craft. But a portfolio, by its nature, presents a problem after the uncertainty has been removed. It tells me how a designer represents the work. It does not necessarily tell me how that person responds when the brief is incomplete, an engineer disagrees, a public official cannot provide access, or a citizen makes nonsense of the designer's assumptions."
+      },
+      {
+        "id": "tdrm-012",
+        "type": "text",
+        "content": "One young designer we hired was from Chennai, with about a year's experience. His ability to communicate and his familiarity with the place mattered. Another came from Kerala. His brother was a police officer and his father a forest guard. He had grown up near the culture of law enforcement and security. That exposure gave him a context for understanding the work that an interface assignment alone could not reveal. A third designer, with five years of experience and international exposure, excelled in the assignments and in communication. We could not retain her for long. Her expectations were higher, our resources limited, and the conditions rough."
+      },
+      {
+        "id": "tdrm-013",
+        "type": "text",
+        "content": "I do not regard family background, travel opportunities or eloquence as qualifications in themselves. The relevant capacities are observable: curiosity, the willingness to listen, intellectual humility, perseverance and the ability to learn across difference. Those can be cultivated in people from very different circumstances."
+      },
+      {
+        "id": "tdrm-014",
+        "type": "text",
+        "content": "The recruitment exercise made a second problem visible. We were not simply looking for designers who could function inside an established culture of design. We needed people who could help build a system that would honour good design. It did not yet exist."
+      },
+      {
+        "id": "tdrm-015",
+        "type": "heading",
+        "content": "The intern who stayed",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tdrm-016",
+        "type": "text",
+        "content": "One design intern made me reconsider what I was looking for. When he started, I considered him the weakest member of the team. He struggled considerably with communication and confidence. He was not the obvious candidate to carry the work forward. Yet there was a fire in him: a willingness to persist through the toughest periods. When the team changed, he was the only one from that earlier team who remained and became part of the new one."
+      },
+      {
+        "id": "tdrm-017",
+        "type": "text",
+        "content": "I do not offer his story as proof that the least polished candidate will become the most capable designer. Nor does survival by itself prove competence or justify difficult working conditions. It does, however, expose a limitation in judging a young person at a single moment. The potential to develop is not always visible in the performance of abilities already acquired."
+      },
+      {
+        "id": "tdrm-018",
+        "type": "text",
+        "content": "In recruiting for this work, I would look for five things beyond the portfolio. None requires a particular social background, accent or pedigree. Each can be explored through a structured conversation and a short, realistic problem."
+      },
+      {
+        "id": "tdrm-019",
+        "type": "text",
+        "content": "**Intellectual curiosity.** Does the candidate ask what is not known, seek context and resist premature conclusions?\n**Civic awareness.** Can they explain how a public service works, or identify what they would need to learn about it?\n**Resilience in uncertainty.** Can they stay engaged when the task is incomplete or contradictory, and recognise when to seek help?\n**Intellectual humility.** Can they listen, acknowledge an error and change a judgement in response to evidence?\n**Communication.** Can they explain their reasoning clearly, listen across differences and develop shared understanding?"
+      },
+      {
+        "id": "tdrm-020",
+        "type": "text",
+        "content": "*The capacity to become a designer is not always visible in the design work someone has already done.*"
+      },
+      {
+        "id": "tdrm-021",
+        "type": "image",
+        "content": "/blog/training-designers-for-the-rooms-that-matter/fig-02.webp",
+        "metadata": {
+          "alt": "Diagram: potential is not a snapshot. Entry with low confidence and communication difficulties; persistence through change; continuity in the new team"
+        }
+      },
+      {
+        "id": "tdrm-022",
+        "type": "heading",
+        "content": "II. The Smallest Room in the House",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tdrm-023",
+        "type": "text",
+        "content": "Design schools are not foolish. The visible labour market, competition for placements, portfolio reviews and awards give students good reasons to become fluent in polished artefacts. Commercial craft matters, and a school that ignored it would fail its graduates. The danger is not in teaching it. The danger is in mistaking one environment of practice for the full territory of design."
+      },
+      {
+        "id": "tdrm-024",
+        "type": "text",
+        "content": "Donald Schön described the contrast between tractable professional problems and the less determinate terrain where technical expertise alone cannot settle what ought to be done. [1] His metaphor of the high ground and the swamp is useful here, not because all consumer work is simple or all public work difficult, but because public institutions frequently combine competing purposes, unequal authority, uncertainty and obligations to people who cannot leave."
+      },
+      {
+        "id": "tdrm-025",
+        "type": "text",
+        "content": "Article 001 argued that the absence of an alternative creates an obligation for the designer. This article asks what education must do to prepare a person to carry it. The answer cannot be another course in design thinking detached from the conditions of the work."
+      },
+      {
+        "id": "tdrm-026",
+        "type": "text",
+        "content": "India is not without institutions that recognise this. NID's DESIS Lab describes social innovation and grassroots-oriented work; its Design Education programme explicitly acknowledges pedagogy as a professional discipline. Government initiatives such as the National Initiative for Design Innovation and UX4G have created avenues for learning and capability building. [2–4] The question is whether sustained exposure to consequential work becomes a normal part of the formation of designers, rather than an exceptional opportunity available to some."
+      },
+      {
+        "id": "tdrm-027",
+        "type": "text",
+        "content": "My concern is that research can become a ritual: a few interviews, a persona, a journey map and a predetermined solution. The problem is not the use of these methods but their superficial application. If the student has not understood the society, the institution or the circumstances of the person before them, a beautifully documented process may still lead to a poor judgement. Intellectual and ethical formation deserves as much deliberate attention as visual craft."
+      },
+      {
+        "id": "tdrm-028",
+        "type": "text",
+        "content": "**Craft:** quality of execution · **Context:** knowledge of the world · **Disposition:** ethical formation"
+      },
+      {
+        "id": "tdrm-029",
+        "type": "text",
+        "content": "*What a school repeatedly rewards becomes part of a student's understanding of what the profession is for.*"
+      },
+      {
+        "id": "tdrm-030",
+        "type": "heading",
+        "content": "A foundation wider than design",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tdrm-031",
+        "type": "text",
+        "content": "The designer of public systems cannot acquire enough understanding of India through interface exercises alone. I would make the following fields part of foundational design education, not as a burden of facts to memorise but as ways to interpret the country and the consequences of intervention."
+      },
+      {
+        "id": "tdrm-032",
+        "type": "text",
+        "content": "**History, geography and culture.** Understand how settlement, language, social practices and regional histories shape access to services.\n**Sociology and behaviour.** Study social relationships, institutions, trust and the reasons people act differently in different circumstances.\n**Constitution and administration.** Understand rights, public mandates, administrative tiers, authority, accountability and avenues of redress.\n**Economics and development.** Examine livelihoods, public expenditure, distribution, scarcity and the cost of service failure to a household.\n**Technology and systems.** Read architectures, dependencies, data flows and failure modes; learn enough to converse rigorously with engineers.\n**Ethics and philosophy.** Examine duties, consequences, dignity and intellectual integrity; compare Indian and international traditions of thought.\n**Current affairs and geopolitics.** Follow public developments and consider how technological dependencies, policy changes and global events affect institutions."
+      },
+      {
+        "id": "tdrm-033",
+        "type": "text",
+        "content": "Teachers need not turn designers into historians, economists or administrators. They should help students ask better questions of those disciplines. The test is whether a student can draw upon this knowledge in a real design decision, distinguish evidence from assumption and remain willing to learn."
+      },
+      {
+        "id": "tdrm-034",
+        "type": "heading",
+        "content": "From first principles",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tdrm-035",
+        "type": "image",
+        "content": "/blog/training-designers-for-the-rooms-that-matter/fig-03.webp",
+        "metadata": {
+          "alt": "Illustration: students and a teacher gathered around a model of a public building"
+        }
+      },
+      {
+        "id": "tdrm-036",
+        "type": "text",
+        "content": "Learning is shaped by the conditions under which it takes place. Research on learning transfer distinguishes being able to perform in familiar conditions from adapting knowledge to unfamiliar ones. [5] A student who has repeatedly practised clean briefs, readily available users and rapid demonstrations may be capable in those circumstances yet need substantial additional preparation elsewhere."
+      },
+      {
+        "id": "tdrm-037",
+        "type": "text",
+        "content": "The remedy is to change the conditions of practice, not to lower the standard of craft. Put a fragmented institution, incomplete evidence, an inherited system, a person unlike the designer and meaningful constraints into the studio. Make the student justify a decision and revise it when new information arrives. Preserve the right to ask what is not known."
+      },
+      {
+        "id": "tdrm-038",
+        "type": "heading",
+        "content": "The four fluencies of consequential design",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "tdrm-039",
+        "type": "text",
+        "content": "Institutional fluency reads the organisation. Constraint fluency works within real limits while questioning avoidable ones. Plural fluency recognises the diversity of lives a design must accommodate. Consequence fluency follows the effects of decisions beyond the artefact."
+      },
+      {
+        "id": "tdrm-040",
+        "type": "text",
+        "content": "These are not personality types. They are capacities that can be developed, practised and assessed. Beneath them lies a harder responsibility: to cultivate a disposition that values the quality of the public outcome even when the outcome brings no glory to the designer."
+      },
+      {
+        "id": "tdrm-041",
+        "type": "heading",
+        "content": "Before the first screen",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tdrm-042",
+        "type": "text",
+        "content": "My preference is for a period of authorised field immersion before a substantial design project begins. The student enters the environment not as a consultant with a solution, but as a learner whose first duty is to understand."
+      },
+      {
+        "id": "tdrm-043",
+        "type": "text",
+        "content": "**01 Observe.** Watch a service in ordinary operation without intervening. Record what happens, including workarounds, delays and uncertainty. Separate observation from interpretation.\n**02 Read the institution.** Trace roles, hierarchy, mandates, handovers and decision rights. Find out who can authorise a change and who must operate it.\n**03 Follow frontline work.** With appropriate permission, study the demands on the worker: workload, interruptions, tools, difficult decisions and competing priorities.\n**04 Listen to citizens.** Understand lived realities through patient, respectful conversations across language, geography and social circumstances. Arrange interpretation and accessible participation where needed.\n**05 Make knowledge visible.** Produce an evidence record, a service and authority map, a list of unknowns, and a problem statement that users and institutional partners can review."
+      },
+      {
+        "id": "tdrm-044",
+        "type": "text",
+        "content": "Curiosity is the beginning of research, patience is its discipline, and the ability to communicate across differences is what makes it useful. Students should learn to notice before they classify and to listen before they propose. The first deliverable ought to demonstrate understanding, not a redesigned screen."
+      },
+      {
+        "id": "tdrm-045",
+        "type": "text",
+        "content": "Access must be authorised and proportionate to the learning purpose. In sensitive environments, observe only what is permitted, obtain consent where appropriate, protect personal data and avoid disrupting public work. If access cannot be arranged, disclose the limitation and use approved material without pretending it is firsthand research."
+      },
+      {
+        "id": "tdrm-046",
+        "type": "image",
+        "content": "/blog/training-designers-for-the-rooms-that-matter/fig-04.webp",
+        "metadata": {
+          "alt": "Diagram: four complementary lenses for the same public service. Institutional: who holds authority? Constraint: what limits the work? Plural: whose lives must it serve? Consequence: what happens after a decision?"
+        }
+      },
+      {
+        "id": "tdrm-047",
+        "type": "heading",
+        "content": "III. Reading the Institution",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tdrm-048",
+        "type": "image",
+        "content": "/blog/training-designers-for-the-rooms-that-matter/fig-05.webp",
+        "metadata": {
+          "alt": "Illustration: students mapping links between buildings on a model of a town"
+        }
+      },
+      {
+        "id": "tdrm-049",
+        "type": "text",
+        "content": "*Institutional fluency*"
+      },
+      {
+        "id": "tdrm-050",
+        "type": "text",
+        "content": "A public system is not simply a service with a complicated interface. It is a network of authority, mandates, budgets, staffing, incentives and histories. A designer may understand the citizen's frustration perfectly and still produce a solution that cannot be implemented. A civil servant who appears reluctant to change a process may be answerable to an audit, a regulation or a superior whose requirements the designer has not yet understood."
+      },
+      {
+        "id": "tdrm-051",
+        "type": "text",
+        "content": "The American health insurance marketplace provides a useful example. After HealthCare.gov's troubled launch in October 2013, the US Government Accountability Office identified weaknesses in contract planning, oversight and technical requirements. [6] The interface was only the most visible point of failure. An institution had to coordinate procurement, software delivery, capacity and responsibility for the service."
+      },
+      {
+        "id": "tdrm-052",
+        "type": "text",
+        "content": "The designer need not become a lawyer, a procurement officer or a systems engineer. But they must be able to read those worlds, speak to people who inhabit them and understand who can authorise what."
+      },
+      {
+        "id": "tdrm-053",
+        "type": "heading",
+        "content": "In the studio",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "tdrm-054",
+        "type": "text",
+        "content": "Ask students to trace a real service from an application to a decision and an appeal. Require an institutional map, a record of dependencies and the identification of a person or body responsible for each material decision. Ask them to distinguish authority that is documented from authority they merely assume."
+      },
+      {
+        "id": "tdrm-055",
+        "type": "text",
+        "content": "The assessment is not the elegance of the map. It is whether the proposed intervention could actually be owned, funded, operated and corrected."
+      },
+      {
+        "id": "tdrm-056",
+        "type": "heading",
+        "content": "IV. Designing Into Constraint",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tdrm-057",
+        "type": "image",
+        "content": "/blog/training-designers-for-the-rooms-that-matter/fig-06.webp",
+        "metadata": {
+          "alt": "Illustration: students building and testing a model access ramp"
+        }
+      },
+      {
+        "id": "tdrm-058",
+        "type": "text",
+        "content": "*Constraint fluency*"
+      },
+      {
+        "id": "tdrm-059",
+        "type": "text",
+        "content": "Public work begins with what another generation has already built. A legacy system, an intermittent connection, a statutory form, a security procedure or an exhausted operator may not be negotiable on the designer's timescale. The blank canvas is a luxury the institution rarely offers."
+      },
+      {
+        "id": "tdrm-060",
+        "type": "text",
+        "content": "Yet not every constraint deserves the same deference. A statutory requirement is not a software vendor's preference. An operational necessity is not an inherited habit. A restriction that protects the citizen is not the same as one that protects an inefficient arrangement from scrutiny. Good design requires the judgement to tell the difference."
+      },
+      {
+        "id": "tdrm-061",
+        "type": "text",
+        "content": "The danger in celebrating constraint is that it can become an excuse to accept institutional failures. The danger in ignoring it is that the designer produces an immaculate artefact that dies at implementation. The craft lies between them: preserve the legitimate requirement, question the unnecessary burden, and work toward a practicable improvement."
+      },
+      {
+        "id": "tdrm-062",
+        "type": "heading",
+        "content": "In the studio",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "tdrm-063",
+        "type": "text",
+        "content": "Give students an inherited service, a fixed budget, a documented mandate and a realistic operational limit. Have them maintain a constraint register: what is required, what is assumed, who owns it, and whether it can be challenged. Ask for alternatives including an incremental change and a non-digital intervention. Test the proposal with the people who must operate it."
+      },
+      {
+        "id": "tdrm-064",
+        "type": "text",
+        "content": "The student must explain not simply what was possible, but what was protected, what was compromised, and why."
+      },
+      {
+        "id": "tdrm-065",
+        "type": "heading",
+        "content": "Design, engineering and intelligence",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tdrm-066",
+        "type": "text",
+        "content": "A sprint that begins with a demonstration of what AI can do has already framed the problem around the technology. In the organisation, sprint discussions repeatedly began with AI capabilities rather than a sufficiently researched understanding of the user environment. The starting question should be what the citizen or operator needs to accomplish, what obstructs them, and which part of that difficulty a technology can actually resolve."
+      },
+      {
+        "id": "tdrm-067",
+        "type": "text",
+        "content": "Designers must acquire genuine technical literacy. Engineering is not an adversary, and design is not the decoration of engineering's output. Both disciplines must be able to interrogate the other: designers must understand implementation, and engineers must understand the environment in which their implementation will operate."
+      },
+      {
+        "id": "tdrm-068",
+        "type": "text",
+        "content": "**1 Establish the need.** Designers and institutional partners agree on the problem with evidence from users before selecting a solution.\n**2 Compare means.** Designers and engineers compare changes to process, ordinary software and AI-enabled approaches against the same human and operational requirements.\n**3 Test the limits.** Assess reliability, error handling, accessibility, security, privacy and human review. Establish what should happen when the system is uncertain or unavailable.\n**4 Review consequences.** Evaluate the proposal jointly with legitimate users, frontline operators and institutional decision-makers. Revisit it if evidence contradicts the original assumptions."
+      },
+      {
+        "id": "tdrm-069",
+        "type": "text",
+        "content": "This is not a rejection of AI. It is the discipline necessary to use it intelligently. A capable technology deserves a capable judgement about where it belongs. A designer should have sufficient autonomy to challenge a technology-first brief, and sufficient technical understanding to offer a credible alternative."
+      },
+      {
+        "id": "tdrm-070",
+        "type": "image",
+        "content": "/blog/training-designers-for-the-rooms-that-matter/fig-07.webp",
+        "metadata": {
+          "alt": "Diagram: from technology-first to problem-first collaboration. Technology first goes from AI capability to feature idea to seeking a use case; problem first goes from user evidence to design and engineering comparing options to testing with users. AI is one possible means, not the starting requirement"
+        }
+      },
+      {
+        "id": "tdrm-071",
+        "type": "heading",
+        "content": "V. The User Unlike You",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tdrm-072",
+        "type": "image",
+        "content": "/blog/training-designers-for-the-rooms-that-matter/fig-08.webp",
+        "metadata": {
+          "alt": "Illustration: students listening to older community members, one in a wheelchair"
+        }
+      },
+      {
+        "id": "tdrm-073",
+        "type": "text",
+        "content": "*Plural fluency*"
+      },
+      {
+        "id": "tdrm-074",
+        "type": "text",
+        "content": "It takes little imagination to design for someone whose circumstances resemble one's own. The greater educational challenge is to encounter the person who speaks another language, has a different relationship with technology, cannot read a lengthy form, shares a device, or has learned through experience not to trust the institution asking for information."
+      },
+      {
+        "id": "tdrm-075",
+        "type": "text",
+        "content": "India's Constitution recognises 22 languages in its Eighth Schedule, and everyday linguistic diversity extends beyond that list. [7] A public service must be designed in the presence of this plurality, not with an imagined uniform citizen as its default. Nor should literacy, geography or disability become a shorthand for inability. People develop ways of navigating the world that an unfamiliar designer may fail to notice."
+      },
+      {
+        "id": "tdrm-076",
+        "type": "text",
+        "content": "This is what I looked for when I asked candidates whether they were willing to travel and learn across languages and regions. Multilingualism is useful, but the underlying capacity is more fundamental: the willingness to be a stranger in someone else's world and to learn how that world works."
+      },
+      {
+        "id": "tdrm-077",
+        "type": "heading",
+        "content": "In the studio",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "tdrm-078",
+        "type": "text",
+        "content": "Require students to study the same service in distinct contexts, with consent and accessible participation. Include the frontline operator as well as the citizen. Examine language, connectivity, assistance, privacy and the cost of errors. Where direct access is not authorised, document the limits of proxies and avoid claiming that simulation equals research."
+      },
+      {
+        "id": "tdrm-079",
+        "type": "text",
+        "content": "Assess whether the design extends real capability across varied circumstances, including people least well served by its default assumptions."
+      },
+      {
+        "id": "tdrm-080",
+        "type": "heading",
+        "content": "VI. The Long, Invisible Clock",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tdrm-081",
+        "type": "image",
+        "content": "/blog/training-designers-for-the-rooms-that-matter/fig-09.webp",
+        "metadata": {
+          "alt": "Illustration: students and a teacher studying a service journey laid out on a table"
+        }
+      },
+      {
+        "id": "tdrm-082",
+        "type": "text",
+        "content": "*Consequence fluency*"
+      },
+      {
+        "id": "tdrm-083",
+        "type": "text",
+        "content": "The most consequential outcome of a design may be an event that never happens. The mistaken identity that is corrected before action. The application that does not disappear. The person who can finally obtain a service without an intermediary. Some of these effects can be measured quickly. Others emerge over years; some remain difficult to attribute to a single intervention."
+      },
+      {
+        "id": "tdrm-084",
+        "type": "text",
+        "content": "The designer must learn to distinguish the performance of the interface from the performance of the service and the consequences for the person. A quick transaction does not necessarily mean a just decision. A high completion rate can conceal the people who never reached the form. Measuring success requires asking who is excluded, what occurs when the system fails and whether the person has a viable means of redress."
+      },
+      {
+        "id": "tdrm-085",
+        "type": "text",
+        "content": "This fluency includes teachable skills: risk analysis, accessibility evaluation, outcome measurement, failure recovery and ethical reasoning. But an assessment can only reveal how a student has acted in given circumstances, not guarantee the depth of their future professional commitment."
+      },
+      {
+        "id": "tdrm-086",
+        "type": "heading",
+        "content": "In the studio",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "tdrm-087",
+        "type": "text",
+        "content": "Ask students to create a consequence register. For each design decision, identify intended benefits, unintended harms, affected groups, unknowns and safeguards. Establish baseline measures and a realistic plan for testing and monitoring. Include errors avoided, successful recovery, accessibility and complaints. Document what a prototype cannot establish."
+      },
+      {
+        "id": "tdrm-088",
+        "type": "text",
+        "content": "The designer's responsibility does not cease when the work looks complete. It extends to the people who must live with what the work has become."
+      },
+      {
+        "id": "tdrm-089",
+        "type": "heading",
+        "content": "Assess the judgement, not only the artefact",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tdrm-090",
+        "type": "text",
+        "content": "A consequential design studio must still insist on excellent craft. But a polished screen cannot compensate for a misunderstood institution, a weak research process or an intervention that makes a vulnerable person's task harder. I would assess these dimensions together, and require a student to make the evidence for each visible."
+      },
+      {
+        "id": "tdrm-091",
+        "type": "text",
+        "content": "**Research and context.** Quality of observation; understanding of people, authority and constraints; honesty about gaps in evidence.\n**Reasoning and judgement.** Ability to explain decisions, consider alternatives and revise assumptions.\n**Competing priorities.** Recognition of legitimate mandates and constraints; defensible trade-offs and the interests of affected groups.\n**User and institutional outcomes.** Evidence of usability, accessibility, recovery from failure and practicability; a credible plan to measure impact after implementation.\n**Iteration and criticism.** How the student responds to feedback, unexpected findings and unsuccessful attempts.\n**Craft and execution.** Clarity, consistency, accessibility and technical quality of the final artefact, with sufficient detail for implementation."
+      },
+      {
+        "id": "tdrm-092",
+        "type": "text",
+        "content": "Assess the work across the project, not only during the final jury. Require intermediate critique, a decision log and a reflection on what changed. Evaluate impact honestly: a prototype can demonstrate comprehension or usability under test conditions; it cannot establish population-scale outcomes before deployment."
+      },
+      {
+        "id": "tdrm-093",
+        "type": "text",
+        "content": "*Reward the student for the quality of the judgement that produced the design, as much as for the design that judgement produced.*"
+      },
+      {
+        "id": "tdrm-094",
+        "type": "heading",
+        "content": "VII. Caught, Not Taught",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tdrm-095",
+        "type": "text",
+        "content": "*Competence can be taught.\nJudgement must be exercised.\nDisposition must be cultivated.*"
+      },
+      {
+        "id": "tdrm-096",
+        "type": "text",
+        "content": "Schön's reflective practicum places learners in a setting where they can experiment with professional judgement under coaching. [1] The related idea of cognitive apprenticeship makes expert reasoning visible: the learner observes, attempts, articulates and reflects, with support gradually withdrawn. [8] Neither approach is a claim that a student can acquire expertise merely by standing beside an expert."
+      },
+      {
+        "id": "tdrm-097",
+        "type": "text",
+        "content": "Indian traditions of learning can provide a foundational language for ethical formation alongside contemporary pedagogies. I use four terms as lenses on practice, not as a claim that India possessed one historical system of design education."
+      },
+      {
+        "id": "tdrm-098",
+        "type": "image",
+        "content": "/blog/training-designers-for-the-rooms-that-matter/fig-10.webp",
+        "metadata": {
+          "alt": "Illustration: a student reading at a desk by an open doorway"
+        }
+      },
+      {
+        "id": "tdrm-099",
+        "type": "heading",
+        "content": "अधिकार adhikāra / Readiness and responsibility",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "tdrm-100",
+        "type": "text",
+        "content": "The word can denote entitlement, qualification or authority. [9] In this educational context, it invites us to think about readiness to undertake the work. A teacher is responsible not only for recognising readiness but for helping it develop. A recruitment process should look for evidence of learning potential, not social privilege or ideological agreement."
+      },
+      {
+        "id": "tdrm-101",
+        "type": "image",
+        "content": "/blog/training-designers-for-the-rooms-that-matter/fig-11.webp",
+        "metadata": {
+          "alt": "Illustration: a hand arranging a sequence of small block stairs"
+        }
+      },
+      {
+        "id": "tdrm-102",
+        "type": "heading",
+        "content": "अभ्यास abhyāsa / Disciplined practice",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "tdrm-103",
+        "type": "text",
+        "content": "The Bhagavad Gītā associates sustained practice with the discipline of the mind. [10] The application to design is an analogy: repeated encounters with evidence, resistance and correction can develop habits of attention that a single workshop cannot."
+      },
+      {
+        "id": "tdrm-104",
+        "type": "text",
+        "content": "Practice should involve more than repeating a design exercise until it looks polished. It should expose the student to feedback that may unsettle their first judgement: a contradictory interview, an unavailable resource, a process that breaks under ordinary conditions, a colleague who sees an overlooked risk. Let students attempt a response, examine its shortcomings and attempt a better one. A school can cultivate this discipline by rewarding the quality of revision, not simply the confidence of the first presentation."
+      },
+      {
+        "id": "tdrm-105",
+        "type": "image",
+        "content": "/blog/training-designers-for-the-rooms-that-matter/fig-12.webp",
+        "metadata": {
+          "alt": "Diagram: abhyāsa as a learning cycle. Attempt a considered response, encounter evidence, reflect on the shortcomings, revise, and repeat"
+        }
+      },
+      {
+        "id": "tdrm-106",
+        "type": "heading",
+        "content": "The disposition of the practitioner",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tdrm-107",
+        "type": "image",
+        "content": "/blog/training-designers-for-the-rooms-that-matter/fig-13.webp",
+        "metadata": {
+          "alt": "Illustration: an older practitioner working on a model while a student watches closely"
+        }
+      },
+      {
+        "id": "tdrm-108",
+        "type": "heading",
+        "content": "गुरु–शिष्य guru–śiṣya / Learning in relationship",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "tdrm-109",
+        "type": "text",
+        "content": "A learner observes how a practitioner attends to the problem, handles disagreement and changes a judgement when the evidence demands it. Contemporary mentorship must also protect independent thought and the right to challenge authority. Proximity to a mentor is insufficient when the mentor's example is poor."
+      },
+      {
+        "id": "tdrm-110",
+        "type": "text",
+        "content": "The mentor's responsibility is to expose a young person to the complexity of practice, to explain the reasons for a decision and to challenge that person's assumptions through dialogue. Responsibility should be entrusted gradually, in proportion to demonstrated readiness and with supervision appropriate to the consequences of the work. The objective is to teach a person how to think, not what to think."
+      },
+      {
+        "id": "tdrm-111",
+        "type": "image",
+        "content": "/blog/training-designers-for-the-rooms-that-matter/fig-14.webp",
+        "metadata": {
+          "alt": "Diagram: mentorship, where responsibility grows with demonstrated readiness. Observe, attempt under guidance, challenge with evidence, own bounded responsibility"
+        }
+      },
+      {
+        "id": "tdrm-112",
+        "type": "image",
+        "content": "/blog/training-designers-for-the-rooms-that-matter/fig-15.webp",
+        "metadata": {
+          "alt": "Illustration: a student with a backpack walking along a tree-lined path"
+        }
+      },
+      {
+        "id": "tdrm-113",
+        "type": "heading",
+        "content": "श्रद्धा śraddhā / Sustained commitment",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "tdrm-114",
+        "type": "text",
+        "content": "In the Gītā, śraddhā is related to faith and the pursuit of knowledge. [10] Here I use it in a contemporary professional sense: confidence that careful work on a difficult public problem is worth the time it requires. It is not blind loyalty to an organisation or an excuse for sacrifice without support."
+      },
+      {
+        "id": "tdrm-115",
+        "type": "text",
+        "content": "The same principle applies to the faculty of a school. What they treat as important, what they insist on knowing before making a decision, whose inconvenience they refuse to ignore: these teach even when nothing is being formally taught. We cannot assess the inner life of a student. We can assess the conduct made possible by that orientation."
+      },
+      {
+        "id": "tdrm-116",
+        "type": "text",
+        "content": "The mentor must make their reasoning visible and their authority accountable. This is why guided practice, feedback and reflection belong within the curriculum, not alongside it as informal enrichment."
+      },
+      {
+        "id": "tdrm-117",
+        "type": "text",
+        "content": "India's pedagogical and ethical traditions are not a substitute for comparative inquiry. A learner should be free to examine where these ideas converge with or differ from contemporary international approaches. Their significance lies in the conduct they cultivate: an independent thinker, a compassionate human being, a professional with the courage to defend a considered judgement, and a lifelong learner."
+      },
+      {
+        "id": "tdrm-118",
+        "type": "heading",
+        "content": "Institutions that build the rooms",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tdrm-119",
+        "type": "text",
+        "content": "The British Government Digital Service's Academy reported training 10,000 learners by its fifth year in 2019, across digital and technology skills. The contemporary Government School of Design describes a model combining practice, peer learning and professional development for civil servants. [11,12] In America, the launch of the US Digital Service in 2014 and the establishment of 18F showed how design and technical expertise could be brought closer to federal service delivery. [13,14] They also demonstrate the fragility of institutional capacity: 18F's team was dismantled in 2025. [15]"
+      },
+      {
+        "id": "tdrm-120",
+        "type": "text",
+        "content": "India offers a different example. Barefoot College in Tilonia documented residential training in solar engineering for rural women with varying levels of literacy. [16] It challenges the assumption that formal credentials alone determine who can develop technical capability. The comparison is not that solar engineering and consequential design are identical. It is that sustained practical learning, in conditions meaningful to the learner, can develop competence that conventional selection mechanisms may overlook."
+      },
+      {
+        "id": "tdrm-121",
+        "type": "text",
+        "content": "These examples do not prove that any apprenticeship automatically forms an ethically responsible designer. They show that organisations can deliberately create conditions for learning. It is surely possible for India's design schools and public institutions to do so together."
+      },
+      {
+        "id": "tdrm-122",
+        "type": "heading",
+        "content": "A practical sequence for the design school",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "tdrm-123",
+        "type": "text",
+        "content": "**01 Observe.** Context study: map institutions, users, mandates and uncertainties.\n**02 Practise.** Supervised public-interest studio: investigate, prototype, test and revise.\n**03 Reflect.** Defend decisions, examine consequences and record limits.\n**04 Return.** Apply the learning in another context; examine what transfers."
+      },
+      {
+        "id": "tdrm-124",
+        "type": "text",
+        "content": "The compulsory public-interest studio is an achievable beginning. It must be preceded by contextual study and followed by reflection. Existing Indian initiatives can be partners rather than treated as if they did not exist. Students deserve supervision, authorised access, resources, realistic briefs and clear protection from being used as unpaid substitutes for permanent staff."
+      },
+      {
+        "id": "tdrm-125",
+        "type": "heading",
+        "content": "A public-interest studio for every student",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tdrm-126",
+        "type": "text",
+        "content": "I would make at least one supervised studio in consequential design a requirement of a design degree. Schools may begin with accessible local partners. The essential condition is that the brief asks the student to understand an actual public purpose, not merely imagine a government-themed application."
+      },
+      {
+        "id": "tdrm-127",
+        "type": "text",
+        "content": "**Rural administration and welfare.** Follow a benefit or certificate journey from application to decision, error correction and appeal.\n**Courts and justice.** Examine the information needs of litigants, advocates and registry staff without accessing confidential case material.\n**Ageing and disability.** Study how assistance, language, accessibility and control over personal decisions influence service use.\n**Police and emergency services.** Study a safe, authorised public-facing workflow such as reporting a loss or requesting assistance.\n**Public health.** Examine a hospital service journey with patient dignity, confidentiality, staff workload and access in view.\n**Disaster management and civic infrastructure.** Consider the clarity and accessibility of public warnings, relief information or public maintenance reporting."
+      },
+      {
+        "id": "tdrm-128",
+        "type": "text",
+        "content": "Different schools will have access to different partners and environments. They should design briefs with clear learning goals, authorised access, a trained supervisor and ethical review appropriate to the task. Each student should produce evidence of the four fluencies and be assessed on the six dimensions of judgement and craft. The six-week Maharashtra brief at the end of this article is one way to translate that proposition into a studio."
+      },
+      {
+        "id": "tdrm-129",
+        "type": "image",
+        "content": "/blog/training-designers-for-the-rooms-that-matter/fig-16.webp",
+        "metadata": {
+          "alt": "Diagram: a supervised studio is a partnership, not a simulated brief. The design school, a public institution, and people and workers together support a student team that investigates, designs and reflects"
+        }
+      },
+      {
+        "id": "tdrm-130",
+        "type": "heading",
+        "content": "From a studio to a national capability",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tdrm-131",
+        "type": "text",
+        "content": "A country's ability to design the systems through which its citizens encounter the state is part of its institutional capability. It should not depend entirely on the initiative of a few designers or the accident of an unusually receptive organisation. I propose six mutually supporting measures for India."
+      },
+      {
+        "id": "tdrm-132",
+        "type": "text",
+        "content": "**Specialised postgraduate study.** Design schools develop programmes in consequential design, bringing policy, technology, research, ethics and multidisciplinary practice together.\n**Institutional partnerships.** Schools and government bodies agree on supervised studios, legitimate user access and useful, bounded problems.\n**Public-interest fellowships.** Fund structured placements for emerging designers and mid-career practitioners, with mentoring and fair compensation.\n**Permanent multidisciplinary teams.** Public institutions build or commission teams with design, engineering, domain, research and operational expertise, with meaningful design participation in decisions.\n**Research centres.** Create or strengthen national centres that study public-service design, accessibility, institutional constraints and outcomes; share non-sensitive findings and methods.\n**Design leadership.** Invest in experienced leaders who can advocate for user research, quality standards, career development and long-term service outcomes."
+      },
+      {
+        "id": "tdrm-133",
+        "type": "text",
+        "content": "These are proposals, not claims about a programme that already exists. Implementation should start with willing institutions and demonstrable learning outcomes, then extend what works. Responsibility is shared: educators form judgement; young designers cultivate it; engineering and recruitment leaders create conditions in which it can develop; public institutions authorise access, decide priorities and remain accountable for consequences."
+      },
+      {
+        "id": "tdrm-134",
+        "type": "heading",
+        "content": "VIII. The Rooms Still Waiting",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tdrm-135",
+        "type": "image",
+        "content": "/blog/training-designers-for-the-rooms-that-matter/fig-17.webp",
+        "metadata": {
+          "alt": "Illustration: students watching an elderly citizen speak with an official at a service counter"
+        }
+      },
+      {
+        "id": "tdrm-136",
+        "type": "text",
+        "content": "The recruiting exercise taught me that selection, formation and sustenance belong to the same question. One may identify a person with curiosity and craft, develop those capacities through experience and still lose that person because the organisation cannot offer the resources or professional conditions the work deserves."
+      },
+      {
+        "id": "tdrm-137",
+        "type": "image",
+        "content": "/blog/training-designers-for-the-rooms-that-matter/fig-18.webp",
+        "metadata": {
+          "alt": "Diagram: a capable designer needs an institution capable of sustaining design. Professional conditions: fair remuneration and dignity, psychological safety, mentorship and career growth. Institutional conditions: authorised access and fieldwork, design autonomy with engineering, leadership accountability. Resilience is not a substitute for these conditions"
+        }
+      },
+      {
+        "id": "tdrm-138",
+        "type": "text",
+        "content": "Resilience is valuable. It is not a justification for a rough workplace. A designer should be able to question a brief without fear, obtain legitimate access to evidence and collaborate with engineering as an equal. Fair remuneration, psychological safety, professional dignity, meaningful assignments, mentorship and a visible path of career advancement are not peripheral benefits. They are conditions for building and retaining capability."
+      },
+      {
+        "id": "tdrm-139",
+        "type": "text",
+        "content": "Organisations should make authorised user access and field visits a normal condition of major projects, not a privilege held only by leadership. They should include design in institutional decisions before the solution has been selected and grant the team the autonomy required to challenge deficient briefs. The leadership of the institution must remain accountable for design quality and the long-term consequences of its work."
+      },
+      {
+        "id": "tdrm-140",
+        "type": "text",
+        "content": "The first step for a school is modest enough to begin: one required studio built around a consequential brief, with a real institutional partner and experienced supervision. Not every student must choose public-sector work. But each should have the opportunity to understand what designing for a person without an alternative entails."
+      },
+      {
+        "id": "tdrm-141",
+        "type": "text",
+        "content": "The deeper thing we can give young designers, alongside their beautiful portfolios, is a reason. Tell them why the systems through which people encounter the state are worth the attention of a capable designer. Then give them the opportunity to experience that work, a mentor who can help them understand it, and an institution that will allow them to do it well."
+      },
+      {
+        "id": "tdrm-142",
+        "type": "text",
+        "content": "**Select:** recognise potential · **Form:** develop judgement · **Sustain:** build the conditions"
+      },
+      {
+        "id": "tdrm-143",
+        "type": "text",
+        "content": "I regard this as a civilisational responsibility. Not because every designer must work for the state, or because the private sector is less worthy of attention, but because the quality of the institutions through which people live together deserves the attention of our most thoughtful practitioners. In India, the project of forming those practitioners belongs to educators, institutions and the profession itself."
+      },
+      {
+        "id": "tdrm-144",
+        "type": "text",
+        "content": "*So put students in the rooms that matter, early. Stand them beside people who carry the disposition. Grade them on the citizen they served, not only on the screen they shipped. Then watch who comes back angrier about the citizen than about the portfolio.*"
+      },
+      {
+        "id": "tdrm-145",
+        "type": "heading",
+        "content": "The Brief — Breaking the Spell of a Digital Arrest",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tdrm-146",
+        "type": "image",
+        "content": "/blog/training-designers-for-the-rooms-that-matter/fig-19.webp",
+        "metadata": {
+          "alt": "Illustration: a young woman helping an older man check a message on his phone"
+        }
+      },
+      {
+        "id": "tdrm-147",
+        "type": "text",
+        "content": "*Maharashtra · six-week supervised studio*"
+      },
+      {
+        "id": "tdrm-148",
+        "type": "text",
+        "content": "A Maharashtra Assembly statement reported 10,505 registered cyber financial fraud cases between January 2025 and May 2026. The figure includes different types of cyber financial fraud, not just digital-arrest scams. [17] The Ministry of Home Affairs has warned citizens about criminals impersonating authorities to coerce payments. [18] In May 2026 the CBI announced ABHAY, a tool for verifying purported CBI notices. [19]"
+      },
+      {
+        "id": "tdrm-149",
+        "type": "text",
+        "content": "The fictional user is a retired person in Pune, frightened by a purported official and convinced that ending a call is an offence. Unlike Article 001's institutionally bound user, this person is being coerced by a false claim of authority. The design task is to restore a safe way to exit, verify and seek help."
+      },
+      {
+        "id": "tdrm-150",
+        "type": "heading",
+        "content": "The design question",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "tdrm-151",
+        "type": "text",
+        "content": "How might a citizen regain the confidence and practical means to interrupt coercion, independently verify authority and access help before financial loss occurs?"
+      },
+      {
+        "id": "tdrm-152",
+        "type": "text",
+        "content": "Propose a coordinated service blueprint linking a bank's fraud-prevention intervention, the helpline or authorised reporting channel, and access to trusted assistance. Consider non-smartphone users, language, disability, privacy and the risk that an inappropriate warning or delay could obstruct a legitimate payment."
+      },
+      {
+        "id": "tdrm-153",
+        "type": "text",
+        "content": "Approach Maharashtra Cyber, a bank's fraud-prevention team, senior citizens' associations and relevant authorised reporting services as prospective partners, not as confirmed participants. Begin with a map of existing official guidance and verification tools rather than inventing a parallel authority."
+      },
+      {
+        "id": "tdrm-154",
+        "type": "heading",
+        "content": "Studio programme and assessment",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tdrm-155",
+        "type": "text",
+        "content": "**Week 1.** Map existing official guidance, service channels and actors.\n**Week 2.** Study varied user contexts through authorised research or consented simulation.\n**Weeks 3–4.** Develop service blueprint and intervention prototypes; identify safeguards.\n**Week 5.** Test comprehension, safe exit and verification with consented participants.\n**Week 6.** Present revised design, implementation dependencies and limits of evidence."
+      },
+      {
+        "id": "tdrm-156",
+        "type": "image",
+        "content": "/blog/training-designers-for-the-rooms-that-matter/fig-20.webp",
+        "metadata": {
+          "alt": "Diagram: conceptual service blueprint for restoring citizen agency. The citizen journey runs interrupt, verify, seek help, recover agency, supported by the bank, an official channel and trusted assistance"
+        }
+      },
+      {
+        "id": "tdrm-157",
+        "type": "heading",
+        "content": "Assess the four fluencies",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tdrm-158",
+        "type": "text",
+        "content": "**Institutional.** Document responsibilities, authority and ownership.\n**Constraint.** Show feasible interventions, trade-offs and operational limits.\n**Plural.** Demonstrate accessibility, linguistic and contextual fit.\n**Consequence.** Evaluate comprehension, recovery, potential harm and evidence limits."
+      },
+      {
+        "id": "tdrm-159",
+        "type": "text",
+        "content": "Apply Chapter VI’s six assessment dimensions alongside the four fluencies."
+      },
+      {
+        "id": "tdrm-160",
+        "type": "heading",
+        "content": "Ethical conditions",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "tdrm-161",
+        "type": "text",
+        "content": "Use fictional or sanitised case materials; never reproduce operational scam scripts, solicit credentials, simulate deceptive calls to unsuspecting people, or use real victim records without authorisation. Role-play only with informed, consenting participants who can stop at any point. Avoid recruiting people presently in distress. Evaluate comprehension, independent verification and safe exit without claiming that a six-week prototype has prevented actual fraud. Treat proposed financial interventions as subject to bank, legal and regulatory review."
+      },
+      {
+        "id": "tdrm-162",
+        "type": "text",
+        "content": "The work is successful when it strengthens the person's agency, while remaining honest about the evidence it has and the consequences it cannot yet establish."
+      },
+      {
+        "id": "tdrm-163",
+        "type": "image",
+        "content": "/blog/training-designers-for-the-rooms-that-matter/fig-21.webp",
+        "metadata": {
+          "alt": "Diagram: what the studio can and cannot establish. Testable in the studio: comprehension of guidance, independent verification, ability to exit safely, usability in consenting role-play. Not established by a prototype: actual fraud prevented, financial losses avoided at scale, real-world institutional outcomes, regulatory acceptance"
+        }
+      },
+      {
+        "id": "tdrm-164",
+        "type": "heading",
+        "content": "References",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tdrm-165",
+        "type": "text",
+        "content": "[1] Schön, Donald A. (1983; 1987). *The Reflective Practitioner*. Basic Books; *Educating the Reflective Practitioner*. Jossey-Bass. [eric.ed.gov](https://eric.ed.gov/?id=ED295518)"
+      },
+      {
+        "id": "tdrm-166",
+        "type": "text",
+        "content": "[2] National Institute of Design. DESIS Lab; M.Des. Design Education programme. [DESIS Lab](https://sites.google.com/nid.edu/niddesislab/home) · [Design Education programme](https://www.nid.edu/academics/programmes/master-of-design-mdes/design-education-mdes.html)"
+      },
+      {
+        "id": "tdrm-167",
+        "type": "text",
+        "content": "[3] Ministry of Education, India. National Initiative for Design Innovation. [education-nidi.in](https://www.education-nidi.in/)"
+      },
+      {
+        "id": "tdrm-168",
+        "type": "text",
+        "content": "[4] Ministry of Electronics and Information Technology, India. UX4G: Skill upgradation. [ux4g.gov.in](https://www.ux4g.gov.in/aboutus/skill-upgradation.php)"
+      },
+      {
+        "id": "tdrm-169",
+        "type": "text",
+        "content": "[5] National Research Council (2000). *How People Learn: Brain, Mind, Experience, and School*. National Academies Press, chapter 3. [doi.org](https://doi.org/10.17226/9853)"
+      },
+      {
+        "id": "tdrm-170",
+        "type": "text",
+        "content": "[6] U.S. Government Accountability Office (2014). Healthcare.gov: Ineffective Planning and Oversight Practices Underscore the Need for Improved Contract Management. GAO-14-694. [gao.gov](https://www.gao.gov/products/gao-14-694)"
+      },
+      {
+        "id": "tdrm-171",
+        "type": "text",
+        "content": "[7] Ministry of Home Affairs, India. Eighth Schedule of the Constitution. [mha.gov.in](https://www.mha.gov.in/sites/default/files/Eighth_Schedule.pdf)"
+      },
+      {
+        "id": "tdrm-172",
+        "type": "text",
+        "content": "[8] Collins, A., Brown, J. S., & Holum, A. (1991). Cognitive Apprenticeship: Making Thinking Visible. *American Educator*, 15(3), 6–11, 38–46. [eric.ed.gov](https://eric.ed.gov/?id=EJ440511)"
+      },
+      {
+        "id": "tdrm-173",
+        "type": "text",
+        "content": "[9] Monier-Williams, M. (1899). *A Sanskrit-English Dictionary*. Digital edition, University of Hyderabad. [sanskrit.uohyd.ac.in](https://sanskrit.uohyd.ac.in/SKT/DICO/index.en.html)"
+      },
+      {
+        "id": "tdrm-174",
+        "type": "text",
+        "content": "[10] *Bhagavad Gītā*, 4.39 and 6.35. IIT Kanpur, Gita Supersite (Sanskrit text and translations). [4.39](https://heritage.iitk.ac.in/SBG/4.39?script=pa) · [6.35](https://heritage.iitk.ac.in/SBG/6.35)"
+      },
+      {
+        "id": "tdrm-175",
+        "type": "text",
+        "content": "[11] Government Digital Service (20 February 2019). GDS Academy turns 5 and celebrates training 10,000 students. [gds.blog.gov.uk](https://gds.blog.gov.uk/2019/02/20/gds-academy-turns-5-and-celebrates-training-10000-students/)"
+      },
+      {
+        "id": "tdrm-176",
+        "type": "text",
+        "content": "[12] UK Government School of Design. About. [schoolofdesign.gov.uk](https://schoolofdesign.gov.uk/about/)"
+      },
+      {
+        "id": "tdrm-177",
+        "type": "text",
+        "content": "[13] United States Digital Service. Mission and history. [usds.gov](https://www.usds.gov/mission)"
+      },
+      {
+        "id": "tdrm-178",
+        "type": "text",
+        "content": "[14] U.S. General Services Administration (19 March 2024). At 10 years, GSA’s tech consulting team 18F celebrates. [gsa.gov](https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/news-releases/at-10-years-gsas-tech-consulting-team-18f-cele-03192024)"
+      },
+      {
+        "id": "tdrm-179",
+        "type": "text",
+        "content": "[15] Reuters (1 March 2025). Musk’s DOGE fires federal tech team that built free tax-filing site. [reuters.com](https://www.reuters.com/world/us/musks-doge-fires-federal-tech-team-that-built-free-tax-filing-site-2025-03-01/)"
+      },
+      {
+        "id": "tdrm-180",
+        "type": "text",
+        "content": "[16] Barefoot College. Annual Report 2008–09. [barefootcollege.org](https://barefootcollege.org/wp-content/uploads/2017/04/2009-annual-report.pdf)"
+      },
+      {
+        "id": "tdrm-181",
+        "type": "text",
+        "content": "[17] Press Trust of India (23 June 2026). Maharashtra reported 10,505 cyber fraud cases in over 1 year, 2,379 accused held: CM Fadnavis. ThePrint. [theprint.in](https://theprint.in/india/maharashtra-reported-10505-cyber-fraud-cases-in-over-1-year-2379-accused-held-cm-fadnavis/2967608/)"
+      },
+      {
+        "id": "tdrm-182",
+        "type": "text",
+        "content": "[18] Press Information Bureau, Ministry of Home Affairs (14 May 2024). Alert against incidents of blackmail and digital arrest. [pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2020570&lang=2&reg=48)"
+      },
+      {
+        "id": "tdrm-183",
+        "type": "text",
+        "content": "[19] Press Information Bureau (15 May 2026). CBI launches ABHAY to verify notices. [pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2261539&lang=2&reg=48)"
+      },
+      {
+        "id": "tdrm-184",
+        "type": "text",
+        "content": "*The recruitment account is based on the author’s firsthand experience. Illustrations are conceptual, not documentary depictions of actual candidates or institutions.*"
+      }
+    ]
+  },
+  {
     "id": "canon-001-part-2",
     "title": "The User Who Cannot Leave, Part 2",
     "excerpt": "Towards a philosophy and practice of consequential design: the new builders, holding a people together, and what designers do with the knowing.",
