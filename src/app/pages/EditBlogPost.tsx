@@ -9,7 +9,7 @@ import {
   Plus, Trash2, Type, Heading2, Image as ImageIcon,
   Music, Video, ChevronUp, ChevronDown, GripVertical
 } from "lucide-react";
-import { blogPosts, BlogPost, ContentBlock } from "../data/blog";
+import { getMergedBlogPosts, BlogPost, ContentBlock } from "../data/blog";
 import { ImageUpload } from "../components/ImageUpload";
 
 export default function EditBlogPost() {
@@ -17,8 +17,8 @@ export default function EditBlogPost() {
   const { slug } = useParams();
   const { store, setStore, loading } = useCMS();
 
-  // Find the blog post
-  const originalPost = blogPosts.find((p) => p.slug === slug);
+  // Find the blog post among hardcoded and CMS-created posts
+  const originalPost = getMergedBlogPosts(store).find((p) => p.slug === slug);
 
   const [editingField, setEditingField] = useState<string | null>(null);
   const [showScrollTop, setShowScrollTop] = useState(false);
@@ -28,11 +28,15 @@ export default function EditBlogPost() {
     supabase.auth.getSession().then(({ data: { session } }) => {
       if (!session) navigate("/admin/login");
     });
-    if (!originalPost) {
+  }, [navigate]);
+
+  useEffect(() => {
+    // Wait for the CMS store to load before deciding the post doesn't exist
+    if (!loading && !originalPost) {
       alert("Blog post not found!");
       navigate("/blog");
     }
-  }, [navigate, originalPost]);
+  }, [navigate, originalPost, loading]);
 
   const getInitialPostData = (): BlogPost => {
     const savedPosts: BlogPost[] = store['cmsBlogPosts'] ?? [];
