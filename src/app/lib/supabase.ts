@@ -10,6 +10,19 @@ export const supabase = createClient(supabaseUrl, supabaseAnonKey);
 export const STORAGE_BUCKET = 'portfolio-uploads';
 
 /**
+ * Read a server response as JSON without throwing when the body is plain text
+ * (e.g. the edge function's "404 Not Found" for a route it doesn't have).
+ */
+async function readJson(response: Response): Promise<any> {
+  const text = await response.text();
+  try {
+    return JSON.parse(text);
+  } catch {
+    return { error: text || `HTTP ${response.status}` };
+  }
+}
+
+/**
  * Upload an image to Supabase Storage via server endpoint (bypasses RLS)
  * @param file - The file to upload
  * @param path - Optional path within the bucket (e.g., 'projects/', 'blog/')
@@ -17,6 +30,20 @@ export const STORAGE_BUCKET = 'portfolio-uploads';
  */
 export async function uploadImage(file: File, path: string = ''): Promise<string> {
   try {
+    return await uploadImageOnce(file, path);
+  } catch (error: any) {
+    // The bucket is created on demand: if it's missing, create it and retry once
+    if (/not found|bucket/i.test(error?.message ?? '')) {
+      await initializeStorage();
+      return await uploadImageOnce(file, path);
+    }
+    console.error('Error uploading image:', error);
+    throw error;
+  }
+}
+
+async function uploadImageOnce(file: File, path: string): Promise<string> {
+  {
     // Upload via server endpoint to bypass RLS
     const formData = new FormData();
     formData.append('file', file);
@@ -31,23 +58,13 @@ export async function uploadImage(file: File, path: string = ''): Promise<string
       body: formData
     });
 
-    const result = await response.json();
+    const result = await readJson(response);
 
     if (!response.ok) {
-      console.error('Upload error:', result);
-
-      // Provide helpful error messages
-      if (result.error?.includes('not found') || result.error?.includes('Bucket')) {
-        throw new Error('Storage bucket not initialized. Please click "Initialize Storage" button in Admin Dashboard.');
-      }
-
       throw new Error(result.error || result.details || 'Upload failed');
     }
 
     return result.url;
-  } catch (error: any) {
-    console.error('Error uploading image:', error);
-    throw error;
   }
 }
 
@@ -67,7 +84,7 @@ export async function deleteImage(url: string): Promise<void> {
       body: JSON.stringify({ url })
     });
 
-    const result = await response.json();
+    const result = await readJson(response);
 
     if (!response.ok) {
       console.error('Delete error:', result);
@@ -80,11 +97,11 @@ export async function deleteImage(url: string): Promise<void> {
 }
 
 /**
- * Initialize storage bucket if it doesn't exist
- * This should be called once on app initialization
+ * Create the storage bucket if it doesn't exist.
+ * Called on demand when an upload finds the bucket missing; throws on failure.
  */
 export async function initializeStorage(): Promise<void> {
-  try {
+  {
     const supabaseUrl = `https://${projectId}.supabase.co`;
     const response = await fetch(`${supabaseUrl}/functions/v1/make-server-79e7cc1a/init-storage`, {
       method: 'POST',
@@ -94,14 +111,10 @@ export async function initializeStorage(): Promise<void> {
       }
     });
 
-    const result = await response.json();
+    const result = await readJson(response);
 
-    if (response.ok) {
-      console.log('Storage initialization:', result.message);
-    } else {
-      console.error('Storage initialization failed:', result.error, result.details);
+    if (!response.ok) {
+      throw new Error(`Storage initialization failed: ${result.error || result.details || response.status}`);
     }
-  } catch (error) {
-    console.error('Error initializing storage:', error);
   }
 }
