@@ -14,6 +14,10 @@
       <meta name="twitter:card" content="summary_large_image" />
       <!-- link-preview:end -->
       <style>html, body { height: 100%; margin: 0; } #root { height: 100%; }</style>
+      <!-- api/page-meta.ts puts each page's text in #prerender for crawlers that
+           don't run JavaScript. Visitors' browsers hide it until React replaces it. -->
+      <script>document.documentElement.className += ' js';</script>
+      <style>.js #prerender { display: none; } #prerender { max-width: 42rem; margin: 0 auto; padding: 1.5rem; font: 1.0625rem/1.6 system-ui, sans-serif; } #prerender img { max-width: 100%; height: auto; }</style>
     </head>
 
     <body>
