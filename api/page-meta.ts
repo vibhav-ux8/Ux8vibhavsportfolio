@@ -6,10 +6,14 @@
 // the public pages here; we fetch the built app shell, put the page's tags
 // into <head> and return it. The browser then boots the React app as usual,
 // and the address bar keeps the original URL.
+//
+// The same response also serves search engines and AI crawlers (GPTBot,
+// ClaudeBot, PerplexityBot...), most of which don't run JavaScript either:
+// it carries schema.org structured data (who wrote what) and the page's text
+// as plain HTML inside <div id="root">, which React replaces on load.
 
 import { getBlogBySlug } from '../src/app/data/blog';
 import {
-  DEFAULT_ABOUT_LEAD,
   DEFAULT_BLOG_DESC,
   DEFAULT_BLOG_TITLE,
   DEFAULT_CONTACT_DESC,
@@ -19,37 +23,40 @@ import {
   DEFAULT_WORK_DESC,
   DEFAULT_WORK_TITLE,
 } from '../src/app/data/pageDefaults';
-import { projectId, publicAnonKey } from '../utils/supabase/info';
+import {
+  SITE_NAME,
+  absoluteUrl,
+  findProject,
+  imageSrc,
+  loadCmsStore,
+  loadShareProjects,
+  publicPosts,
+  publicProjects,
+  text,
+  type ShareProject,
+} from './_lib/site';
+import {
+  aboutData,
+  aboutHtml,
+  blogIndexHtml,
+  contactHtml,
+  homeHtml,
+  postHtml,
+  projectHtml,
+  structuredData,
+  workIndexHtml,
+  type PageKind,
+} from './_lib/render';
 
 export const config = { runtime: 'edge' };
 
-const SITE_NAME = 'Vibhav Kamat';
 // A 1200x630 JPG for pages without their own image. Keep shared images well
 // under 300 KB: WhatsApp drops larger ones.
 const DEFAULT_IMAGE = '/og-image.jpg';
 const SHELL_PATH = '/app-shell.html';
-const CMS_BASE = `https://${projectId}.supabase.co/functions/v1/make-server-79e7cc1a`;
-const TIMEOUT_MS = 2500;
-
-const CMS_KEYS = [
-  'cmsHomeData',
-  'cmsAboutData',
-  'workPageTitle',
-  'workPageDescription',
-  'blogPageTitle',
-  'blogPageDescription',
-  'contactPageTitle',
-  'contactPageDescription',
-  'cmsBlogPosts',
-  'cmsDeletedBlogPosts',
-  'cmsProjectsData',
-  'cmsNewProjects',
-  'cmsDeletedProjects',
-];
 
 const MARKER_BLOCK = /<!-- link-preview:start -->[\s\S]*?<!-- link-preview:end -->/;
-
-type Store = Record<string, any>;
+const EMPTY_ROOT = /<div id="root">\s*<\/div>/;
 
 interface PageMeta {
   /** Used for og:title. */
@@ -60,16 +67,12 @@ interface PageMeta {
   type: 'website' | 'article';
   image?: string;
   tags?: string[];
-}
-
-interface ShareProject {
-  id: string;
-  title: string;
-  description: string;
-  /** Small JPG made at build time (scripts/build-share-meta.mjs). */
-  image?: string;
-  /** The image that JPG was made from. */
-  source?: string;
+  /** What the page is, for its structured data. */
+  page: PageKind;
+  /** The page's content as plain HTML, for crawlers that don't run JavaScript. */
+  body: string;
+  /** For articles: ISO publish date. */
+  published?: string;
 }
 
 function escapeAttr(value: string): string {
@@ -88,96 +91,8 @@ function truncate(value: string, max: number): string {
   return (space > 0 ? cut.slice(0, space) : cut) + '…';
 }
 
-function text(value: unknown, fallback: string): string {
-  return typeof value === 'string' && value.trim() ? value : fallback;
-}
-
-function imageSrc(value: unknown): string | undefined {
-  return typeof value === 'string' && value && !value.startsWith('data:') && !value.startsWith('blob:')
-    ? value
-    : undefined;
-}
-
-function absoluteUrl(src: string | undefined, origin: string): string | null {
-  if (!src) return null;
-  try {
-    return new URL(src, origin).toString();
-  } catch {
-    return null;
-  }
-}
-
 function suffixed(title: string): string {
   return `${title} | ${SITE_NAME}`;
-}
-
-async function fetchWithTimeout(input: string, init: RequestInit = {}): Promise<Response> {
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
-  try {
-    return await fetch(input, { ...init, signal: controller.signal });
-  } finally {
-    clearTimeout(timer);
-  }
-}
-
-// Text edited in the admin CMS lives in Supabase. If that lookup is slow or
-// fails we fall back to the defaults in the code.
-async function loadCmsStore(): Promise<Store> {
-  try {
-    const res = await fetchWithTimeout(`${CMS_BASE}/kv/batch-get`, {
-      method: 'POST',
-      headers: {
-        Authorization: `Bearer ${publicAnonKey}`,
-        'Content-Type': 'application/json',
-      },
-      body: JSON.stringify({ keys: CMS_KEYS }),
-    });
-    if (!res.ok) return {};
-    const { values } = await res.json();
-    return values ?? {};
-  } catch {
-    return {};
-  }
-}
-
-// Case studies are bundled by Vite, so scripts/build-share-meta.mjs writes
-// their titles and image URLs to share-meta.json at build time.
-async function loadShareProjects(origin: string): Promise<ShareProject[]> {
-  try {
-    const res = await fetchWithTimeout(`${origin}/share-meta.json`);
-    if (!res.ok) return [];
-    const { projects } = await res.json();
-    return Array.isArray(projects) ? projects : [];
-  } catch {
-    return [];
-  }
-}
-
-function findProject(id: string, built: ShareProject[], store: Store): ShareProject | undefined {
-  const deleted: string[] = store['cmsDeletedProjects'] ?? [];
-  if (deleted.includes(id)) return undefined;
-
-  const base = built.find((p) => p.id === id);
-  const added = (store['cmsNewProjects'] ?? []).find((p: any) => p?.id === id);
-  // Same precedence as getMergedProjects(): admin-added projects as saved,
-  // built-in ones with their admin edits on top.
-  const current = added ?? (base ? { ...base, ...((store['cmsProjectsData'] ?? {})[id] ?? {}) } : undefined);
-  if (!current) return undefined;
-
-  const source = imageSrc(current.coverImage) ?? imageSrc(current.thumbnail) ?? base?.source;
-  return {
-    id,
-    title: text(current.title, base?.title ?? 'Case study'),
-    description: text(current.description, base?.description ?? DEFAULT_WORK_DESC),
-    // Use the small build-time JPG while the cover is unchanged since the last
-    // deploy; otherwise the original image.
-    image: base?.image && base.source === source ? base.image : source,
-  };
-}
-
-function page(title: string, description: string): PageMeta {
-  return { title, docTitle: title, description, type: 'website' };
 }
 
 export async function metaFor(segments: string[], origin: string): Promise<PageMeta | null> {
@@ -188,16 +103,30 @@ export async function metaFor(segments: string[], origin: string): Promise<PageM
     (segments.length === 2 && ['work', 'blog'].includes(section));
   if (!known) return null;
 
+  const needsProjects = !section || section === 'work' || section === 'projects';
   const [store, built] = await Promise.all([
     loadCmsStore(),
-    section === 'work' && item ? loadShareProjects(origin) : Promise.resolve([] as ShareProject[]),
+    needsProjects ? loadShareProjects(origin) : Promise.resolve([] as ShareProject[]),
   ]);
+
+  const site = (title: string, description: string, page: PageKind, body: string): PageMeta => ({
+    title,
+    docTitle: title,
+    description,
+    type: 'website',
+    page,
+    body,
+  });
 
   if (!section) {
     const hero = store['cmsHomeData']?.hero ?? {};
-    return page(
-      `${SITE_NAME} | ${text(hero.heading1, DEFAULT_HOME_HEADING)}`,
-      text(hero.subtitle, DEFAULT_HOME_SUBTITLE),
+    const heading = text(hero.heading1, DEFAULT_HOME_HEADING);
+    const subtitle = text(hero.subtitle, DEFAULT_HOME_SUBTITLE);
+    return site(
+      `${SITE_NAME} | ${heading}`,
+      subtitle,
+      { kind: 'home' },
+      homeHtml(store, heading, subtitle, publicPosts(store), publicProjects(built, store)),
     );
   }
 
@@ -211,6 +140,8 @@ export async function metaFor(segments: string[], origin: string): Promise<PageM
       type: 'article',
       image: imageSrc(post.image),
       tags: post.tags,
+      page: { kind: 'post', post },
+      body: postHtml(post, publicPosts(store)),
     };
   }
 
@@ -223,28 +154,33 @@ export async function metaFor(segments: string[], origin: string): Promise<PageM
       description: project.description,
       type: 'article',
       image: project.image,
+      tags: project.tags,
+      page: { kind: 'project', project },
+      body: projectHtml(project, origin),
     };
   }
 
   switch (section) {
     case 'work':
-    case 'projects':
-      return page(
-        suffixed(text(store['workPageTitle'], DEFAULT_WORK_TITLE)),
-        text(store['workPageDescription'], DEFAULT_WORK_DESC),
-      );
-    case 'blog':
-      return page(
-        suffixed(text(store['blogPageTitle'], DEFAULT_BLOG_TITLE)),
-        text(store['blogPageDescription'], DEFAULT_BLOG_DESC),
-      );
+    case 'projects': {
+      const title = text(store['workPageTitle'], DEFAULT_WORK_TITLE);
+      const description = text(store['workPageDescription'], DEFAULT_WORK_DESC);
+      const projects = publicProjects(built, store);
+      return site(suffixed(title), description, { kind: 'work', projects }, workIndexHtml(title, description, projects));
+    }
+    case 'blog': {
+      const title = text(store['blogPageTitle'], DEFAULT_BLOG_TITLE);
+      const description = text(store['blogPageDescription'], DEFAULT_BLOG_DESC);
+      const posts = publicPosts(store);
+      return site(suffixed(title), description, { kind: 'blog', posts }, blogIndexHtml(title, description, posts));
+    }
     case 'about':
-      return page(suffixed('About'), text(store['cmsAboutData']?.hero?.lead, DEFAULT_ABOUT_LEAD));
-    case 'contact':
-      return page(
-        suffixed(text(store['contactPageTitle'], DEFAULT_CONTACT_TITLE)),
-        text(store['contactPageDescription'], DEFAULT_CONTACT_DESC),
-      );
+      return site(suffixed('About'), aboutData(store).hero.lead, { kind: 'about' }, aboutHtml(store));
+    case 'contact': {
+      const title = text(store['contactPageTitle'], DEFAULT_CONTACT_TITLE);
+      const description = text(store['contactPageDescription'], DEFAULT_CONTACT_DESC);
+      return site(suffixed(title), description, { kind: 'contact' }, contactHtml(title, description));
+    }
   }
   return null;
 }
@@ -279,9 +215,15 @@ export function buildTags(meta: PageMeta, pageUrl: string, origin: string): stri
     `<meta name="twitter:description" content="${escapeAttr(description)}" />`,
     `<meta name="twitter:image" content="${escapeAttr(image)}" />`,
   );
+  if (meta.type === 'article') {
+    tags.push(`<meta name="author" content="${SITE_NAME}" />`);
+    tags.push(`<meta property="article:author" content="${escapeAttr(absoluteUrl('/about', origin)!)}" />`);
+  }
   for (const tag of meta.tags ?? []) {
     tags.push(`<meta property="article:tag" content="${escapeAttr(tag)}" />`);
   }
+  tags.push(`<link rel="alternate" type="text/plain" title="llms.txt" href="${escapeAttr(absoluteUrl('/llms.txt', origin)!)}" />`);
+  tags.push(structuredData(meta.page, pageUrl, meta.docTitle, origin));
   return tags.join('\n    ');
 }
 
@@ -293,6 +235,12 @@ export function injectTags(shell: string, tags: string): string {
   return shell
     .replace(/<title>[\s\S]*?<\/title>/, '')
     .replace('</head>', () => `    ${tags}\n  </head>`);
+}
+
+/** Puts the page's plain-HTML content inside the empty React root. */
+export function injectBody(shell: string, body: string): string {
+  if (!body || !EMPTY_ROOT.test(shell)) return shell;
+  return shell.replace(EMPTY_ROOT, () => `<div id="root">${body}</div>`);
 }
 
 function splitPath(pathname: string): string[] {
@@ -332,7 +280,7 @@ export default async function handler(request: Request): Promise<Response> {
     }
 
     const pageUrl = `${origin}/${segments.map(encodeURIComponent).join('/')}`;
-    const html = injectTags(shell, buildTags(meta, pageUrl, origin));
+    const html = injectBody(injectTags(shell, buildTags(meta, pageUrl, origin)), meta.body);
 
     return new Response(html, {
       headers: {

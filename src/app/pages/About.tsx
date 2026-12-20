@@ -9,7 +9,7 @@ import { useCMS } from "../contexts/CMSContext";
 import { uploadImage } from "../lib/supabase";
 import type { CMSKey } from "../lib/cms";
 import profileImage from "../../imports/Vibhav_photo_3-1.png";
-import { DEFAULT_ABOUT_LEAD } from '../data/pageDefaults';
+import { DEFAULT_ABOUT_DATA } from '../data/pageDefaults';
 
 export default function About() {
   const { isAdminView } = useAdminView();
@@ -23,37 +23,7 @@ export default function About() {
   const photoMenuRef = useRef<HTMLDivElement>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
-  // Default data structure
-  const defaultData = {
-    hero: {
-      name: "Vibhav Kamat",
-      lead: DEFAULT_ABOUT_LEAD,
-      journey: "My journey in design has been shaped by observing how people interact with systems—social, cultural, and technological.",
-      location: "Goa, India",
-      education1: "M.Des (New Media)",
-      education1Sub: "National Institute of Design, Gujarat",
-      education2: "B.F.A (Applied Art)",
-      education2Sub: "Goa College of Art, Goa",
-      focus: "AI Systems, Governance, Nation Building"
-    },
-    biography: {
-      background1: "I graduated from Goa College of Art, where I studied Applied Art and Audio-Visual Communication, and later continued my Master's journey with the National Institute of Design (NID) as part of the New Media Design program. These experiences helped me explore design not merely as visual expression, but as a way of understanding complex relations and interactions between people, technology, policy, economy and culture.",
-      background2: "Growing up in Antruz Mahal in Goa, a region deeply rooted in cultural traditions and the temple ecosystem, gave me a unique exposure to an integral and rhythmic community life, social networks and profound meanings. Observing everyday life in such a culturally rich environment cultivated a deep curiosity about nature, ancestral wisdom, human behavior, and the philosophy of technology.",
-      practice1: "Over the years, my work has taken me into the technology sector across critical domains related to nation-building and security. Working with law enforcement agencies, governance systems, and intelligence contexts, I have been involved in designing AI and machine-learning driven tools for high-pressure environments, where decisions carry real-world consequences.",
-      practice2: "These experiences shaped my perspective on technology, not just as innovation, but as responsibility. Designing for such contexts requires clarity, resilience, and a deep understanding of how emerging exponential technologies affect people and institutions.",
-      pullQuote: "My interest lies in building ideas and systems that matter over the long duration, tools and experiences that contribute meaningfully to society, governance, collective progress and prosperity.",
-      closing: "With the impact of AI tools, the domain of design has evolved from research, synthesis, ideation, prototyping and more to direct building, observation and refinement, whereas only some fundamental aspects of human realities remain constant."
-    },
-    designApproach: {
-      heading: "Creating scalable solutions through strategic thinking, collaborative leadership, and inclusive design practices.",
-      principle1Title: "Strategic Systems Thinking",
-      principle1Desc: "I design at the intersection of user needs, business goals, and technical constraints—creating scalable solutions that serve diverse stakeholders across complex organizations.",
-      principle2Title: "Cross-Functional Leadership",
-      principle2Desc: "Leading design across product, engineering, and executive teams—driving alignment through clear communication, collaborative workshops, and data-informed decision making.",
-      principle3Title: "Inclusive by Design",
-      principle3Desc: "Championing accessibility and inclusive design practices—ensuring that digital products serve everyone, especially underserved and vulnerable populations."
-    }
-  };
+  const defaultData = DEFAULT_ABOUT_DATA;
 
   const mergeAboutData = (saved: any) => ({
     hero: { ...defaultData.hero, ...(saved?.hero ?? {}) },

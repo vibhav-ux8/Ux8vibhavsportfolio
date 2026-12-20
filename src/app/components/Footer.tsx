@@ -1,5 +1,5 @@
 import { Link, useNavigate } from "react-router";
-import { Linkedin, Mail, Github, ChevronDown, KeyRound, Eye } from "lucide-react";
+import { Linkedin, Mail, ChevronDown, KeyRound, Eye } from "lucide-react";
 import { useState, useEffect, useRef } from "react";
 import { supabase } from "../lib/supabase";
 import { useAdminView } from "../contexts/AdminViewContext";
@@ -85,15 +85,6 @@ export function Footer() {
                   aria-label="Email"
                 >
                   <Mail size={20} />
-                </a>
-                <a
-                  href="https://github.com/jordanchen"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-muted-foreground hover:text-foreground transition-colors"
-                  aria-label="GitHub"
-                >
-                  <Github size={20} />
                 </a>
               </div>
             </div>
