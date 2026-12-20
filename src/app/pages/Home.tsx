@@ -1,4 +1,5 @@
 import { Navigation } from "../components/Navigation";
+import { SocialLinks } from "../components/SocialLinks";
 import { Footer } from "../components/Footer";
 import { motion } from "motion/react";
 import { Mail, Linkedin, Send, Users, Target, Lightbulb, TrendingUp, Award, Sparkles, ArrowRight, Building2, Globe, Palette, Clock, Network, BarChart3, Zap, Save, Edit3 } from "lucide-react";
@@ -236,7 +237,7 @@ export default function Home() {
         mixBlendMode: 'overlay'
       }} />
       <div className="relative z-10">
-        <Navigation showSocial />
+        <Navigation />
 
       {/* PANEL 1: HERO - ELEVATED & DYNAMIC */}
       <section className="relative pt-24 pb-16 lg:pt-32 lg:pb-20 overflow-hidden">
@@ -267,6 +268,16 @@ export default function Home() {
             className="absolute -bottom-1/2 -left-1/4 w-[800px] h-[800px] bg-gradient-to-tr from-purple-600 to-pink-600 rounded-full blur-3xl"
           />
         </div>
+
+        {/* Social links: vertical column on the right (large screens) */}
+        <motion.div
+          initial={{ opacity: 0, x: 20 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.8, delay: 0.4 }}
+          className="hidden lg:block absolute right-8 xl:right-12 top-1/2 -translate-y-1/2 z-20"
+        >
+          <SocialLinks className="flex flex-col items-center gap-4" />
+        </motion.div>
 
         <div className="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
           <motion.div
@@ -357,6 +368,15 @@ export default function Home() {
                   <Editable path="hero.button2" />
                 </motion.button>
               </Link>
+            </motion.div>
+
+            {/* Social links: row under the buttons (smaller screens) */}
+            <motion.div
+              variants={fadeInUp}
+              transition={{ duration: 0.8, delay: 0.4 }}
+              className="lg:hidden mt-8"
+            >
+              <SocialLinks className="flex items-center justify-center gap-4" />
             </motion.div>
           </motion.div>
         </div>

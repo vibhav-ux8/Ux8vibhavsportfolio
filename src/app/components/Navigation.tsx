@@ -1,37 +1,11 @@
 import { Link, useLocation } from "react-router";
 import { Menu, X, Moon, Sun } from "lucide-react";
-import { House, UserCircle, Briefcase, PenNib, EnvelopeSimple, LinkedinLogo, MediumLogo, XLogo } from "@phosphor-icons/react";
+import { House, UserCircle, Briefcase, PenNib, EnvelopeSimple } from "@phosphor-icons/react";
 import { useState, useEffect } from "react";
 import logoImage from "figma:asset/d817f10c5a8dcea24cbac0c933d18bd131f71370.png";
 import { useTheme } from "../contexts/ThemeContext";
 
-const socialLinks = [
-  { href: "https://www.linkedin.com/in/vibhav-kamat-504460153/", label: "LinkedIn", Icon: LinkedinLogo },
-  { href: "https://medium.com/@vibhav.ux8", label: "Medium", Icon: MediumLogo },
-  { href: "https://x.com/vibhav_ux8", label: "X", Icon: XLogo },
-];
-
-function SocialIcons({ size }: { size: number }) {
-  return (
-    <div className="flex items-center gap-3">
-      {socialLinks.map(({ href, label, Icon }) => (
-        <a
-          key={label}
-          href={href}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label={label}
-          title={label}
-          className="text-muted-foreground hover:text-foreground hover:scale-105 transition-all duration-300"
-        >
-          <Icon size={size} weight="light" />
-        </a>
-      ))}
-    </div>
-  );
-}
-
-export function Navigation({ showSocial = false }: { showSocial?: boolean }) {
+export function Navigation() {
   const location = useLocation();
   const [isOpen, setIsOpen] = useState(false);
   const { theme, toggleTheme } = useTheme();
@@ -104,27 +78,16 @@ export function Navigation({ showSocial = false }: { showSocial?: boolean }) {
                 {theme === 'light' ? 'Dark' : 'Light'}
               </span>
             </button>
-
-            {/* Social links (home page only) */}
-            {showSocial && (
-              <>
-                <div className="h-8 w-px bg-border" aria-hidden="true" />
-                <SocialIcons size={20} />
-              </>
-            )}
           </div>
 
-          {/* Mobile: social links + menu button */}
-          <div className="md:hidden flex items-center gap-4">
-            {showSocial && <SocialIcons size={20} />}
-            <button
-              onClick={() => setIsOpen(!isOpen)}
-              className="p-2"
-              aria-label="Toggle menu"
-            >
-              {isOpen ? <X size={24} /> : <Menu size={24} />}
-            </button>
-          </div>
+          {/* Mobile Menu Button */}
+          <button
+            onClick={() => setIsOpen(!isOpen)}
+            className="md:hidden p-2"
+            aria-label="Toggle menu"
+          >
+            {isOpen ? <X size={24} /> : <Menu size={24} />}
+          </button>
         </div>
 
         {/* Mobile Navigation */}
