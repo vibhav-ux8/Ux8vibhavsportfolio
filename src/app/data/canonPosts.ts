@@ -5,6 +5,1057 @@ import type { BlogPost } from './blog';
 
 export const canonPosts: BlogPost[] = [
   {
+    "id": "canon-004",
+    "title": "Designing from Our Own Ground",
+    "excerpt": "On whether India has a design imagination of its own: reading satyam, śivam, sundaram, ṛta, rasa and lokasaṅgraha as working design lenses, not as decoration.",
+    "date": "December 20, 2026",
+    "readTime": "20 min read",
+    "tags": [
+      "Indian Knowledge Systems",
+      "Design Philosophy",
+      "Design Education"
+    ],
+    "category": "DPI & Governance",
+    "slug": "designing-from-our-own-ground",
+    "image": "/blog/designing-from-our-own-ground/cover.jpg",
+    "content": [
+      {
+        "id": "dog-001",
+        "type": "text",
+        "content": "*On whether India has a design imagination of its own*"
+      },
+      {
+        "id": "dog-002",
+        "type": "text",
+        "content": "Article 004 in the Canon I series. Earlier: [The User Who Cannot Leave](/blog/the-user-who-cannot-leave) (001), [Training Designers for the Rooms That Matter](/blog/training-designers-for-the-rooms-that-matter) (002) and [The First Teachers](/blog/the-first-teachers) (003)."
+      },
+      {
+        "id": "dog-003",
+        "type": "heading",
+        "content": "I. The Lamp-Tower",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dog-004",
+        "type": "image",
+        "content": "/blog/designing-from-our-own-ground/fig-01.webp",
+        "metadata": {
+          "alt": "Illustration: a family sitting on the steps of an old Goan house beside a tulsi planter"
+        }
+      },
+      {
+        "id": "dog-005",
+        "type": "text",
+        "content": "My parents moved to town and sent me to an English-medium school. The village, however, never ceased to be a part of my life. The temples and festivals were a window into the world I had inherited: a world in which the meaning of my existence was, for me, still in plain sight."
+      },
+      {
+        "id": "dog-006",
+        "type": "text",
+        "content": "At Shree Navadurga, our grāmadevī temple in Madkai, and Shree Mahalaxmi, our kuladevī temple in Bandora, I came to know the dīpa-stambha, the lamp-tower. On festival nights the ledges hold flames, rising towards the sky. The courtyard, the rhythms of ritual, the language of the people around me, the seasons returning, the inherited gestures of those who had gathered there before us — they belonged to one another."
+      },
+      {
+        "id": "dog-007",
+        "type": "text",
+        "content": "The tower serves people, but not in the narrower sense of a product completing an individual's task. Its purpose is also collective and symbolic. It locates a human being within an order larger than themselves. I had experienced the value of that order long before I had the language of a designer."
+      },
+      {
+        "id": "dog-008",
+        "type": "text",
+        "content": "Years later, after my education at NID and my years of designing interfaces, I began to see a difficulty. Some of the criteria through which I had learned to judge a screen could say little about what made that tower meaningful."
+      },
+      {
+        "id": "dog-009",
+        "type": "text",
+        "content": "*The tower was not the problem. The lens was.*"
+      },
+      {
+        "id": "dog-010",
+        "type": "heading",
+        "content": "II. The Honest Debt",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dog-011",
+        "type": "text",
+        "content": "The question of an Indian design imagination begins, for me, with an honest acknowledgement of what we have received. From the Bauhaus, Ulm, modern industrial design, and the subsequent development of user-centred research, we have inherited a discipline of clarity, experimentation, precision and judgement."
+      },
+      {
+        "id": "dog-012",
+        "type": "text",
+        "content": "Dieter Rams' ten principles include aesthetic quality, honesty, usefulness, restraint and the intelligibility of an object. [1] His concern with simplicity is not a rejection of beauty. His work is a reminder that a design which confuses, exaggerates or manipulates makes a moral as well as a functional error."
+      },
+      {
+        "id": "dog-013",
+        "type": "text",
+        "content": "I would teach that tradition with affection. In consequential public systems, clarity is a duty. Scientific inquiry, empirical research, systems thinking, digital accessibility, technical excellence and the patience of professional craftsmanship are resources no school should casually set aside. They are not the exclusive property of any civilisation."
+      },
+      {
+        "id": "dog-014",
+        "type": "text",
+        "content": "What concerns me is not where a particular method came from. It is what happens when one set of assumptions becomes the only lens through which designers are taught to see. A tool developed for one purpose may be excellent without being sufficient for another."
+      },
+      {
+        "id": "dog-015",
+        "type": "text",
+        "content": "**Clarity and discipline.** Keep the intelligibility, precision and visual restraint appropriate to the task.\n**Research and evidence.** Investigate lived realities, test assumptions and revise in response to findings.\n**Systems and craft.** Understand dependencies; execute with technical and material competence.\n**Accessibility.** Retain standards and test whether people can actually use the service."
+      },
+      {
+        "id": "dog-016",
+        "type": "text",
+        "content": "The debt is real. So is the ground we stand on."
+      },
+      {
+        "id": "dog-017",
+        "type": "heading",
+        "content": "III. The Amputation",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dog-018",
+        "type": "text",
+        "content": "The argument is not a verdict on an entire Western canon. Modernism contains many currents, including those deeply concerned with beauty, society and ecology. My criticism is of a narrower tendency in contemporary product culture: treating the individual consumer, market efficiency and frictionless engagement as though they exhausted the purposes of design."
+      },
+      {
+        "id": "dog-019",
+        "type": "text",
+        "content": "Arturo Escobar's *Designs for the Pluriverse* (2018) asks how design helps bring worlds into being and how more autonomous, relational ways of designing might become possible. [2] It offers a useful interlocutor, not a ready-made Indian philosophy."
+      },
+      {
+        "id": "dog-020",
+        "type": "text",
+        "content": "A standard makes some things visible and others less visible. If a team measures conversion, it learns about conversion. If it measures time on task, it learns about a particular dimension of usability. Neither measure tells it, by itself, whether the intervention is just, culturally intelligible, ecologically responsible or worth sustaining across generations."
+      },
+      {
+        "id": "dog-021",
+        "type": "image",
+        "content": "/blog/designing-from-our-own-ground/fig-02.webp",
+        "metadata": {
+          "alt": "Diagram: metric, what is measured; blind spot, what is omitted; context, what matters"
+        }
+      },
+      {
+        "id": "dog-022",
+        "type": "text",
+        "content": "This matters especially for the public systems I have written about in [Article 001](/blog/the-user-who-cannot-leave). The citizen is not simply a customer. Their relationship with a service is shaped by rights, responsibilities, institutions, language, family and dependence. Design needs a way to attend to that larger terrain without sacrificing the individual's dignity."
+      },
+      {
+        "id": "dog-023",
+        "type": "text",
+        "content": "*A criterion is a lens, not the whole world.*"
+      },
+      {
+        "id": "dog-024",
+        "type": "heading",
+        "content": "IV. Satyam, Śivam, Sundaram",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dog-025",
+        "type": "image",
+        "content": "/blog/designing-from-our-own-ground/fig-03.webp",
+        "metadata": {
+          "alt": "Diagram: three distinct, inseparable criteria. Truth (satyam), welfare (śivam) and beauty (sundaram)"
+        }
+      },
+      {
+        "id": "dog-026",
+        "type": "text",
+        "content": "सत्यं शिवं सुन्दरम् — satyam, śivam, sundaram. Truth, welfare and beauty. I use this familiar philosophical triad as an integrated design criterion, not as a claim that all Indian philosophical schools have expressed one identical doctrine."
+      },
+      {
+        "id": "dog-027",
+        "type": "text",
+        "content": "Ananda K. Coomaraswamy's writing on the theory of Indian and medieval European art offers an important starting point: the traditional artist's concern with the truth of a subject, rather than merely reproducing its appearance. [3] My own extension of this argument is that an intervention deserves to be judged across truth, welfare and beauty together."
+      },
+      {
+        "id": "dog-028",
+        "type": "text",
+        "content": "A public form can look elegant and still conceal an important fact. A notice can be factually accurate and still humiliate the person who must read it. An object can be useful and yet diminish the experience of a place. Conversely, beauty can contribute to comprehension, dignity and attachment when it arises from the purpose and circumstances of the thing."
+      },
+      {
+        "id": "dog-029",
+        "type": "text",
+        "content": "**01 Satyam — truth.** Is the information accurate, traceable and comprehensible? What might it conceal or misrepresent?\n**02 Śivam — welfare.** Who benefits, who bears the cost, and how does the design serve human and ecological well-being?\n**03 Sundaram — beauty.** Does form express the purpose with coherence, care and culturally intelligible richness?"
+      },
+      {
+        "id": "dog-030",
+        "type": "text",
+        "content": "These are distinct questions, not interchangeable scores. A pleasing aesthetic cannot redeem deception or harm. The integrated criterion is more demanding precisely because each face must be examined."
+      },
+      {
+        "id": "dog-031",
+        "type": "heading",
+        "content": "V. Ṛta, the Order Beneath",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dog-032",
+        "type": "heading",
+        "content": "ऋत ṛta / Rightness of relationship",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "dog-033",
+        "type": "text",
+        "content": "The Ṛgveda invokes ṛta and satya together in hymn 10.190. In its Vedic setting ṛta concerns cosmic order and truth; it is not a manual of design composition. [4] I borrow from it a question: what larger order does this thing belong to, and does it sit rightly within it?"
+      },
+      {
+        "id": "dog-034",
+        "type": "text",
+        "content": "A window is not good in isolation. It is good for this wall, this climate, this light, this household and the life which that room must hold. A button is not good because it is fashionable; it is good for this sequence, this moment of a task, the operator's understanding and the responsibilities of the institution."
+      },
+      {
+        "id": "dog-035",
+        "type": "text",
+        "content": "Christopher Alexander's *The Timeless Way of Building* (1979) develops a different intellectual tradition concerned with the living quality of built environments and the patterns through which such places emerge. [5] The comparison is fruitful. It is not evidence that Alexander was describing precisely the same concept as the Ṛgveda."
+      },
+      {
+        "id": "dog-036",
+        "type": "image",
+        "content": "/blog/designing-from-our-own-ground/fig-04.webp",
+        "metadata": {
+          "alt": "Diagram: concentric circles showing the part (the element), the context (task and relationships) and the system (institution, ecology, time)"
+        }
+      },
+      {
+        "id": "dog-037",
+        "type": "text",
+        "content": "In the studio, map the larger systems before judging the parts: ecology, material, spatial use, institutional authority, workflow, language, time. Then test how each element answers to them. Ornament is not necessarily wrong; it must earn its place in the whole."
+      },
+      {
+        "id": "dog-038",
+        "type": "text",
+        "content": "*What order does this belong to, and is it sitting rightly inside it?*"
+      },
+      {
+        "id": "dog-039",
+        "type": "heading",
+        "content": "Reclaiming the great Indian time",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "dog-040",
+        "type": "image",
+        "content": "/blog/designing-from-our-own-ground/fig-05.webp",
+        "metadata": {
+          "alt": "Illustration: a designer painting a circular calendar showing lunar phases"
+        }
+      },
+      {
+        "id": "dog-041",
+        "type": "text",
+        "content": "*Conceptual illustration of circular time; not a reproduction of Parva Darshini.*"
+      },
+      {
+        "id": "dog-042",
+        "type": "text",
+        "content": "Parva Darshini, my collaboration with Coolture Designs, gave me an opportunity to approach this question through a contemporary artefact. The project began with the circular imagination of the pañcāṅga: a way of making the rhythms of Indian time perceptible, rather than merely placing Indian motifs around a familiar calendar grid."
+      },
+      {
+        "id": "dog-043",
+        "type": "text",
+        "content": "The calendar brings such concepts as pakṣa, vāra, tithi and nakṣatra into a visual relationship. Coolture describes Parva Darshini as a reimagining of the traditional almanac and credits my contribution to its visual language. [6][7]"
+      },
+      {
+        "id": "dog-044",
+        "type": "text",
+        "content": "For me, the crucial design opportunity was temporal, not decorative. A linear calendar is valuable for scheduling. The circular representation invites attention to recurrent relationships: lunar phases, observances and lived cycles. The two views need not displace one another."
+      },
+      {
+        "id": "dog-045",
+        "type": "image",
+        "content": "/blog/designing-from-our-own-ground/fig-06.webp",
+        "metadata": {
+          "alt": "Diagram: from a linear sequence of days to a cycle of recurring relationships"
+        }
+      },
+      {
+        "id": "dog-046",
+        "type": "text",
+        "content": "The purpose was not to claim that every traditional calendar is circular, nor that one contemporary graphic can represent every Indian regional calendrical tradition. The challenge was to translate a particular cultural understanding into a form that contemporary people could explore. Accuracy, legibility, regional variation and appropriate source expertise remain essential."
+      },
+      {
+        "id": "dog-047",
+        "type": "text",
+        "content": "This is what I mean by reclaiming the great Indian time: not rejecting a useful global convention, but recovering the freedom to imagine time through another grammar."
+      },
+      {
+        "id": "dog-048",
+        "type": "heading",
+        "content": "VI. The Reframe of Experience",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dog-049",
+        "type": "heading",
+        "content": "रस rasa / The quality of experience",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "dog-050",
+        "type": "text",
+        "content": "Contemporary product discourse often reduces experience to delight, engagement or the absence of friction. But experience can also be contemplative, solemn, reassuring, joyful or unsettling. A well-designed hospital, memorial or public notification may succeed without ever being delightful."
+      },
+      {
+        "id": "dog-051",
+        "type": "text",
+        "content": "In Bharata's Nāṭyaśāstra, Chapter 6, rasa arises through the combination of vibhāva (determinants), anubhāva (expressive consequents) and vyabhicāribhāva (transitory states). [8] This is a theory of aesthetic experience in performance. I do not collapse it into a psychological law of interface design. It is a resource for asking how a designed encounter creates the conditions for feeling and meaning."
+      },
+      {
+        "id": "dog-052",
+        "type": "image",
+        "content": "/blog/designing-from-our-own-ground/fig-07.webp",
+        "metadata": {
+          "alt": "Diagram: conditions (situation and cues), encounter (interpretation), experience (test, do not assume)"
+        }
+      },
+      {
+        "id": "dog-053",
+        "type": "text",
+        "content": "Consider a citizen reading an important public decision. The aim may be composure and comprehension, not a momentary dopamine reward. Typography, sequence, language, pacing and the availability of assistance can shape that encounter. Test with the people concerned; feeling is not something a designer can prescribe or infer from a click."
+      },
+      {
+        "id": "dog-054",
+        "type": "text",
+        "content": "Rasa also gives us an ethical question: is the experience honestly earned, or engineered to persuade people against their interests? The answer matters in public services, consumer products and AI-mediated communication alike."
+      },
+      {
+        "id": "dog-055",
+        "type": "heading",
+        "content": "VII. The Reframe of Inclusion",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dog-056",
+        "type": "heading",
+        "content": "अधिकारभेद adhikāra-bheda / Attend to differing circumstances",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "dog-057",
+        "type": "text",
+        "content": "I have watched teams treat accessibility as a checklist rather than a question about the actual person before them. A technically compliant interface can still be difficult for someone who lacks the language, the institutional knowledge or the support to complete a task."
+      },
+      {
+        "id": "dog-058",
+        "type": "text",
+        "content": "Adhikāra-bheda, a term associated in Indian traditions with distinctions of eligibility or qualification, requires care. Its historical meanings cannot simply be equated with modern rights-based inclusion. I propose a contemporary adaptation: attend to differences in situation, experience and capability while preserving equal human dignity and entitlement."
+      },
+      {
+        "id": "dog-059",
+        "type": "text",
+        "content": "**Language.** Offer language choice and clear explanation; do not assume English proficiency.\n**Literacy and confidence.** Provide appropriate assistance, comprehensible formats and ways to ask questions.\n**Disability.** Design with people with disabilities; meet relevant accessibility standards.\n**Access conditions.** Account for devices, connectivity, time, physical environment and institutional constraints."
+      },
+      {
+        "id": "dog-060",
+        "type": "text",
+        "content": "None of these differences justifies giving a citizen fewer rights, inferior information or a lower standard of service. A farmer, a trained operator and a first-time visitor may need different ways of engaging with the same service; they must not be treated as people of different worth."
+      },
+      {
+        "id": "dog-061",
+        "type": "text",
+        "content": "Accessibility standards such as WCAG provide testable criteria and are indispensable. [9] The further task is to investigate whether the service is genuinely accessible in practice."
+      },
+      {
+        "id": "dog-062",
+        "type": "text",
+        "content": "*Equal dignity. Appropriate support. Real agency.*"
+      },
+      {
+        "id": "dog-063",
+        "type": "heading",
+        "content": "VIII. The Reframe of the Public",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dog-064",
+        "type": "heading",
+        "content": "लोकसंग्रह lokasaṅgraha / Holding society together",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "dog-065",
+        "type": "text",
+        "content": "In the Bhagavad Gītā, verses 3.20–25 connect action with lokasaṅgraha, the holding together or welfare of the world. [10] My application to design begins with a question: what does a particular intervention do to the fabric of society beyond the immediate transaction?"
+      },
+      {
+        "id": "dog-066",
+        "type": "text",
+        "content": "The answer cannot be supplied by invoking the collective good in the abstract. In a public service, the collective includes those whom the system has historically overlooked. It includes the citizen entitled to a fair process, the frontline worker asked to carry it, and the institution responsible for its operation."
+      },
+      {
+        "id": "dog-067",
+        "type": "text",
+        "content": "India's Unified Payments Interface, described by NPCI as an instant payment system, offers a contemporary domain of inquiry. [11] Its value cannot be assessed solely by the fluency of an individual's transaction. A consequential design investigation would also examine interoperability, accessibility, fraud protection, error recovery, grievance mechanisms, and the effects of uneven digital access. This is a proposed evaluation lens, not a claim that these outcomes have all been achieved."
+      },
+      {
+        "id": "dog-068",
+        "type": "image",
+        "content": "/blog/designing-from-our-own-ground/fig-08.webp",
+        "metadata": {
+          "alt": "Diagram: citizen, institution and frontline worker joined by collective welfare"
+        }
+      },
+      {
+        "id": "dog-069",
+        "type": "text",
+        "content": "The designer needs to understand institutional responsibility as well as individual need. The larger good must be pursued through safeguards, lawful authority, respectful participation and accountability, rather than by overriding the rights of particular people."
+      },
+      {
+        "id": "dog-070",
+        "type": "heading",
+        "content": "Responsibility and one’s own calling",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "dog-071",
+        "type": "heading",
+        "content": "धर्म dharma / Responsible action",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "dog-072",
+        "type": "text",
+        "content": "Dharma has diverse meanings, including duty, moral order and right conduct. In the studio, ask what is owed to people and what obligations govern the work."
+      },
+      {
+        "id": "dog-073",
+        "type": "heading",
+        "content": "स्वधर्म svadharma / Situated responsibility",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "dog-074",
+        "type": "text",
+        "content": "Gītā 3.35 considers one's own duty. [12] My application is the discovery and exercise of one's capacities and responsibilities, not a prescription of hereditary occupation or social hierarchy."
+      },
+      {
+        "id": "dog-075",
+        "type": "text",
+        "content": "These concepts belong in the formation of the designer as much as in the design of an artefact. A student should be able to articulate what a responsible course of action would require when the client, engineer, institution and affected people hold different priorities."
+      },
+      {
+        "id": "dog-076",
+        "type": "image",
+        "content": "/blog/designing-from-our-own-ground/fig-09.webp",
+        "metadata": {
+          "alt": "Diagram: capability, what can I do; obligation, what is owed; judgement, what should I do"
+        }
+      },
+      {
+        "id": "dog-077",
+        "type": "text",
+        "content": "The question is not simply what one is capable of designing, but what one is responsible for doing with that capability. This is part of what the proposed"
+      },
+      {
+        "id": "dog-078",
+        "type": "text",
+        "content": "Svadharma School of Design seeks to explore."
+      },
+      {
+        "id": "dog-079",
+        "type": "heading",
+        "content": "Reciprocity and non-harm",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "dog-080",
+        "type": "heading",
+        "content": "यज्ञ yajña / Reciprocal contribution",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "dog-081",
+        "type": "text",
+        "content": "Yajña refers to sacrifice and offering in Indian traditions; Gītā 3.10–12 discusses reciprocal sustenance. [13] I draw a contemporary design analogy: what does an intervention return to the people, knowledge, labour and ecology that sustain it?"
+      },
+      {
+        "id": "dog-082",
+        "type": "heading",
+        "content": "अहिंसा ahiṃsā / Non-harm",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "dog-083",
+        "type": "text",
+        "content": "Non-injury is a principle in several Indian traditions and is listed among the qualities in Gītā 16.2. [14] In design, anticipate, prevent and mitigate avoidable harms; do not confuse intention with demonstrated safety."
+      },
+      {
+        "id": "dog-084",
+        "type": "text",
+        "content": "These two lenses sharpen the ethical ambition of technology. A system trained on human knowledge must consider the people whose labour or data enabled it. A rural design studio must not extract the time and experience of a community merely to improve a student portfolio."
+      },
+      {
+        "id": "dog-085",
+        "type": "image",
+        "content": "/blog/designing-from-our-own-ground/fig-10.webp",
+        "metadata": {
+          "alt": "Diagram: receive knowledge and care, design by assessing risks, return value and repair"
+        }
+      },
+      {
+        "id": "dog-086",
+        "type": "text",
+        "content": "Non-harm does not mean that every decision has zero risk. It means that risks must be examined, mitigated and made accountable, particularly when they fall on people who cannot refuse the system. Reciprocity does not mean demanding participation in return for access to a public right. It means that the designer and institution owe a responsible return."
+      },
+      {
+        "id": "dog-087",
+        "type": "heading",
+        "content": "IX. Load-Bearing, Not Ornament",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dog-088",
+        "type": "image",
+        "content": "/blog/designing-from-our-own-ground/fig-11.webp",
+        "metadata": {
+          "alt": "Illustration: young designers learning from a Lambani craftswoman about an embroidered textile"
+        }
+      },
+      {
+        "id": "dog-089",
+        "type": "text",
+        "content": "A frame that only flatters its own side is propaganda, not thought. So, against myself."
+      },
+      {
+        "id": "dog-090",
+        "type": "text",
+        "content": "Much of what passes for vernacular architecture or Indian aesthetics today concerns itself with the appearance of culture: a regional arch, a carved screen, an embroidery pattern, a tiled roof. These may be beautiful. The difficulty arises when the life, habits, material knowledge and values that once gave them meaning have been removed, and the surface remains as a style or a trend."
+      },
+      {
+        "id": "dog-091",
+        "type": "text",
+        "content": "A Goan courtyard is worth studying not merely as an image but as a place where shade, rain, movement, conversation and family life may come together. A Lambani textile is not a free library of motifs. It is the work of people with knowledge, judgement and authorship. Engage craftspeople on fair terms, seek permission and attribution, and learn how the object is made, used and understood."
+      },
+      {
+        "id": "dog-092",
+        "type": "image",
+        "content": "/blog/designing-from-our-own-ground/fig-12.webp",
+        "metadata": {
+          "alt": "Diagram: surface, borrow the motif; intelligence, study its purpose; method, test the principle"
+        }
+      },
+      {
+        "id": "dog-093",
+        "type": "text",
+        "content": "I would ask of every Indian-inspired design: if the surface treatment were removed, would the underlying decisions still reveal the proposed philosophy? If not, the philosophy is not yet load-bearing."
+      },
+      {
+        "id": "dog-094",
+        "type": "text",
+        "content": "*The shift is from heritage as decoration to heritage as method.*"
+      },
+      {
+        "id": "dog-095",
+        "type": "heading",
+        "content": "Correa and the ordering grid",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "dog-096",
+        "type": "image",
+        "content": "/blog/designing-from-our-own-ground/fig-13.webp",
+        "metadata": {
+          "alt": "Illustration: a red sandstone courtyard with a tree, in the manner of Jawahar Kala Kendra, Jaipur"
+        }
+      },
+      {
+        "id": "dog-097",
+        "type": "text",
+        "content": "*Case study · Jawahar Kala Kendra, Jaipur*"
+      },
+      {
+        "id": "dog-098",
+        "type": "text",
+        "content": "Charles Correa's arts centre uses a Navagraha mandala as an ordering idea, with one square displaced in dialogue with Jaipur's historic plan. His foundation describes the project as combining a contemporary building with an older cosmological concept. [15] The important point is architectural: the conceptual grid helps organise the building and its experience, rather than merely supplying a decorative pattern."
+      },
+      {
+        "id": "dog-099",
+        "type": "image",
+        "content": "/blog/designing-from-our-own-ground/fig-14.webp",
+        "metadata": {
+          "alt": "Diagram: an ordering grid of nine squares with one displaced, leading to spatial organisation of circulation, courts and rooms"
+        }
+      },
+      {
+        "id": "dog-100",
+        "type": "text",
+        "content": "A mandala does not become a good building automatically. Correa's example is worth investigating through actual plans, use, circulation, materials, climate and the experience of visitors. This is a study of a specific architectural interpretation, not a claim that every traditional grid is optimal or that every room must have a cosmic designation."
+      },
+      {
+        "id": "dog-101",
+        "type": "heading",
+        "content": "Aranya and the intelligence of habitation",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "dog-102",
+        "type": "image",
+        "content": "/blog/designing-from-our-own-ground/fig-15.webp",
+        "metadata": {
+          "alt": "Illustration: a lively lane of low-rise houses with children playing, in the manner of Aranya, Indore"
+        }
+      },
+      {
+        "id": "dog-103",
+        "type": "text",
+        "content": "*Case study · Aranya Low Cost Housing, Indore*"
+      },
+      {
+        "id": "dog-104",
+        "type": "text",
+        "content": "Balkrishna Doshi, recipient of the 2018 Pritzker Architecture Prize, designed Aranya Low Cost Housing in Indore (1989). The prize's documentation describes more than 6,500 residences arranged through houses, courtyards and internal pathways. [16] The project is significant for its accommodation of different household circumstances and the possibility of transformation."
+      },
+      {
+        "id": "dog-105",
+        "type": "text",
+        "content": "Doshi had absorbed international modernism, including experience with Le Corbusier, while developing an architectural vocabulary responsive to Indian contexts. His example suggests that intellectual independence need not mean intellectual isolation."
+      },
+      {
+        "id": "dog-106",
+        "type": "text",
+        "content": "I read Aranya through the lenses of ṛta and lokasaṅgraha: a dwelling is not merely an isolated unit, but part of a larger fabric of movement, social life and change. This is my reading, not an attribution of Sanskrit terminology to Doshi."
+      },
+      {
+        "id": "dog-107",
+        "type": "image",
+        "content": "/blog/designing-from-our-own-ground/fig-16.webp",
+        "metadata": {
+          "alt": "Diagram: dwelling (adaptable space), cluster (shared pathways), settlement (services and life)"
+        }
+      },
+      {
+        "id": "dog-108",
+        "type": "text",
+        "content": "The design question for a student is how to enable people to live, adapt and build community over time, within the constraints of land, infrastructure, affordability and maintenance. Architectural acclaim alone is not a substitute for examining the actual lives of residents."
+      },
+      {
+        "id": "dog-109",
+        "type": "heading",
+        "content": "Water, settlements and material intelligence",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "dog-110",
+        "type": "image",
+        "content": "/blog/designing-from-our-own-ground/fig-17.webp",
+        "metadata": {
+          "alt": "Illustration: the carved stepwell of Rani-ki-Vav with water at its base"
+        }
+      },
+      {
+        "id": "dog-111",
+        "type": "text",
+        "content": "At Rani-ki-Vav in Patan, Gujarat, the architecture of water storage and the artistic expression of the sanctity of water are not separable themes. UNESCO describes the eleventh-century stepwell as a functional structure and an inverted temple, with exceptional craftsmanship and seven levels of stairs. [17]"
+      },
+      {
+        "id": "dog-112",
+        "type": "text",
+        "content": "These are not invitations to reproduce a stepwell as a resort feature. They invite us to study the relationships among water, technology, human activity, cultural meaning, and long-term care. The same approach can be brought to Goan domestic architecture, rural settlement patterns, traditional crafts, or contemporary industrial design."
+      },
+      {
+        "id": "dog-113",
+        "type": "text",
+        "content": "**Study what exists.** Investigate the actual environmental, social, material and institutional conditions.\n**Learn from practitioners.** Participate where invited, listen carefully, recognise authorship and compensate expertise.\n**Extract a principle.** Identify a relationship or method that can be examined, rather than copying a form.\n**Test in the present.** Compare alternatives, evaluate contemporary needs and acknowledge limitations."
+      },
+      {
+        "id": "dog-114",
+        "type": "text",
+        "content": "Inherited practices are not infallible. Some may no longer be appropriate; others may reveal intelligence that deserves to be adapted. The purpose of study is to learn to make that distinction."
+      },
+      {
+        "id": "dog-115",
+        "type": "heading",
+        "content": "Designing consequential systems from our ground",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "dog-116",
+        "type": "image",
+        "content": "/blog/designing-from-our-own-ground/fig-18.webp",
+        "metadata": {
+          "alt": "Illustration: a design team reviewing a dashboard and a model of a village"
+        }
+      },
+      {
+        "id": "dog-117",
+        "type": "text",
+        "content": "In my professional work, the Indian design imagination must be tested against the unforgiving reality of public and institutional systems. A multilingual service, a decision-support tool or an AI-enabled workflow does not become Bharatiya because of its interface colours or names. It must be answerable to people, the institution, and the consequences of its operation."
+      },
+      {
+        "id": "dog-118",
+        "type": "text",
+        "content": "**01 Truth and welfare.** Make information traceable and accurate; explain what is uncertain and how to correct errors.\n**02 Order.** Structure the workflow around actual institutional responsibilities, dependencies and operating conditions.\n**03 Experience.** Create appropriate conditions for attention, confidence and comprehension, not artificial engagement.\n**04 Inclusion.** Research varied languages, abilities, literacy and access; test standards and real service use.\n**05 Collective responsibility.** Evaluate effects on citizens, frontline staff and society over time."
+      },
+      {
+        "id": "dog-119",
+        "type": "text",
+        "content": "For AI, ask whether it is needed in the first place. Compare it with simpler alternatives, evaluate reliability and potential harm, make the limits legible, and retain effective human review, redress and accountability. A model should not become an unchallengeable authority in a consequential decision."
+      },
+      {
+        "id": "dog-120",
+        "type": "heading",
+        "content": "X. Keeping the Flame on the Ledge",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dog-121",
+        "type": "text",
+        "content": "There is no single visual style that defines a Bharatiya design imagination. India is a civilisation of many languages, regions, religious traditions, intellectual disputes, ecological settings and histories of exchange. Goa, in particular, has taught me the richness of confluence rather than purity."
+      },
+      {
+        "id": "dog-122",
+        "type": "text",
+        "content": "The design school I envisage would teach from Indian philosophical and cultural ground while studying the world with genuine openness. It would teach Rams and the Bauhaus, alongside Indian aesthetics, architecture, craft, contemporary technology and traditions of ethical inquiry. It would encourage students to question every source, including the teacher and the inherited tradition."
+      },
+      {
+        "id": "dog-123",
+        "type": "image",
+        "content": "/blog/designing-from-our-own-ground/fig-19.webp",
+        "metadata": {
+          "alt": "Diagram: study traditions and the world, immerse in real environments, make and test with evidence and ethics"
+        }
+      },
+      {
+        "id": "dog-124",
+        "type": "text",
+        "content": "I see Dharmic Futures, the proposed Svadharma School of Design and the Dharmic Design Pocketbook as complementary expressions of this larger inquiry. Kuteeram offers a possible place for experiential investigation of land, material culture, rural life and public needs. The article stands independently of these initiatives: its proposed framework is open to critical examination by any designer or school."
+      },
+      {
+        "id": "dog-125",
+        "type": "text",
+        "content": "Intellectual independence is not achieved by substituting one unexamined canon for another. It is achieved by learning to choose, test, create and question from a ground that we understand."
+      },
+      {
+        "id": "dog-126",
+        "type": "heading",
+        "content": "The school as an operating philosophy",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "dog-127",
+        "type": "text",
+        "content": "What would it mean to teach the framework, rather than simply give it a place in a syllabus?"
+      },
+      {
+        "id": "dog-128",
+        "type": "text",
+        "content": "**01 Foundations.** Study Indian philosophy and aesthetics alongside comparative international design history.\n**02 Field immersion.** Learn from communities, local institutions, ecological settings and craftspeople through authorised, reciprocal engagement.\n**03 Reflective studio.** Translate the concepts into actual briefs; compare interpretations and test alternatives.\n**04 Multidisciplinary inquiry.** Work with scholars, engineers, practitioners, public institutions and material knowledge holders.\n**05 Assessment.** Judge quality of reasoning, truthfulness, contextual fit, craft, ethical responsibility and evidence of consequences.\n**06 Continuing contribution.** Build open intellectual exchange, document learning, credit contributors and improve curricula across generations."
+      },
+      {
+        "id": "dog-129",
+        "type": "text",
+        "content": "Every student should learn to distinguish a philosophical interpretation from a historical fact; a hypothesis from an observation; a testable outcome from a promise. No student should be asked to accept a theological belief in order to belong to the school. A religiously and culturally plural society requires equal dignity and intellectual freedom."
+      },
+      {
+        "id": "dog-130",
+        "type": "text",
+        "content": "This is not the quest for an exclusively Indian vocabulary. It is the development of a rigorous and contemporary discourse that can speak internationally, including about future technologies and the responsibilities they bring."
+      },
+      {
+        "id": "dog-131",
+        "type": "heading",
+        "content": "The gift to the next generations",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "dog-132",
+        "type": "text",
+        "content": "I want a place where people can live and grow into the fullest of their human possibilities. A place that nourishes a society capable of seeing divinity in everything — not as a belief imposed upon another person, but as my own conviction that the world deserves reverence, attention and care."
+      },
+      {
+        "id": "dog-133",
+        "type": "text",
+        "content": "The question for a design school is whether it can turn that disposition into an everyday intellectual and professional practice. Whether it can teach students to recognise the dignity of the ordinary, the knowledge within inherited things, the limits of their own expertise and the responsibilities they carry towards people they may never meet."
+      },
+      {
+        "id": "dog-134",
+        "type": "text",
+        "content": "The lamp-tower of my childhood is not a template for the next interface. It is the memory of a relationship: with a place, a people, a history and a meaning that outlasts the immediate task. It reminds me that what we make is also what we pass on."
+      },
+      {
+        "id": "dog-135",
+        "type": "image",
+        "content": "/blog/designing-from-our-own-ground/fig-20.webp",
+        "metadata": {
+          "alt": "Diagram: three lamps passing a flame, from knowledge received to practice renewed to a gift to the future"
+        }
+      },
+      {
+        "id": "dog-136",
+        "type": "text",
+        "content": "*A civilisation does not pass on its way of seeing automatically.*"
+      },
+      {
+        "id": "dog-137",
+        "type": "text",
+        "content": "A design school is one of the few places where that choosing can be taught. I would consider it the work of a life to teach it there."
+      },
+      {
+        "id": "dog-138",
+        "type": "text",
+        "content": "So read the old texts as design briefs, not as museum labels. Test them in the studio. Keep what holds weight. And keep the lamp on the ledge, lit for whoever walks the path next."
+      },
+      {
+        "id": "dog-139",
+        "type": "heading",
+        "content": "The Brief — A Judgment in the Litigant's Own Language",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dog-140",
+        "type": "image",
+        "content": "/blog/designing-from-our-own-ground/fig-21.webp",
+        "metadata": {
+          "alt": "Illustration: a young woman explaining a document to an elderly man at a table"
+        }
+      },
+      {
+        "id": "dog-141",
+        "type": "text",
+        "content": "*Gujarat · eight-week public-interest studio*"
+      },
+      {
+        "id": "dog-142",
+        "type": "text",
+        "content": "The original question is deceptively simple. Imagine a litigant in a land dispute who cannot easily understand the legal language of the document affecting their life. How might they comprehend what the court decided, what the decision means, and where to seek authoritative advice?"
+      },
+      {
+        "id": "dog-143",
+        "type": "text",
+        "content": "The High Court of Gujarat hosts Gujarati translations of selected Supreme Court orders and judgments together with originals in English. The published translations include a disclaimer that distinguishes their informational purpose from the authentic English version for official purposes. [18][19] Article 348 of the Constitution sets out language rules for the Supreme Court and High Courts, subject to its qualifications. [20] This studio must begin by studying the actual applicable court arrangements with qualified legal professionals, not by assuming the same rule applies to every court or document."
+      },
+      {
+        "id": "dog-144",
+        "type": "text",
+        "content": "The proposed deliverable is a plain-language Gujarati informational companion, in print and accessible digital formats, with a prominent authority notice, traceable source passages, and routes to legal aid. It must not substitute for the judgment, interpret a person's case as legal advice, or invent deadlines and next steps."
+      },
+      {
+        "id": "dog-145",
+        "type": "heading",
+        "content": "Apply the five philosophical lenses",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "dog-146",
+        "type": "text",
+        "content": "**01 Satyam, śivam, sundaram.** Preserve the meaning of the decision, support the citizen's dignity and make the summary clear and well composed.\n**02 Ṛta.** Fit the summary into the existing court, translation and legal-aid workflow; make the authoritative source identifiable.\n**03 Rasa.** Communicate calmly and without false reassurance; do not exploit fear, distress or uncertainty.\n**04 Adhikāra-bheda.** Provide language and literacy-sensitive formats, accessible reading and appropriate human assistance without unequal rights.\n**05 Lokasaṅgraha.** Strengthen trust, equitable access and institutional accountability, not merely faster completion."
+      },
+      {
+        "id": "dog-147",
+        "type": "image",
+        "content": "/blog/designing-from-our-own-ground/fig-22.webp",
+        "metadata": {
+          "alt": "Diagram: judgment (authoritative text), companion (reviewed explanation), citizen (comprehend and seek help)"
+        }
+      },
+      {
+        "id": "dog-148",
+        "type": "text",
+        "content": "Potential partners to approach: the High Court's relevant translation and technology teams, Gujarat State Legal Services Authority, Gujarat National Law University and willing legal-aid clinics. These are prospective collaborators, not confirmed participants."
+      },
+      {
+        "id": "dog-149",
+        "type": "heading",
+        "content": "Eight weeks to investigate, prototype and test",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "dog-150",
+        "type": "text",
+        "content": "**Weeks 1–2: Understand.** Examine publicly available judgments and official translations with legal experts. Map questions litigants need answered, language differences and the boundary between information and advice.\n**Weeks 3–5: Make.** Co-design a paper-first companion and accessible digital version. Link each substantive statement to a source passage, mark uncertainty and legal review status, and include appropriate assistance routes.\n**Weeks 6–8: Test and refine.** Use fictional or appropriately anonymised scenarios with consenting participants. Have qualified lawyers independently check fidelity. Test comprehension, ability to locate the authoritative source, recognition of the disclaimer and whether help can be found."
+      },
+      {
+        "id": "dog-151",
+        "type": "text",
+        "content": "Do not recruit people under pressure from a real case without suitable approval and safeguards; do not request confidential case records or represent a prototype as endorsed by a court. Ensure informed consent, linguistic support and the right to withdraw. Any future deployment requires the relevant institutional and legal review."
+      },
+      {
+        "id": "dog-152",
+        "type": "text",
+        "content": "**Evidence.** Annotated source comparison, translation and legal review log, accessibility testing, comprehension findings and revised design.\n**Unverified claims.** Do not claim improved access to justice, changes in real case outcomes or reduced litigation time without appropriately authorised evaluation."
+      },
+      {
+        "id": "dog-153",
+        "type": "text",
+        "content": "If you want to keep that flame on the ledge, in a studio or a product or a school, I would be glad to know you. Write to me at [vibhav.ux8@gmail.com](mailto:vibhav.ux8@gmail.com)."
+      },
+      {
+        "id": "dog-154",
+        "type": "heading",
+        "content": "References",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dog-155",
+        "type": "text",
+        "content": "[1] Vitsœ. Dieter Rams: Ten Principles for Good Design. [vitsoe.com](https://www.vitsoe.com/about/good-design)"
+      },
+      {
+        "id": "dog-156",
+        "type": "text",
+        "content": "[2] Escobar, Arturo. *Designs for the Pluriverse* (Duke University Press, 2018). [dukeupress.edu](https://www.dukeupress.edu/designs-for-the-pluriverse)"
+      },
+      {
+        "id": "dog-157",
+        "type": "text",
+        "content": "[3] Coomaraswamy, Ananda K. *The Transformation of Nature in Art*. Indira Gandhi National Centre for the Arts, overview. [ignca.gov.in](https://ignca.gov.in/divisionss/kalakosa/kalasamalocana/the-transformation-of-nature-in-art/)"
+      },
+      {
+        "id": "dog-158",
+        "type": "text",
+        "content": "[4] *Ṛgveda* 10.190.1. Sanskrit text and Ralph T. H. Griffith translation (1896). [vedicsamhita.in](https://www.vedicsamhita.in/vedas/rigveda/10/190?lang=en)"
+      },
+      {
+        "id": "dog-159",
+        "type": "text",
+        "content": "[5] Alexander, Christopher. *The Timeless Way of Building* (Oxford University Press, 1979). [harvard.com](https://www.harvard.com/book/9780195024029)"
+      },
+      {
+        "id": "dog-160",
+        "type": "text",
+        "content": "[6] Coolture Designs. Parva Darshini (product overview). [coolturedesigns.com](https://www.coolturedesigns.com/products/parva-darshini)"
+      },
+      {
+        "id": "dog-161",
+        "type": "text",
+        "content": "[7] Coolture Designs. Our Story (collaborator credits). [coolturedesigns.com](https://www.coolturedesigns.com/pages/our-story)"
+      },
+      {
+        "id": "dog-162",
+        "type": "text",
+        "content": "[8] INFLIBNET e-PG Pathshala. The Rasa Theory of Bharata (*Nāṭyaśāstra*, Chapter 6). [ebooks.inflibnet.ac.in](https://ebooks.inflibnet.ac.in/icp04/chapter/the-rasa-theory-of-bharata/)"
+      },
+      {
+        "id": "dog-163",
+        "type": "text",
+        "content": "[9] W3C Web Accessibility Initiative. WCAG 2 Overview. [w3.org](https://www.w3.org/WAI/standards-guidelines/wcag/)"
+      },
+      {
+        "id": "dog-164",
+        "type": "text",
+        "content": "[10] *Bhagavad Gītā* 3.20–25. Heritage IIT Kanpur, section on lokasaṅgraha. [heritage.iitk.ac.in](https://heritage.iitk.ac.in/SBG/section/764/read)"
+      },
+      {
+        "id": "dog-165",
+        "type": "text",
+        "content": "[11] National Payments Corporation of India. UPI overview and FAQs. [npci.org.in](https://www.npci.org.in/what-we-do/upi/faqs)"
+      },
+      {
+        "id": "dog-166",
+        "type": "text",
+        "content": "[12] *Bhagavad Gītā* 3.35. Heritage IIT Kanpur. [heritage.iitk.ac.in](https://heritage.iitk.ac.in/SBG/3.35/read)"
+      },
+      {
+        "id": "dog-167",
+        "type": "text",
+        "content": "[13] *Bhagavad Gītā* 3.10–12. Heritage IIT Kanpur, Chapter 3. [heritage.iitk.ac.in](https://heritage.iitk.ac.in/SBG/3.10)"
+      },
+      {
+        "id": "dog-168",
+        "type": "text",
+        "content": "[14] *Bhagavad Gītā* 16.2. Heritage IIT Kanpur. [heritage.iitk.ac.in](https://heritage.iitk.ac.in/SBG/16.2/read)"
+      },
+      {
+        "id": "dog-169",
+        "type": "text",
+        "content": "[15] Charles Correa Foundation. Jawahar Kala Kendra. [charlescorreafoundation.org](https://charlescorreafoundation.org/2022/02/23/jawahar-kala-kendra/)"
+      },
+      {
+        "id": "dog-170",
+        "type": "text",
+        "content": "[16] The Pritzker Architecture Prize. Balkrishna Doshi, 2018 laureate and project overview. [pritzkerprize.com](https://www.pritzkerprize.com/laureates/balkrishna-doshi)"
+      },
+      {
+        "id": "dog-171",
+        "type": "text",
+        "content": "[17] UNESCO World Heritage Centre. Rani-ki-Vav (the Queen’s Stepwell), Patan, Gujarat. [whc.unesco.org](https://whc.unesco.org/en/list/922/)"
+      },
+      {
+        "id": "dog-172",
+        "type": "text",
+        "content": "[18] High Court of Gujarat. Supreme Court orders/judgments in Gujarati. [gujarathighcourt.nic.in](https://gujarathighcourt.nic.in/scgujaratijudgments)"
+      },
+      {
+        "id": "dog-173",
+        "type": "text",
+        "content": "[19] High Court of Gujarat. Example of translated judgment and disclaimer. [gujarathighcourt.nic.in](https://gujarathighcourt.nic.in/hccms/sites/default/files/scgujaratijudgments/guj/SC_CA_1090_of_1963_translated_Gujarati%20(1).pdf)"
+      },
+      {
+        "id": "dog-174",
+        "type": "text",
+        "content": "[20] Constitution of India, Article 348, India Code. [indiacode.nic.in](https://www.indiacode.nic.in/bitstream/123456789/16124/1/the_constitution_of_india.pdf)"
+      },
+      {
+        "id": "dog-175",
+        "type": "text",
+        "content": "*Personal recollections and professional case: the author’s account of Madkai, Bandora and the Parva Darshini collaboration. The nine-lens design framework, proposed schools and teaching studio are contemporary interpretations or proposals. Illustrations and schematic diagrams are conceptual, not documentary depictions, actual product reproductions, architectural drawings, or clinical/legal instructions.*"
+      }
+    ]
+  },
+  {
     "id": "canon-003",
     "title": "The First Teachers",
     "excerpt": "On who should build a design school: why practitioners belong at the first tables of a new school, alongside scholarship, and what the school owes the teachers it appoints.",
