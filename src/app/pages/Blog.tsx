@@ -128,39 +128,42 @@ export default function Blog() {
     });
   }, [setStore]);
 
-  // Extract unique years and months from blog posts
+  // Group posts by year and month, with the number of articles in each
+  const getPostYearMonth = (dateStr: string) => {
+    const date = new Date(dateStr);
+    if (isNaN(date.getTime())) return null;
+    return {
+      year: date.getFullYear().toString(),
+      month: date.toLocaleString('en-US', { month: 'long' }),
+    };
+  };
+
   const getTimeline = () => {
-    const timeline: { [year: string]: Set<string> } = {};
-    
+    const timeline: { [year: string]: { count: number; months: { [month: string]: number } } } = {};
+
     blogPosts.forEach(post => {
-      const date = new Date(post.date);
-      const year = date.getFullYear().toString();
-      const month = date.toLocaleString('en-US', { month: 'long' });
-      
-      if (!timeline[year]) {
-        timeline[year] = new Set();
+      const ym = getPostYearMonth(post.date);
+      if (!ym) return;
+      if (!timeline[ym.year]) {
+        timeline[ym.year] = { count: 0, months: {} };
       }
-      timeline[year].add(month);
+      timeline[ym.year].count += 1;
+      timeline[ym.year].months[ym.month] = (timeline[ym.year].months[ym.month] ?? 0) + 1;
     });
-    
-    // Add all months from January to March for 2026
-    if (!timeline['2026']) {
-      timeline['2026'] = new Set();
-    }
-    timeline['2026'].add('January');
-    timeline['2026'].add('February');
-    timeline['2026'].add('March');
-    
-    // Convert to sorted array structure
+
+    // Convert to sorted array structure (newest first)
     return Object.keys(timeline)
       .sort((a, b) => parseInt(b) - parseInt(a))
       .map(year => ({
         year,
-        months: Array.from(timeline[year]).sort((a, b) => {
-          const monthA = new Date(`${a} 1, ${year}`).getMonth();
-          const monthB = new Date(`${b} 1, ${year}`).getMonth();
-          return monthB - monthA;
-        })
+        count: timeline[year].count,
+        months: Object.keys(timeline[year].months)
+          .sort((a, b) => {
+            const monthA = new Date(`${a} 1, ${year}`).getMonth();
+            const monthB = new Date(`${b} 1, ${year}`).getMonth();
+            return monthB - monthA;
+          })
+          .map(month => ({ month, count: timeline[year].months[month] })),
       }));
   };
 
@@ -168,9 +171,11 @@ export default function Blog() {
 
   const filteredPosts = orderedBlogPosts.filter(post => {
     const categoryMatch = selectedCategory ? post.category === selectedCategory : true;
-    const timelineMatch = selectedTimeline
-      ? post.date.includes(selectedTimeline)
-      : true;
+    let timelineMatch = true;
+    if (selectedTimeline) {
+      const ym = getPostYearMonth(post.date);
+      timelineMatch = !!ym && (selectedTimeline === ym.year || selectedTimeline === `${ym.month} ${ym.year}`);
+    }
     return categoryMatch && timelineMatch;
   });
 
@@ -403,6 +408,7 @@ export default function Blog() {
                 }`}
               >
                 <span className="leading-[1.35] transition-all duration-250">All</span>
+                    <span className="ml-auto pr-3 text-[12.5px] tabular-nums opacity-60">{blogPosts.length}</span>
               </button>
               {timeline.map((yearData, yearIndex) => (
                 <div key={yearData.year} className="space-y-1">
@@ -416,6 +422,7 @@ export default function Blog() {
                       }`}
                     >
                       <span className="leading-[1.35] transition-all duration-250">{yearData.year}</span>
+                          <span className="ml-auto pr-3 text-[12.5px] tabular-nums opacity-60">{yearData.count}</span>
                     </button>
                     <button
                       onClick={(e) => {
@@ -434,7 +441,7 @@ export default function Blog() {
                   </div>
                   {expandedYears.has(yearData.year) && (
                     <div className="pl-4 space-y-1">
-                      {yearData.months.map((month) => (
+                      {yearData.months.map(({ month, count }) => (
                         <button
                           key={month}
                           onClick={() => setSelectedTimeline(`${month} ${yearData.year}`)}
@@ -445,6 +452,7 @@ export default function Blog() {
                           }`}
                         >
                           <span className="leading-[1.35] transition-all duration-250">{month}</span>
+                          <span className="ml-auto pr-3 text-[12.5px] tabular-nums opacity-60">{count}</span>
                         </button>
                       ))}
                     </div>
@@ -472,6 +480,7 @@ export default function Blog() {
                     }`}
                   >
                     <span className="leading-[1.35] transition-all duration-250">All</span>
+                    <span className="ml-auto pr-3 text-[12.5px] tabular-nums opacity-60">{blogPosts.length}</span>
                   </button>
                   {timeline.map((yearData, yearIndex) => (
                     <div key={yearData.year}>
@@ -485,6 +494,7 @@ export default function Blog() {
                           }`}
                         >
                           <span className="leading-[1.35] transition-all duration-250">{yearData.year}</span>
+                          <span className="ml-auto pr-3 text-[12.5px] tabular-nums opacity-60">{yearData.count}</span>
                         </button>
                         <button
                           onClick={(e) => {
@@ -501,7 +511,7 @@ export default function Blog() {
                           />
                         </button>
                       </div>
-                      {expandedYears.has(yearData.year) && yearData.months.map((month) => (
+                      {expandedYears.has(yearData.year) && yearData.months.map(({ month, count }) => (
                         <button
                           key={month}
                           onClick={() => setSelectedTimeline(`${month} ${yearData.year}`)}
@@ -512,6 +522,7 @@ export default function Blog() {
                           }`}
                         >
                           <span className="leading-[1.35] transition-all duration-250">{month}</span>
+                          <span className="ml-auto pr-3 text-[12.5px] tabular-nums opacity-60">{count}</span>
                         </button>
                       ))}
                     </div>
