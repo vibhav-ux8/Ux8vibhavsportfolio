@@ -5,6 +5,745 @@ import type { BlogPost } from './blog';
 
 export const canonPosts: BlogPost[] = [
   {
+    "id": "canon-003",
+    "title": "The First Teachers",
+    "excerpt": "On who should build a design school: why practitioners belong at the first tables of a new school, alongside scholarship, and what the school owes the teachers it appoints.",
+    "date": "December 20, 2026",
+    "readTime": "17 min read",
+    "tags": [
+      "Design Education",
+      "Leadership",
+      "Indian Knowledge Systems"
+    ],
+    "category": "DPI & Governance",
+    "slug": "the-first-teachers",
+    "image": "/blog/the-first-teachers/cover.jpg",
+    "content": [
+      {
+        "id": "tft-001",
+        "type": "text",
+        "content": "*On who should build a design school*"
+      },
+      {
+        "id": "tft-002",
+        "type": "text",
+        "content": "Article 003 in the Canon I series, after [The User Who Cannot Leave](/blog/the-user-who-cannot-leave) (Article 001) and [Training Designers for the Rooms That Matter](/blog/training-designers-for-the-rooms-that-matter) (Article 002)."
+      },
+      {
+        "id": "tft-003",
+        "type": "heading",
+        "content": "I. The Table",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tft-004",
+        "type": "image",
+        "content": "/blog/the-first-teachers/fig-01.webp",
+        "metadata": {
+          "alt": "Illustration: a teacher and a student discussing a paper model at a table in a campus courtyard"
+        }
+      },
+      {
+        "id": "tft-005",
+        "type": "text",
+        "content": "Some years after leaving the National Institute of Design, I began to understand what one of my most important teachers had given me."
+      },
+      {
+        "id": "tft-006",
+        "type": "text",
+        "content": "At NID, Shri Jignesh Khakhar, who led the New Media Design programme, gave me something that a carefully prescribed curriculum could never have given me in quite the same way: the freedom to discover what I was actually interested in. His patience was extraordinary. Under that freedom, my interests travelled across disciplines, towards an understanding of India as a nation and towards a civilisational grounding that I arrived at on my own terms. He did not have to prescribe that destination. He had to create the conditions in which I could discover it. [1]"
+      },
+      {
+        "id": "tft-007",
+        "type": "text",
+        "content": "Making, working with materials, encountering real environments and questioning the boundaries of a discipline were part of that education. What I carry from NID is not only a repertoire of methods. It is a disposition towards the world."
+      },
+      {
+        "id": "tft-008",
+        "type": "text",
+        "content": "*Lecture informs. Table forms.*"
+      },
+      {
+        "id": "tft-009",
+        "type": "heading",
+        "content": "When the table moved into industry",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tft-010",
+        "type": "text",
+        "content": "Years later, at Pinaca Technologies, I found myself on the other side of that table. Leading the central design team under the CTO, I was responsible for forming four junior UI/UX designers and two interns for a domain that none of them could learn simply by becoming more proficient in Figma. Much of our work concerned law-enforcement agencies and high-stakes institutional environments."
+      },
+      {
+        "id": "tft-011",
+        "type": "text",
+        "content": "The challenge was not merely to make them better interface designers. It was to help them understand what kind of questions the domain demanded, why a design decision might matter to someone they would never meet, and why their responsibility extended beyond the screen."
+      },
+      {
+        "id": "tft-012",
+        "type": "text",
+        "content": "Access to actual users and operational environments was often extremely difficult. We had to find ways of simulating the pressures under which our proposed systems might be used. Neither the simulation nor the screen was the real room. What mattered was the attempt to make the distance between them visible, to teach the young designer to ask better questions and to recognise what we could not yet know."
+      },
+      {
+        "id": "tft-013",
+        "type": "text",
+        "content": "**Design craft.** Make the work clear, consistent, accessible and technically feasible.\n**Domain understanding.** Ask who uses the system, under what pressures, with what authority and what information.\n**Judgement.** Explain the decision, its assumptions, its trade-offs and who might bear the consequences."
+      },
+      {
+        "id": "tft-014",
+        "type": "text",
+        "content": "In retrospect, the teaching was already happening. The table was simply in a different building."
+      },
+      {
+        "id": "tft-015",
+        "type": "image",
+        "content": "/blog/the-first-teachers/fig-02.webp",
+        "metadata": {
+          "alt": "Diagram: two experiences, one educational purpose. NID gave freedom to explore and inquire; Pinaca Technologies gave guidance within consequential practice; both lead to independent, accountable judgement"
+        }
+      },
+      {
+        "id": "tft-016",
+        "type": "heading",
+        "content": "II. A Capacity to Be Formed",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tft-017",
+        "type": "image",
+        "content": "/blog/the-first-teachers/fig-03.webp",
+        "metadata": {
+          "alt": "Illustration: hands folding white paper models on a table"
+        }
+      },
+      {
+        "id": "tft-018",
+        "type": "text",
+        "content": "Who should build a design school? I want to begin with the strongest case for the credentialed academic. A discipline needs scholars who hold its history and theory, develop new knowledge, and do the sustained research that the pressures of professional practice can make difficult. A doctorate, at its best, represents years of disciplined inquiry. A design school with no scholarly mind would impoverish itself."
+      },
+      {
+        "id": "tft-019",
+        "type": "text",
+        "content": "But a founding school has an additional task. It must form a capacity for judgement, not simply transmit a body of knowledge. Michael Polanyi described the tacit dimension of knowing in the observation that “we can know more than we can tell.” [2] A craftsperson's sensitivity to material, a teacher's response to a student's uncertainty, and an experienced designer's recognition of a fragile workflow cannot be fully captured in a written rule."
+      },
+      {
+        "id": "tft-020",
+        "type": "text",
+        "content": "Richard Sennett's *The Craftsman* extends the argument through the relationship between skilled work and ethical conduct. [3] Making is one way in which thought becomes accountable to the world. The challenge for a teacher is to make as much of the reasoning as possible visible, while creating opportunities for the learner to develop the judgement that explanation alone cannot produce."
+      },
+      {
+        "id": "tft-021",
+        "type": "image",
+        "content": "/blog/the-first-teachers/fig-04.webp",
+        "metadata": {
+          "alt": "Diagram: tacit knowledge as a distinction, not a measurable proportion. Explicit knowledge covers methods, descriptions and principles; tacit dimensions of expertise cover sensitivity, interpretation and situated judgement"
+        }
+      },
+      {
+        "id": "tft-022",
+        "type": "heading",
+        "content": "The three turns of learning",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tft-023",
+        "type": "text",
+        "content": "The Indian tradition offers another way of approaching this question. In the Bṛhadāraṇyaka Upaniṣad (2.4.5), the injunction to hear, reflect upon and contemplate the Self belongs to a philosophical inquiry into knowledge of the Self. [4] In Vedānta the related terms śravaṇa, manana and nididhyāsana describe modes of assimilation. I borrow them as an analogy for design education, not as a claim that the text prescribed a design methodology."
+      },
+      {
+        "id": "tft-024",
+        "type": "heading",
+        "content": "श्रवण śravaṇa / Listening",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "tft-025",
+        "type": "text",
+        "content": "Attend to a teacher, a material, an institution and the person whose life the design affects. Resist prematurely imposing an answer."
+      },
+      {
+        "id": "tft-026",
+        "type": "heading",
+        "content": "मनन manana / Reflection",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "tft-027",
+        "type": "text",
+        "content": "Examine what has been heard. Question assumptions, compare evidence, argue with the idea and arrive at a reasoned understanding."
+      },
+      {
+        "id": "tft-028",
+        "type": "heading",
+        "content": "निदिध्यासन nididhyāsana / Contemplative assimilation",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "tft-029",
+        "type": "text",
+        "content": "In its original philosophical setting, sustained contemplation. In the studio analogy, return repeatedly to practice and reflection until understanding informs judgement."
+      },
+      {
+        "id": "tft-030",
+        "type": "text",
+        "content": "A lecture can provoke reflection; a book can alter a person's way of seeing. Neither is confined to a single stage. The studio, however, offers the particular possibility of making an understanding answerable to a material, a situation, another person's criticism and the consequences of one's choices."
+      },
+      {
+        "id": "tft-031",
+        "type": "text",
+        "content": "*The deepest knowing cannot simply be delivered. It must be cultivated.*"
+      },
+      {
+        "id": "tft-032",
+        "type": "heading",
+        "content": "The teacher as a way of being",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tft-033",
+        "type": "text",
+        "content": "The guru–śiṣya relationship, familiar in many Indian traditions of learning including classical music, offers an image of sustained proximity and correction. It has taken diverse historical forms, not all of them equitable. The Sangeet Natak Akademi describes the sustained teacher–student relationship as a significant mode of musical transmission. [5] What is worth carrying into a modern design institution is the depth of attention and continuity of mentorship, without reproducing exclusion, unquestionable authority or dependence."
+      },
+      {
+        "id": "tft-034",
+        "type": "heading",
+        "content": "गुरु–शिष्य परम्परा guru–śiṣya paramparā / Learning in relationship",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "tft-035",
+        "type": "text",
+        "content": "A teacher makes reasoning visible through example, dialogue and repeated critique. A student is entitled to question the teacher."
+      },
+      {
+        "id": "tft-036",
+        "type": "heading",
+        "content": "स्वाध्याय svādhyāya / Continuing study",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "tft-037",
+        "type": "text",
+        "content": "The Taittirīya Upaniṣad enjoins continued study and teaching (1.11). [6] The contemporary educator must remain a learner, renewing professional and intellectual understanding."
+      },
+      {
+        "id": "tft-038",
+        "type": "heading",
+        "content": "आचार्य ācārya / The responsible teacher",
+        "metadata": {
+          "level": 4
+        }
+      },
+      {
+        "id": "tft-039",
+        "type": "text",
+        "content": "The preceptor in that passage instructs the pupil in truthfulness and right conduct. [6] The design educator's example, fairness and intellectual integrity matter alongside technical knowledge."
+      },
+      {
+        "id": "tft-040",
+        "type": "text",
+        "content": "I would place these ideas in dialogue with international educational philosophy and evidence about learning, rather than treating either tradition as sufficient by itself. Civilisational grounding does not require intellectual closure. The purpose of a teacher is not to reproduce the teacher in the pupil. It is to help another human being develop the capacity to think independently."
+      },
+      {
+        "id": "tft-041",
+        "type": "heading",
+        "content": "III. How the Great Schools Were Built",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tft-042",
+        "type": "text",
+        "content": "Look at three influential institutions, not as legends to be imitated but as experiments from which to learn."
+      },
+      {
+        "id": "tft-043",
+        "type": "text",
+        "content": "**01 Bauhaus, 1919.** Walter Gropius led a school that brought artistic and craft instruction together. Early workshops paired form masters and craft masters. Josef Albers later used paper studies to teach construction and material understanding through making. [7][8]\n**02 HfG Ulm, 1953.** Inge Scholl, Otl Aicher and Max Bill helped establish a school with civic and professional ambitions. Its debates subsequently integrated scientific and theoretical approaches with industrial design practice. [9]\n**03 NID, 1961.** Charles and Ray Eames presented *The India Report* in April 1958. The Government of India, with the Ford Foundation and the Sarabhai family, established the institute in Ahmedabad in September 1961. Gira and Gautam Sarabhai were central to its early development. [10]"
+      },
+      {
+        "id": "tft-044",
+        "type": "text",
+        "content": "NID's own history identifies learning by doing and the relationship between tradition and modernity as foundational. Ulm, particularly, resists the easy story that theory arrived only after practitioners had succeeded. Its arguments about science and design were part of what made it influential."
+      },
+      {
+        "id": "tft-045",
+        "type": "text",
+        "content": "Nor can we infer that practitioner-led schools invariably succeed from the examples that survived or became celebrated. The institutional lesson is narrower: bring people who know the work into the founding conversation, alongside people who can subject that work to rigorous inquiry. Let the studio be where those capacities meet."
+      },
+      {
+        "id": "tft-046",
+        "type": "text",
+        "content": "*Practitioners in leadership. Scholarship alongside. The studio as common ground.*"
+      },
+      {
+        "id": "tft-047",
+        "type": "heading",
+        "content": "IV. The Rigour of Consequence",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tft-048",
+        "type": "image",
+        "content": "/blog/the-first-teachers/fig-05.webp",
+        "metadata": {
+          "alt": "Illustration: a team of young designers and a mentor studying screens in an operations room"
+        }
+      },
+      {
+        "id": "tft-049",
+        "type": "text",
+        "content": "There is a rigour that comes from making a thing answerable to the conditions in which it must work. In consequential design, clarity is not a style. It is a duty. A flow can be elegant on a screen and fragile in an institution. A design system can make components consistent without making a person's task intelligible."
+      },
+      {
+        "id": "tft-050",
+        "type": "text",
+        "content": "In the law-enforcement contexts in which I worked, direct access to the real environment was often nearly impossible. Simulation became one way to investigate questions about the user experience before we could obtain closer evidence. I wanted my team to learn to consider the pressure of an operational task, interrupted attention, incomplete information, the need to recover from error and the implications of a design decision."
+      },
+      {
+        "id": "tft-051",
+        "type": "text",
+        "content": "The limitation is as important as the exercise. A room we construct to resemble another room is not the room itself. A simulation can reveal a failure in our assumptions or a difficulty in a prototype under test conditions. It cannot establish how an actual operator behaves, or prove that a system will be safe, without appropriate real-world evaluation."
+      },
+      {
+        "id": "tft-052",
+        "type": "text",
+        "content": "That distinction is itself a lesson in consequential design. It teaches intellectual honesty."
+      },
+      {
+        "id": "tft-053",
+        "type": "heading",
+        "content": "Questions come from consequence",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tft-054",
+        "type": "text",
+        "content": "The practitioner carries questions that have been shaped by encountering the world. The scholar carries questions shaped by theory, historical inquiry and research. Neither has a monopoly on difficult questions. A good school deliberately widens the range of questions a student learns to ask."
+      },
+      {
+        "id": "tft-055",
+        "type": "text",
+        "content": "**01 Identify the context.** Establish the task, mandate and evidence available.\n**02 Expose assumptions.** Ask what is uncertain, missing or inferred.\n**03 Simulate safely.** Use invented or approved scenarios; observe the prototype.\n**04 Validate responsibly.** Seek authorised expert and user evidence; revise claims."
+      },
+      {
+        "id": "tft-056",
+        "type": "text",
+        "content": "A founding school should establish this discipline early: use the strongest legitimate evidence available, make gaps explicit, and refuse to confuse a beautiful demonstration with implementation. This is especially important where institutional access is restricted. No student should be encouraged to acquire sensitive information or circumvent permissions in the name of research."
+      },
+      {
+        "id": "tft-057",
+        "type": "text",
+        "content": "The designer who has spent years in a specialised domain can bring relevant questions to the table. The scholarly teacher can challenge whether the practitioner's lessons generalise, and help the student develop a reliable way to investigate them."
+      },
+      {
+        "id": "tft-058",
+        "type": "text",
+        "content": "*The value of experience lies not in the authority it confers, but in the questions it makes possible.*"
+      },
+      {
+        "id": "tft-059",
+        "type": "image",
+        "content": "/blog/the-first-teachers/fig-06.webp",
+        "metadata": {
+          "alt": "Diagram: match the claim to the evidence. A hypothesis is a plausible concern that requires investigation; a simulation shows prototype behaviour under test conditions; field evidence comes from authorised observation. Real-world outcomes still require appropriate implementation and evaluation"
+        }
+      },
+      {
+        "id": "tft-060",
+        "type": "heading",
+        "content": "V. The Temperature of a Room",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tft-061",
+        "type": "text",
+        "content": "The first faculty of a new design school are not simply filling posts. They are setting a temperature. The first cohort absorbs what the teachers actually value: what gets praised at critique, what gets questioned, whether curiosity survives disagreement, and whether the student is treated as a person capable of independent thought."
+      },
+      {
+        "id": "tft-062",
+        "type": "text",
+        "content": "Founding defaults can become institutional habits. Whether a school rewards only polished portfolios, whether students leave campus to encounter the society they design for, and whether a practitioner continues learning after appointment are choices whose effects can compound. They are not inevitable: schools can change, but it is worth building the conditions for change into their founding culture."
+      },
+      {
+        "id": "tft-063",
+        "type": "text",
+        "content": "The shortcomings I worry about are recognisable: faculty removed from contemporary practice and technology, too little contact with consequential institutions, and a shortage of patient mentorship. Credentials and placements can become proxies for an education that should also form the intellect and the conscience. I would establish seven commitments before the first batch arrives."
+      },
+      {
+        "id": "tft-064",
+        "type": "text",
+        "content": "**Critique as dialogue.** Discuss reasoning and evidence, not taste alone. Protect the student's right to disagree.\n**Field immersion.** Make authorised engagement with society and institutions a core methodology.\n**Interdisciplinary practice.** Invite the humanities, engineering, science, craft and public administration into the studio.\n**Ethics and intellectual integrity.** Protect dignity and confidentiality; recognise uncertainty and responsibility.\n**Experiment and revision.** Reward thoughtful attempts and learning from failure, without normalising preventable harm.\n**Sustained mentorship.** Create continuity of relationships and gradual responsibility.\n**Institutional partnerships.** Form durable, reciprocal relationships with public institutions and communities."
+      },
+      {
+        "id": "tft-065",
+        "type": "heading",
+        "content": "Who should sit at the first tables?",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tft-066",
+        "type": "text",
+        "content": "I would place experienced practitioners in founding leadership, not as a substitute for scholarship but to ensure that the institution is connected to the work for which it is preparing people. The faculty should be assembled as an ecology of capabilities rather than a hierarchy of credentials."
+      },
+      {
+        "id": "tft-067",
+        "type": "text",
+        "content": "**01 Practitioner-leaders.** Shape studios, critique practice and institutional relationships; remain responsible for pedagogy.\n**02 Scholars and researchers.** Ground inquiry in evidence, history, theory and methods; challenge both students and practitioners as equal intellectual partners.\n**03 Practitioner–researchers.** Bridge investigation, publication, experimentation and implementation.\n**04 Visiting domain specialists.** Bring current disciplinary and institutional knowledge into bounded studios; partner with permanent faculty.\n**05 Master craftspersons and traditional knowledge holders.** Teach through material, process and lived expertise; receive fair credit and pay.\n**06 Public-sector and institutional professionals.** Explain real mandates, constraints, responsibilities and public consequences; enable properly authorised learning."
+      },
+      {
+        "id": "tft-068",
+        "type": "text",
+        "content": "A founding teacher may belong to more than one of these categories. Indeed, accomplished teachers often do. Shri Jignesh Khakhar's own background combines architecture, doctoral scholarship and pedagogy. [1] His example makes the point that I am not arguing against qualifications. I am arguing against making them a substitute for evidence of the capacity to educate."
+      },
+      {
+        "id": "tft-069",
+        "type": "image",
+        "content": "/blog/the-first-teachers/fig-07.webp",
+        "metadata": {
+          "alt": "Diagram: a common studio connects different forms of expertise. Practice, scholarship and lived expertise meet in a co-taught studio and critique"
+        }
+      },
+      {
+        "id": "tft-070",
+        "type": "heading",
+        "content": "Selecting the founding faculty",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tft-071",
+        "type": "text",
+        "content": "A portfolio of beautiful artefacts or a distinguished record of scholarship is necessary evidence for some roles, but neither automatically demonstrates pedagogical ability. I would ask a candidate to teach at a table before appointing them to lead a studio."
+      },
+      {
+        "id": "tft-072",
+        "type": "text",
+        "content": "**Professional depth.** Discuss an actual project, its constraints, and what changed through experience.\n**Intellectual curiosity.** Show how the candidate learns across disciplines and engages with unfamiliar evidence.\n**Articulation.** Lead a short critique; explain the reasoning without prescribing the student's answer.\n**Humility.** Reconsider a judgement when presented with contrary evidence or criticism.\n**Compassion.** Show patience, fairness and respect for students with different backgrounds and confidence levels.\n**Institution building.** Propose a durable studio culture, partnership, research practice or curriculum contribution.\n**Civic responsibility.** Demonstrate ethical reasoning and concern for people, society and nation through work and conduct, not a test of ideological agreement."
+      },
+      {
+        "id": "tft-073",
+        "type": "text",
+        "content": "Use a transparent, role-specific rubric and a mixed panel of teachers and practitioners. Invite candidates to discuss both successes and limitations. Apply the statutory and accreditation requirements that govern the particular institution; design an appointment pathway that recognises relevant expertise within them. Evaluate actual teaching and mentorship after appointment, not the performance of an interview alone."
+      },
+      {
+        "id": "tft-074",
+        "type": "heading",
+        "content": "What the school owes its teachers",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tft-075",
+        "type": "text",
+        "content": "The school cannot demand intellectual independence from its faculty while denying them the conditions required to practise it. Nor can it attract good practitioners, ask them to surrender their engagement with the world, and expect their experience to remain current indefinitely."
+      },
+      {
+        "id": "tft-076",
+        "type": "text",
+        "content": "**Curriculum freedom.** Permit disciplined experimentation and revision within agreed learning outcomes.\n**Continued practice.** Protect time for professional engagement, collaborative projects and fieldwork with appropriate safeguards.\n**Fair remuneration.** Pay for teaching, preparation, mentorship and specialised expertise; recognise non-academic forms of knowledge.\n**Interdisciplinary collaboration.** Make shared studios possible; recognise the contribution of co-teachers.\n**Reflection and scholarship.** Support research, writing, inquiry, professional renewal and peer learning.\n**Autonomy and trust.** Protect honest critique, responsible research and documented academic decisions; ensure accountability and grievance processes."
+      },
+      {
+        "id": "tft-077",
+        "type": "text",
+        "content": "The founding leadership needs to be accountable for these conditions. The criteria used to evaluate a teacher should recognise the depth of learning achieved, the quality of mentorship and the contribution to the school as well as professional work and research. A teacher is still learning, and the institution should make that possible."
+      },
+      {
+        "id": "tft-078",
+        "type": "image",
+        "content": "/blog/the-first-teachers/fig-08.webp",
+        "metadata": {
+          "alt": "Diagram: a teacher must remain a learner. Protected time, institutional trust and recognition support continued renewal of teaching and practice"
+        }
+      },
+      {
+        "id": "tft-079",
+        "type": "heading",
+        "content": "What the first teachers should assess",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tft-080",
+        "type": "text",
+        "content": "A design school signals its true priorities through its assessments. A jury can recognise visual craft and still ask whether a student's understanding of the world has developed. In [Article 002](/blog/training-designers-for-the-rooms-that-matter) I argued for the formation of consequential designers. Here the same argument becomes a responsibility of the people who assess them."
+      },
+      {
+        "id": "tft-081",
+        "type": "text",
+        "content": "**01 Reasoning.** Can the learner explain decisions and defensible trade-offs?\n**02 Context.** What do they know about users, institutions, constraints and evidence?\n**03 Critique and revision.** Did they respond thoughtfully to feedback and failed attempts?\n**04 Craft and execution.** Is the work clear, accessible, consistent and technically sound?\n**05 Independence.** Can they challenge assumptions, including those of the teacher?\n**06 Consequence.** What outcomes are demonstrated, and what remains to be validated?\n**07 Ethical judgement.** Have they respected dignity, safety, consent and responsibility?"
+      },
+      {
+        "id": "tft-082",
+        "type": "text",
+        "content": "I would use evidence portfolios, interim critiques, field records, prototypes, decision logs and reflective accounts. Assess the trajectory of the student's thinking, not merely the appearance of the final artefact. An excellent prototype and an honest account of uncertainty are not contradictory."
+      },
+      {
+        "id": "tft-083",
+        "type": "text",
+        "content": "No student's assessment should depend on whether an external partner implements their proposal. A school can evaluate the rigour of their investigation and tests; actual consequences depend on implementation, institutional decisions and follow-up."
+      },
+      {
+        "id": "tft-084",
+        "type": "heading",
+        "content": "VI. The Teaching Was Already Happening",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tft-085",
+        "type": "text",
+        "content": "I should declare the obvious personal stake: I am a practitioner making a case for the place of practitioners in design education. I would not want that stake to exempt my argument from scrutiny. I do not have a doctorate. My experience of teaching has been formed largely within practice rather than within a university."
+      },
+      {
+        "id": "tft-086",
+        "type": "text",
+        "content": "My years at NID and my time leading young designers at Pinaca taught me two complementary things. I needed the freedom to arrive at my own questions. The juniors I mentored needed the context and guidance to recognise questions they had not yet learned to ask. I do not claim that the six people I led had identical journeys or that a workplace is the same thing as a university. What I recognise is the continuity of purpose."
+      },
+      {
+        "id": "tft-087",
+        "type": "text",
+        "content": "I would like to see Indian design schools take that purpose seriously. Let them engage in partnerships with public institutions, form a national network of practitioner-educators, and share the learning from real studios without compromising the communities and institutions that made that learning possible. Create visiting fellowships, joint studios and peer exchanges between schools, regional craft communities, public-service organisations and experienced design teams."
+      },
+      {
+        "id": "tft-088",
+        "type": "text",
+        "content": "A distinctly Indian education does not mean insulating students from the world. It means being sufficiently grounded in our own society and civilisation to engage the world without imitation, and sufficiently intellectually independent to examine our assumptions. The benchmark should be international in quality and Indian in the depth of its understanding."
+      },
+      {
+        "id": "tft-089",
+        "type": "text",
+        "content": "**Schools:** shared curriculum and faculty exchange · **Practitioners:** field knowledge and sustained mentorship · **Public institutions:** real questions and authorised engagement"
+      },
+      {
+        "id": "tft-090",
+        "type": "text",
+        "content": "*The teaching was already happening.*"
+      },
+      {
+        "id": "tft-091",
+        "type": "text",
+        "content": "The shift I am arguing for is from teachers who can only describe the work to teachers who can help others understand and do it, and from students who study design to students who practise it under responsible, supervised conditions. Build the table first. The school will follow."
+      },
+      {
+        "id": "tft-092",
+        "type": "heading",
+        "content": "The Brief — A Referral That Reaches the Hospital",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tft-093",
+        "type": "image",
+        "content": "/blog/the-first-teachers/fig-09.webp",
+        "metadata": {
+          "alt": "Illustration: an ASHA worker and a student talking with a village woman outside a house"
+        }
+      },
+      {
+        "id": "tft-094",
+        "type": "text",
+        "content": "*Kalyana Karnataka · ten-week field studio*"
+      },
+      {
+        "id": "tft-095",
+        "type": "text",
+        "content": "The situation is a proposed inquiry, not a finding. Imagine a pregnant woman in a tanda in Kalaburagi district whose care team has identified a need for referral. Her Accredited Social Health Activist (ASHA) may support communication with health services; the clinical assessment and referral decision belong to qualified health personnel. National maternal health programmes already provide for identifying, tracking and referring high-risk pregnancies, including established recording and follow-up processes. [11][12]"
+      },
+      {
+        "id": "tft-096",
+        "type": "text",
+        "content": "The design question is not whether students can invent a new clinical system. It is whether a referral's essential, authorised information can reliably accompany the patient, so that receiving staff can understand its purpose and act within existing protocols."
+      },
+      {
+        "id": "tft-097",
+        "type": "text",
+        "content": "At Kuteeram, I envisage an experiential learning base from which students may engage with rural administration, public infrastructure and community life as interconnected environments. The proposed field studio must be organised with willing institutional and community partners."
+      },
+      {
+        "id": "tft-098",
+        "type": "heading",
+        "content": "From the village to the receiving desk",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tft-099",
+        "type": "text",
+        "content": "**01 Community contact.** ASHA supports communication and navigation, within her authorised role.\n**02 Clinical assessment.** Qualified health personnel determine referral and appropriate destination.\n**03 Existing referral and transport.** Authorised information accompanies the patient using approved channels; care is not delayed.\n**04 Receiving facility.** Staff acknowledge and use the referral information within existing protocols."
+      },
+      {
+        "id": "tft-100",
+        "type": "text",
+        "content": "Begin by mapping existing records, referral processes, communication, languages and decision rights with authorised partners. Do not assume that the actual sequence matches the illustrative pathway above or that all referrals pass through the same facility."
+      },
+      {
+        "id": "tft-101",
+        "type": "text",
+        "content": "Prototype a paper-first handover aid, optional basic-phone communication and a receiving-desk view only where they complement existing documentation and are judged appropriate by the clinical team. Design for limited connectivity, language diversity and different levels of literacy; do not redesign clinical criteria or invent a parallel record system."
+      },
+      {
+        "id": "tft-102",
+        "type": "text",
+        "content": "**Prospective partners.** District Health Office, Kalaburagi; NHM Karnataka; ASHA facilitators; local health facilities and obstetric teams; willing community representatives.\n**Research boundary.** Study the communication and service journey, not clinical decision-making. No real patient records without lawful authorisation and approval."
+      },
+      {
+        "id": "tft-103",
+        "type": "image",
+        "content": "/blog/the-first-teachers/fig-10.webp",
+        "metadata": {
+          "alt": "Diagram: design for continuity of authorised information. Community, clinical team, handover and receiving staff, linked by continuity of referral information. Illustrative pathway only"
+        }
+      },
+      {
+        "id": "tft-104",
+        "type": "heading",
+        "content": "The ten-week studio",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tft-105",
+        "type": "text",
+        "content": "**Weeks 1–3: Understand.** Obtain institutional permissions and appropriate ethics review; study existing workflows with trained staff and consenting participants. Trace authorised, de-identified cases or staff-led scenarios. Record unknowns.\n**Weeks 4–6: Make.** Co-design low-fidelity paper-first and phone-compatible handover prototypes. Compare alternatives with health workers; check accessibility, workload and consistency with official processes.\n**Weeks 7–10: Test and reflect.** Use invented cases in supervised, non-clinical simulation. Evaluate completeness, comprehension, acknowledgement, missing information and time to locate relevant information. Revise and report limitations."
+      },
+      {
+        "id": "tft-106",
+        "type": "text",
+        "content": "Kuteeram would serve as a proposed learning base, not a healthcare provider or confirmed partner. Community participation must be voluntary, with meaningful consent, appropriate language and safeguards. Any activity constituting health research involving human participants should be reviewed according to applicable institutional and ICMR ethical requirements. [13] Do not delay care, observe emergencies without authorisation, or intervene in patient decisions. No student prototype enters live clinical use without clinical review, institutional approval and appropriate evaluation."
+      },
+      {
+        "id": "tft-107",
+        "type": "text",
+        "content": "**Learning evidence.** Context map, evidence log, annotated prototypes, testing protocol, critique record and revised design.\n**What may be demonstrated.** Accuracy and usability of simulated handover tasks, accessibility and staff feedback within the test conditions.\n**What may not be claimed.** Reduced morbidity, mortality, faster actual treatment or improved referral outcomes without separately authorised real-world evaluation."
+      },
+      {
+        "id": "tft-108",
+        "type": "text",
+        "content": "The purpose of the studio is to form a designer who understands someone else's responsibility and works with, rather than around, the institution that carries it."
+      },
+      {
+        "id": "tft-109",
+        "type": "text",
+        "content": "If you are building a school and wondering who should sit at its first tables, I would be glad to know you. Write to me at [vibhav.ux8@gmail.com](mailto:vibhav.ux8@gmail.com)."
+      },
+      {
+        "id": "tft-110",
+        "type": "heading",
+        "content": "References",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tft-111",
+        "type": "text",
+        "content": "[1] National Institute of Design. Jignesh Khakhar, faculty profile. [nid.edu](https://www.nid.edu/people/detail/jignesh-khakhar)"
+      },
+      {
+        "id": "tft-112",
+        "type": "text",
+        "content": "[2] Polanyi, Michael. *The Tacit Dimension* (1966; University of Chicago Press edition, 2009). [press.uchicago.edu](https://press.uchicago.edu/ucp/books/book/chicago/T/bo6035368)"
+      },
+      {
+        "id": "tft-113",
+        "type": "text",
+        "content": "[3] Sennett, Richard. *The Craftsman* (Yale University Press, 2008; paperback 2009). [yalebooks.yale.edu](https://yalebooks.yale.edu/book/9780300151190/the-craftsman/)"
+      },
+      {
+        "id": "tft-114",
+        "type": "text",
+        "content": "[4] *Bṛhadāraṇyaka Upaniṣad*, 2.4.5, in Robert Ernest Hume, *The Thirteen Principal Upanishads* (Oxford University Press, 1921). [platonic-philosophy.org](https://platonic-philosophy.org/files/Upanishads.pdf)"
+      },
+      {
+        "id": "tft-115",
+        "type": "text",
+        "content": "[5] Sangeet Natak Akademi. Music: overview of Indian classical music and the oral tradition. [sangeetnatak.gov.in](https://www.sangeetnatak.gov.in/sections/music)"
+      },
+      {
+        "id": "tft-116",
+        "type": "text",
+        "content": "[6] *Taittirīya Upaniṣad*, Śikṣāvallī 1.11. Sanskrit and translation, Heritage IIT Kanpur. [heritage.iitk.ac.in](https://heritage.iitk.ac.in/TTU/section/419/read)"
+      },
+      {
+        "id": "tft-117",
+        "type": "text",
+        "content": "[7] Getty Research Institute. Bauhaus: Building the New Artist, “Masters and Apprentices.” [getty.edu](https://www.getty.edu/research/exhibitions_events/exhibitions/bauhaus/new_artist/history/masters_apprentices/)"
+      },
+      {
+        "id": "tft-118",
+        "type": "text",
+        "content": "[8] Getty Research Institute. “Albers Paper Exercises.” [getty.edu](https://www.getty.edu/research/exhibitions_events/exhibitions/bauhaus/new_artist/matter_materials/interactive/)"
+      },
+      {
+        "id": "tft-119",
+        "type": "text",
+        "content": "[9] HfG-Archiv / Museum Ulm. History of the Ulm School of Design. [hfg-archiv.museumulm.de](https://hfg-archiv.museumulm.de/en/the-hfg-archive/history/)"
+      },
+      {
+        "id": "tft-120",
+        "type": "text",
+        "content": "[10] National Institute of Design. History of NID (including the India Report and the institute’s establishment). [nid.edu](https://nid.edu/about/history-of-nid.html)"
+      },
+      {
+        "id": "tft-121",
+        "type": "text",
+        "content": "[11] Ministry of Health and Family Welfare. Pradhan Mantri Surakshit Matritva Abhiyan, programme and extended programme overview. [pmsma.mohfw.gov.in](https://pmsma.mohfw.gov.in/about-scheme/)"
+      },
+      {
+        "id": "tft-122",
+        "type": "text",
+        "content": "[12] Ministry of Health and Family Welfare. PMSMA Operational Framework, tracking and referral of high-risk pregnancies. [pmsma.mohfw.gov.in](https://pmsma.mohfw.gov.in/wp-content/uploads/2016/09/PMSMA_Operational_Framework.pdf)"
+      },
+      {
+        "id": "tft-123",
+        "type": "text",
+        "content": "[13] Indian Council of Medical Research. National Ethical Guidelines for Biomedical and Health Research Involving Human Participants (2017). [icmr.gov.in](https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Ethical_Guidelines_2017.pdf)"
+      },
+      {
+        "id": "tft-124",
+        "type": "text",
+        "content": "*The NID and Pinaca accounts are the author’s firsthand recollections; no confidential operational details, individual student outcomes or measured project results are asserted. The field studio, illustrations and diagrams are conceptual proposals, not documentation of existing partnerships or observed clinical pathways.*"
+      }
+    ]
+  },
+  {
     "id": "canon-002",
     "title": "Training Designers for the Rooms That Matter",
     "excerpt": "Forming the consequential designer: what design education, recruitment and institutions must do to prepare designers for the public systems people cannot leave.",
