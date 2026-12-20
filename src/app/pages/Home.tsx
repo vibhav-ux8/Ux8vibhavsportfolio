@@ -236,7 +236,7 @@ export default function Home() {
         mixBlendMode: 'overlay'
       }} />
       <div className="relative z-10">
-        <Navigation />
+        <Navigation showSocial />
 
       {/* PANEL 1: HERO - ELEVATED & DYNAMIC */}
       <section className="relative pt-24 pb-16 lg:pt-32 lg:pb-20 overflow-hidden">
