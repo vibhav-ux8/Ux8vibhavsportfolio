@@ -23,7 +23,7 @@ const smooth = (x: number) => { const v = Math.min(1, Math.max(0, x)); return v 
 const order = (s: number, time: number) =>
   smooth(0.62 + 0.78 * Math.cos((TAU * time) / CYCLE - 0.3 - s * 1.15));
 
-function point(t: number, s: number, time: number, m: number, yaw: number, out: Float32Array) {
+function point(t: number, s: number, time: number, m: number, yaw: number, clear: boolean, out: Float32Array) {
   // Ordered: nested eights that all pass through one centre.
   const size = 0.4 + 0.6 * s;
   const ox = Math.cos(t) * size;
@@ -42,6 +42,8 @@ function point(t: number, s: number, time: number, m: number, yaw: number, out: 
   const y2 = y * Math.cos(yaw) - z * Math.sin(yaw);
   const z2 = y * Math.sin(yaw) + z * Math.cos(yaw);
   out[0] = x * Math.cos(TILT) - y2 * Math.sin(TILT);
+  // Beside the headline, the loose figure draws in and keeps to the right of it.
+  if (clear) out[0] = out[0] * (0.58 + 0.42 * m) + 0.25 * (1 - m);
   out[1] = x * Math.sin(TILT) + y2 * Math.cos(TILT);
   out[2] = z2;
 }
@@ -55,6 +57,7 @@ function draw(ctx: CanvasRenderingContext2D, w: number, h: number, time: number,
   const scale = Math.min(w / 1.62, h / 1.98);
   const cx = w / 2, cy = h / 2;
   const yaw = 0.34 * Math.sin((TAU * time) / 71);
+  const clear = h > w; // tall only on wide screens, where the text sits beside it
   const p = new Float32Array(3);
   const per = STEPS / BANDS;
 
@@ -66,7 +69,7 @@ function draw(ctx: CanvasRenderingContext2D, w: number, h: number, time: number,
       let depth = 0;
       ctx.beginPath();
       for (let k = 0; k <= per; k++) {
-        point(((band * per + k) / STEPS) * TAU, s, time, m, yaw, p);
+        point(((band * per + k) / STEPS) * TAU, s, time, m, yaw, clear, p);
         depth += p[2];
         if (k) ctx.lineTo(cx + p[0] * scale, cy + p[1] * scale);
         else ctx.moveTo(cx + p[0] * scale, cy + p[1] * scale);
@@ -79,7 +82,7 @@ function draw(ctx: CanvasRenderingContext2D, w: number, h: number, time: number,
 
   ctx.globalAlpha = 1;
   for (const offset of [0.12, 0.62]) {
-    point(((time / 46 + offset) % 1) * TAU, 1, time, order(1, time), yaw, p);
+    point(((time / 46 + offset) % 1) * TAU, 1, time, order(1, time), yaw, clear, p);
     ctx.beginPath();
     ctx.arc(cx + p[0] * scale, cy + p[1] * scale, Math.max(3.5, scale * 0.014), 0, TAU);
     ctx.fill();
