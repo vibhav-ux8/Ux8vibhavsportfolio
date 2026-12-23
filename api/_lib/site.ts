@@ -198,9 +198,10 @@ export function findProject(id: string, built: ShareProject[], store: Store): Sh
 
   const base = built.find((p) => p.id === id);
   const added = (store['cmsNewProjects'] ?? []).find((p: any) => p?.id === id);
-  // Same precedence as getMergedProjects(): admin-added projects as saved,
-  // built-in ones with their admin edits on top.
-  const current: any = added ?? (base ? { ...base, ...((store['cmsProjectsData'] ?? {})[id] ?? {}) } : undefined);
+  // Same precedence as getMergedProjects(): admin edits go on top of both
+  // admin-added and built-in projects.
+  const saved = added ?? base;
+  const current: any = saved ? { ...saved, ...((store['cmsProjectsData'] ?? {})[id] ?? {}) } : undefined;
   if (!current) return undefined;
 
   const source = imageSrc(current.coverImage) ?? imageSrc(current.thumbnail) ?? base?.source;

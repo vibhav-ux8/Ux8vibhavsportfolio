@@ -447,38 +447,18 @@ export default function EditProject() {
         return;
       }
 
-      // Extract all content from sections - use first text block in each section
-      const contextSection = sections.find((s) => s.id === "context");
-      const visionSection = sections.find((s) => s.id === "product-vision");
-      const directionSection = sections.find((s) => s.id === "design-direction");
-      const methodsSection = sections.find((s) => s.id === "methods-processes");
-      const impactSection = sections.find((s) => s.id === "analysis-impact");
-
-      const contextContent = contextSection?.content.find(c => c.type === "text")?.content || "";
-      const researchContent = visionSection?.content.find(c => c.type === "text")?.content || "";
-      const designSystemContent = directionSection?.content.find(c => c.type === "text")?.content || "";
-      const prototypingContent = methodsSection?.content.find(c => c.type === "text")?.content || "";
-      const outcomeContent = impactSection?.content.find(c => c.type === "text")?.content || "";
-
-      console.log("Section content extracted:", {
-        context: contextContent,
-        research: researchContent,
-        designSystem: designSystemContent,
-        prototyping: prototypingContent,
-        outcome: outcomeContent
-      });
-
       const updatedProject = {
         ...project,
         ...basicInfo,
         tags: basicInfo.tags.split(",").map((tag) => tag.trim()).filter(t => t),
 
-        // Map section content back to project fields
-        context: contextContent,
-        research: researchContent,
-        designSystem: designSystemContent,
-        prototyping: prototypingContent,
-        outcome: outcomeContent,
+        // The case study page shows every section block, so copying section text
+        // into these fields as well would print it twice.
+        context: "",
+        research: "",
+        designSystem: "",
+        prototyping: "",
+        outcome: "",
 
         // Store sections data for custom content
         sectionsData: sections,
