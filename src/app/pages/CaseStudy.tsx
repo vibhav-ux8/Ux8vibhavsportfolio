@@ -3155,38 +3155,6 @@ export default function CaseStudy() {
                   )}
                 </div>
 
-                {/* Display all credits content blocks */}
-                {sectionsData && sectionsData.find((s: any) => s.id === "credits")?.content
-                  .filter((block: any) => block.content)
-                  .map((block: any) => (
-                    <div key={block.id} className="mb-8">
-                      {block.type === "text" && (
-                        <p className="text-[19px] md:text-[21px] text-foreground/88 leading-[1.65] tracking-[-0.016em] font-light antialiased whitespace-pre-wrap">
-                          {block.content}
-                        </p>
-                      )}
-                      {block.type === "image" && block.content && (
-                        <motion.figure
-                          initial={{ opacity: 0, y: 30 }}
-                          whileInView={{ opacity: 1, y: 0 }}
-                          viewport={{ once: true }}
-                          transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-                          className="group"
-                        >
-                          <div className="relative overflow-hidden">
-                            <img src={block.content} alt={block.caption || ""} className="w-full rounded-xl" />
-                          </div>
-                          {block.caption && (
-                            <figcaption className="mt-4 text-[15px] text-muted-foreground leading-[1.47] font-light">
-                              {block.caption}
-                            </figcaption>
-                          )}
-                        </motion.figure>
-                      )}
-                    </div>
-                  ))
-                }
-
                 {/* Fallback if no CMS data */}
                 {!sectionsData && (
                   <>
