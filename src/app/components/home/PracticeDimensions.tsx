@@ -3,7 +3,7 @@ import { Link } from "react-router";
 import { motion } from "motion/react";
 import { DISCIPLINES, DOMAINS, disciplineUrl, domainUrl, type Discipline, type DisciplineId, type PortfolioProject } from "../../data/portfolio";
 import { DisciplineFigure } from "./figures";
-import { Reveal } from "../Reveal";
+import { Reveal } from "../work/Reveal";
 import { Text } from "./HomeContent";
 
 /**
@@ -91,7 +91,7 @@ function Item({ discipline: d, projects, active, onActive, large, order }: {
           className="flex-1 bg-current max-sm:w-[1.2px] sm:h-[1.2px]"
         />
       </div>
-      <Reveal order={order} className={`sm:pr-8 max-sm:pt-5 max-sm:pb-9 ${large ? "sm:pt-3 sm:pb-12 lg:pb-8" : "sm:pt-2 sm:pb-12"}`}>
+      <Reveal delay={order * 0.1} className={`sm:pr-8 max-sm:pt-5 max-sm:pb-9 ${large ? "sm:pt-3 sm:pb-12 lg:pb-8" : "sm:pt-2 sm:pb-12"}`}>
         <h3 className={large ? "text-[30px] lg:text-[34px] font-light leading-[1.1] tracking-[-0.03em]" : "text-[23px] lg:text-[25px] font-normal leading-[1.2] tracking-[-0.02em]"}>
           <Link to={disciplineUrl(d.id)} className="outline-none after:absolute after:inset-0 after:content-[''] focus-visible:after:outline-2 focus-visible:after:outline-foreground">
             {d.name}

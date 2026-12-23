@@ -1,5 +1,5 @@
 import { CAREER, EDUCATION } from "../../data/homeContent";
-import { Reveal } from "../Reveal";
+import { Reveal } from "../work/Reveal";
 import { Text } from "./HomeContent";
 
 export function Record() {
@@ -10,7 +10,7 @@ export function Record() {
           <h2 id="record-heading" className="text-[30px] lg:text-[38px] font-medium leading-[1.1] tracking-[-0.03em] text-balance"><Text section="record" field="heading" /></h2>
           <p className="mt-5 text-[17px] leading-[1.6] text-muted-foreground max-w-[36ch]"><Text section="record" field="lead" /></p>
         </Reveal>
-        <Reveal order={1} className="lg:col-span-8">
+        <Reveal delay={0.1} className="lg:col-span-8">
           <h3 className="text-[17px] font-medium pb-4">Practice</h3>
           <Entries items={CAREER} />
           <h3 className="mt-12 text-[17px] font-medium pb-4">Education</h3>

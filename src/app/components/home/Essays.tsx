@@ -5,7 +5,7 @@ import { useCMS } from "../../contexts/CMSContext";
 import { getMergedBlogPosts, type BlogPost } from "../../data/blog";
 import { ESSAY_NOTES } from "../../data/homeContent";
 import type { PortfolioProject } from "../../data/portfolio";
-import { Reveal } from "../Reveal";
+import { Reveal } from "../work/Reveal";
 import { Text } from "./HomeContent";
 
 const SHOWN = 4;

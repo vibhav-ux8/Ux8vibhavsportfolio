@@ -1,6 +1,6 @@
 import { Link } from "react-router";
 import { ENGAGEMENTS } from "../../data/homeContent";
-import { Reveal } from "../Reveal";
+import { Reveal } from "../work/Reveal";
 import { PROFILES } from "./Hero";
 import { Text } from "./HomeContent";
 
@@ -12,7 +12,7 @@ export function Closing() {
         <Reveal><h2 id="closing-heading" className="text-[40px] md:text-[64px] lg:text-[84px] font-medium leading-[1] tracking-[-0.045em] max-w-[12ch]">
           <Text section="closing" field="heading" />
         </h2></Reveal>
-        <Reveal order={1} className="mt-12 lg:mt-20 grid lg:grid-cols-12 gap-x-8 gap-y-12">
+        <Reveal delay={0.1} className="mt-12 lg:mt-20 grid lg:grid-cols-12 gap-x-8 gap-y-12">
           <div className="lg:col-span-6">
             <p className="text-[19px] lg:text-[21px] leading-[1.55] text-foreground/85 max-w-[44ch]"><Text section="closing" field="lead" /></p>
             <p className="mt-8">

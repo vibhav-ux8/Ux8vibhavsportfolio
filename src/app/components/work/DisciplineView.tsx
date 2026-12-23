@@ -110,8 +110,8 @@ function Cards({ items }: { items: PortfolioProject[] }) {
   const span = items.length <= 2 ? 6 : 4;
   return (
     <div className="mt-6 grid gap-y-10 md:grid-cols-12 md:gap-x-6 md:gap-y-12">
-      {items.map((p) => (
-        <ProjectCard key={p.id} project={p} span={span} ratio="4 / 3" compact />
+      {items.map((p, i) => (
+        <ProjectCard key={p.id} project={p} span={span} ratio="4 / 3" compact delay={(i % 3) * 0.1} />
       ))}
     </div>
   );

@@ -2,7 +2,7 @@ import { Link } from "react-router";
 import { ArrowRight } from "lucide-react";
 import { motion } from "motion/react";
 import { LinkedinLogo, MediumLogo, XLogo } from "@phosphor-icons/react";
-import { RISE } from "../Reveal";
+import { AccentLine, RISE } from "../work/Reveal";
 import { EmergenceField } from "./EmergenceField";
 import { Text } from "./HomeContent";
 
@@ -27,6 +27,7 @@ export function Hero() {
         {/* The text stands clear of the figure: headline beside its upper loop, statement beside its lower one. */}
         <div className="relative pt-10 lg:pt-14 lg:pointer-events-none">
           <motion.div {...enter(0)} className="max-w-[26rem]">
+            <AccentLine width={80} className="mb-6 lg:mb-8" />
             <p className="text-[26px] lg:text-[30px] font-medium leading-[1.15] tracking-[-0.025em]"><Text section="hero" field="name" /></p>
             <p className="mt-2 text-[16px] lg:text-[17px] leading-[1.5] text-muted-foreground"><Text section="hero" field="role" /></p>
           </motion.div>

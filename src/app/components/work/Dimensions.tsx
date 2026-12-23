@@ -4,6 +4,7 @@ import {
   DISCIPLINES, DISCIPLINE_GROUPS, DOMAINS, disciplineUrl,
   type Discipline, type DisciplineId, type PortfolioProject,
 } from "../../data/portfolio";
+import { Reveal } from "./Reveal";
 
 /**
  * Every project as one mark, gathered by domain. Marks are filled where the
@@ -71,14 +72,14 @@ export function Dimensions({ projects, active }: { projects: PortfolioProject[];
     // The site's own dark palette, in both themes: no pictures here, only type.
     <section aria-labelledby="dimensions-heading" className="dark bg-background text-foreground py-20 lg:py-28">
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
-        <div className="grid lg:grid-cols-12 gap-x-8 gap-y-6 lg:items-end">
+        <Reveal className="grid lg:grid-cols-12 gap-x-8 gap-y-6 lg:items-end">
           <h2 id="dimensions-heading" className="lg:col-span-7 text-[38px] md:text-[52px] lg:text-[64px] font-medium leading-[1.02] tracking-[-0.035em]">
             Dimensions of Practice
           </h2>
           <p className="lg:col-span-5 text-[19px] lg:text-[21px] leading-[1.45] text-muted-foreground lg:pb-2">
             Different disciplines. Interconnected ways of thinking.
           </p>
-        </div>
+        </Reveal>
 
         <div className="mt-14 lg:mt-20 grid lg:grid-cols-12 gap-x-8 gap-y-5">
           <GroupLabel {...DISCIPLINE_GROUPS.discipline} />
@@ -87,8 +88,8 @@ export function Dimensions({ projects, active }: { projects: PortfolioProject[];
               <SignatureKey projects={projects} />
             </div>
             <ul className="border-t border-foreground/15">
-              {primary.map((d) => (
-                <li key={d.id} className="border-b border-foreground/15">
+              {primary.map((d, i) => (
+                <Reveal as="li" key={d.id} delay={i * 0.1} className="border-b border-foreground/15">
                   <Link {...link(d)} className="group flex flex-wrap items-center justify-between gap-x-8 gap-y-3 py-4 lg:py-5 outline-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground">
                     <span className={`text-[34px] md:text-[44px] lg:text-[56px] font-light leading-[1.1] tracking-[-0.035em] transition-colors duration-700 motion-reduce:transition-none ${emphasis(d.id)}`}>
                       {d.name}
@@ -98,7 +99,7 @@ export function Dimensions({ projects, active }: { projects: PortfolioProject[];
                       <span className="w-7 text-right text-[17px] tabular-nums text-muted-foreground group-hover:text-foreground transition-colors duration-500">{count(d.id)}</span>
                     </span>
                   </Link>
-                </li>
+                </Reveal>
               ))}
             </ul>
           </div>
@@ -107,8 +108,8 @@ export function Dimensions({ projects, active }: { projects: PortfolioProject[];
         <div className="mt-14 lg:mt-16 grid lg:grid-cols-12 gap-x-8 gap-y-6">
           <GroupLabel {...DISCIPLINE_GROUPS.specialisation} />
           <ul className="lg:col-span-9 grid sm:grid-cols-2 xl:grid-cols-3 gap-x-8 gap-y-9">
-            {special.map((d) => (
-              <li key={d.id}>
+            {special.map((d, i) => (
+              <Reveal as="li" key={d.id} delay={(i % 3) * 0.1}>
                 <Link {...link(d)} className="group flex h-full flex-col justify-between gap-4 outline-none focus-visible:outline-2 focus-visible:outline-offset-8 focus-visible:outline-foreground">
                   <span className={`text-[23px] lg:text-[25px] font-normal leading-[1.2] tracking-[-0.02em] transition-colors duration-700 motion-reduce:transition-none ${emphasis(d.id)}`}>
                     {d.name}
@@ -118,7 +119,7 @@ export function Dimensions({ projects, active }: { projects: PortfolioProject[];
                     <span className="text-[15px] tabular-nums text-muted-foreground group-hover:text-foreground transition-colors duration-500">{count(d.id)}</span>
                   </span>
                 </Link>
-              </li>
+              </Reveal>
             ))}
           </ul>
         </div>

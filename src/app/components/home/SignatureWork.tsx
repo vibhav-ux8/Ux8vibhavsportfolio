@@ -2,8 +2,8 @@ import type { CSSProperties } from "react";
 import { Link } from "react-router";
 import { ArrowRight } from "lucide-react";
 import { domainById, type PortfolioProject } from "../../data/portfolio";
-import { WorkImage } from "../work/ProjectImage";
-import { Reveal } from "../Reveal";
+import { PICTURE_HOVER, WorkImage } from "../work/ProjectImage";
+import { Reveal } from "../work/Reveal";
 import { Text } from "./HomeContent";
 
 interface Plate {
@@ -79,10 +79,10 @@ function SignatureProject({ project, plate }: { project: PortfolioProject; plate
   return (
     <Reveal as="article" className={`group relative ${plate.place} ${plate.beside ? "md:grid md:grid-cols-12 md:gap-x-8 md:items-end" : ""}`}>
       <figure className={plate.beside ? "md:col-span-8" : ""}>
-        <div style={{ "--ratio": plate.ratio, "--small": plate.whole ? plate.ratio : undefined } as CSSProperties} className="overflow-hidden rounded-lg bg-muted [aspect-ratio:var(--small,4/3)] md:[aspect-ratio:var(--ratio)] transition-transform duration-500 ease-out group-hover:-translate-y-1.5 motion-reduce:transition-none motion-reduce:transform-none">
+        <div style={{ "--ratio": plate.ratio, "--small": plate.whole ? plate.ratio : undefined } as CSSProperties} className="isolate overflow-hidden rounded-lg bg-muted [aspect-ratio:var(--small,4/3)] md:[aspect-ratio:var(--ratio)] transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-safe:group-hover:-translate-y-1.5 motion-reduce:transition-none">
           {image && (
             <WorkImage name={image} alt={plate.alt ?? project.alt} sizes={plate.sizes} position={plate.position ?? project.focus}
-              className="transition-transform duration-[1600ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:transform-none" />
+              className={PICTURE_HOVER} />
           )}
         </div>
         {plate.caption && <figcaption className="mt-2 text-[13px] leading-[1.5] text-muted-foreground">{plate.caption}</figcaption>}

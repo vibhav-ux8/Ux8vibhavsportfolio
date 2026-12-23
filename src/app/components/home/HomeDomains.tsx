@@ -4,7 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { DOMAINS, domainUrl, type DomainId, type PortfolioProject } from "../../data/portfolio";
 import { EvidenceMatrix, MeetingFields } from "../work/DomainIndex";
 import { WorkImage } from "../work/ProjectImage";
-import { Reveal } from "../Reveal";
+import { Reveal } from "../work/Reveal";
 import { Text } from "./HomeContent";
 
 const SIZES = "(min-width: 1024px) 24vw, (min-width: 640px) 48vw, 100vw";
@@ -50,7 +50,7 @@ export function HomeDomains({ projects }: { projects: PortfolioProject[] }) {
             const plate = PLATES[domain.id];
             const count = projects.filter((p) => p.domain === domain.id).length;
             return (
-              <Reveal as="li" order={i} key={domain.id} className="group relative flex flex-col">
+              <Reveal as="li" delay={i * 0.1} key={domain.id} className="group relative flex flex-col">
                 <div aria-hidden className={`overflow-hidden rounded-lg transition-transform duration-500 ease-out group-hover:-translate-y-1.5 motion-reduce:transition-none motion-reduce:transform-none grid gap-1 aspect-[4/3] sm:aspect-[3/5] max-sm:grid-rows-none max-sm:grid-cols-2 ${plate.rows}`}>
                   {plate.details.map((detail, n) => (
                     <div key={n} className="relative overflow-hidden min-w-0 min-h-0">

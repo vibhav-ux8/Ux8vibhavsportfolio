@@ -26,7 +26,7 @@ export function AllWorkView({ projects }: { projects: PortfolioProject[] }) {
     <div className="grid gap-y-10 md:grid-cols-12 md:gap-x-6 lg:gap-x-8 md:gap-y-16 lg:gap-y-20">
       {curate(projects).map((p, i) => {
         const span = RHYTHM[i % RHYTHM.length];
-        return <ProjectCard key={p.id} project={p} span={span} ratio={RATIO[span]} compact={span !== 7} showDomain />;
+        return <ProjectCard key={p.id} project={p} span={span} ratio={RATIO[span]} compact={span !== 7} delay={(i % 3) * 0.1} showDomain />;
       })}
     </div>
   );

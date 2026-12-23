@@ -1,6 +1,6 @@
 import { Link } from "react-router";
 import { useCMS } from "../../contexts/CMSContext";
-import { Reveal } from "../Reveal";
+import { Reveal } from "../work/Reveal";
 import { Text } from "./HomeContent";
 
 const ASPECTS = [
@@ -45,7 +45,7 @@ export function Introduction() {
         <ul className="relative mt-16 lg:mt-20 grid sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-10 max-sm:pl-7">
           <li aria-hidden className="absolute bg-foreground/60 max-sm:left-[3px] max-sm:top-2 max-sm:bottom-6 max-sm:w-px sm:max-lg:hidden lg:top-[3px] lg:left-0 lg:right-0 lg:h-px" />
           {ASPECTS.map(({ name, field }, i) => (
-            <Reveal as="li" order={i} key={field} className="relative">
+            <Reveal as="li" delay={i * 0.1} key={field} className="relative">
               <span aria-hidden className="absolute sm:static max-sm:-left-7 max-sm:top-2 block w-[7px] h-[7px] rounded-full bg-foreground" />
               <h3 className="sm:mt-6 text-[20px] font-medium tracking-[-0.015em]">{name}</h3>
               <p className="mt-2 text-[16px] leading-[1.6] text-muted-foreground max-w-[42ch]"><Text section="intro" field={field} /></p>

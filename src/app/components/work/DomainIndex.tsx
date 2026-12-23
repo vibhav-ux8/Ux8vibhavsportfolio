@@ -3,6 +3,7 @@ import { Link } from "react-router";
 import { ArrowDown } from "lucide-react";
 import { DOMAINS, domainUrl, type DomainId, type PortfolioProject } from "../../data/portfolio";
 import { WorkImage } from "./ProjectImage";
+import { Reveal } from "./Reveal";
 
 // Predict's vocabulary of evidence, redrawn from its case study: kinds of
 // evidence across, levels of risk down.
@@ -76,17 +77,17 @@ const PLATES: Record<DomainId, { wide: ReactNode; narrow: ReactNode; flip?: bool
 export function DomainIndex({ projects }: { projects: PortfolioProject[] }) {
   return (
     <ul className="grid md:grid-cols-2 gap-x-8 lg:gap-x-12 gap-y-16 lg:gap-y-24">
-      {DOMAINS.map((domain) => {
+      {DOMAINS.map((domain, index) => {
         const count = projects.filter((p) => p.domain === domain.id).length;
         const plate = PLATES[domain.id];
         return (
-          <li key={domain.id} className="group relative">
+          <Reveal as="li" key={domain.id} delay={(index % 2) * 0.1} className="group relative">
             <div
-              className={`grid gap-1 aspect-[16/10] ${plate.flip ? "grid-cols-[36fr_64fr]" : "grid-cols-[64fr_36fr]"}`}
+              className={`isolate grid gap-1 aspect-[16/10] overflow-hidden rounded-lg transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-safe:group-hover:-translate-y-1.5 motion-reduce:transition-none ${plate.flip ? "grid-cols-[36fr_64fr]" : "grid-cols-[64fr_36fr]"}`}
             >
               {[plate.wide, plate.narrow].map((detail, i) => (
                 <div key={i} className={`overflow-hidden min-w-0 min-h-0 ${plate.flip && i === 0 ? "order-2" : ""}`}>
-                  <div className="w-full h-full transition-transform duration-[1600ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:transform-none">
+                  <div className="w-full h-full transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] motion-safe:group-hover:scale-[1.03] motion-reduce:transition-none">
                     {detail}
                   </div>
                 </div>
@@ -113,7 +114,7 @@ export function DomainIndex({ projects }: { projects: PortfolioProject[] }) {
                 </p>
               </div>
             </div>
-          </li>
+          </Reveal>
         );
       })}
     </ul>

@@ -2,7 +2,7 @@ import { Link } from "react-router";
 import { motion } from "motion/react";
 import type { PortfolioProject } from "../../data/portfolio";
 import { INITIATIVES } from "../../data/homeContent";
-import { Reveal } from "../Reveal";
+import { Reveal } from "../work/Reveal";
 import { Text } from "./HomeContent";
 
 // The eight of the mark, laid on its side: inquiry on the left, formation on
@@ -51,7 +51,7 @@ export function BeyondPractice({ projects }: { projects: PortfolioProject[] }) {
             const project = projects.find((p) => p.id === item.id);
             if (!project) return null;
             return (
-              <Reveal as="li" order={i} key={item.id} className="group relative lg:text-center max-lg:grid max-lg:grid-cols-[2.25rem_1fr] max-lg:border-t max-lg:border-foreground/20 max-lg:py-6 lg:pt-4">
+              <Reveal as="li" delay={i * 0.1} key={item.id} className="group relative lg:text-center max-lg:grid max-lg:grid-cols-[2.25rem_1fr] max-lg:border-t max-lg:border-foreground/20 max-lg:py-6 lg:pt-4">
                 <span aria-hidden className="lg:hidden text-[16px] leading-[1.9] tabular-nums text-foreground/70">{i + 1}</span>
                 <div>
                   <h3 className="text-[22px] lg:text-[21px] leading-[1.2] font-medium tracking-[-0.02em] text-balance lg:min-h-[2.4em] lg:flex lg:items-end lg:justify-center">
