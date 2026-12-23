@@ -88,7 +88,8 @@ function merge(builtIn, store) {
       thumbnail: e.thumbnail || p.thumbnail,
     };
   });
-  return [...merged, ...(store.cmsNewProjects ?? [])].filter((p) => p?.id && !deleted.has(p.id));
+  const added = (store.cmsNewProjects ?? []).map((p) => (edits[p?.id] ? { ...p, ...edits[p.id] } : p));
+  return [...merged, ...added].filter((p) => p?.id && !deleted.has(p.id));
 }
 
 async function readImage(src) {

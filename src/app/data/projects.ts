@@ -134,7 +134,11 @@ export function getMergedProjects(cmsStore: CMSStore = {}): Project[] {
 
   mergedProjects = mergedProjects.filter(project => !deletedProjects.includes(project.id));
 
-  const filteredNewProjects = newProjects.filter((p: Project) => !deletedProjects.includes(p.id));
+  // Edits, archiving and category changes made in the admin are saved to
+  // cmsProjectsData for CMS-added projects too, so apply them here as well.
+  const filteredNewProjects = newProjects
+    .filter((p: Project) => !deletedProjects.includes(p.id))
+    .map((p: Project) => (savedEdits[p.id] ? { ...p, ...savedEdits[p.id] } : p));
   mergedProjects = [...mergedProjects, ...filteredNewProjects];
 
   return mergedProjects;
