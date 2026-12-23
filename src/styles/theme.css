@@ -247,3 +247,9 @@
 .dark .page-icon {
   filter: brightness(0) invert(1);
 }
+
+/* The Work page's view selector sticks below the header. The hidden overflow
+   that body has elsewhere turns it into a scroll container, which stops that. */
+body:has([data-work-page]) {
+  overflow-x: clip;
+}

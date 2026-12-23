@@ -10,6 +10,7 @@
 
 import type { BlogPost } from '../../src/app/data/blog';
 import { DEFAULT_ABOUT_DATA } from '../../src/app/data/pageDefaults';
+import { DOMAINS, PROJECTS } from '../../src/app/data/portfolio';
 import {
   PERSON,
   SITE_NAME,
@@ -116,7 +117,15 @@ export function blogIndexHtml(title: string, description: string, posts: BlogPos
 }
 
 export function workIndexHtml(title: string, description: string, projects: ShareProject[]): string {
-  return wrap(`<h1>${escapeHtml(title)}</h1>\n<p>${escapeHtml(description)}</p>\n${projectList(projects)}`);
+  const domainOf = new Map(PROJECTS.map((p) => [p.id, p.domain]));
+  const groups = DOMAINS.map((domain) => {
+    const own = projects.filter((p) => domainOf.get(p.id) === domain.id);
+    return own.length
+      ? `<section><h2>${escapeHtml(domain.title)}</h2><p>${escapeHtml(domain.statement)}</p>${projectList(own)}</section>`
+      : '';
+  });
+  const rest = projects.filter((p) => !domainOf.has(p.id));
+  return wrap(`<h1>${escapeHtml(title)}</h1>\n<p>${escapeHtml(description)}</p>\n${groups.join('\n')}\n${projectList(rest)}`);
 }
 
 export function postHtml(post: BlogPost, related: BlogPost[]): string {

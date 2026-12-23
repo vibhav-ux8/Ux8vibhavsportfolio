@@ -20,8 +20,8 @@ import {
   DEFAULT_CONTACT_TITLE,
   DEFAULT_HOME_HEADING,
   DEFAULT_HOME_SUBTITLE,
-  DEFAULT_WORK_DESC,
-  DEFAULT_WORK_TITLE,
+  workPageDescription,
+  workPageTitle,
 } from '../src/app/data/pageDefaults';
 import {
   SITE_NAME,
@@ -163,8 +163,8 @@ export async function metaFor(segments: string[], origin: string): Promise<PageM
   switch (section) {
     case 'work':
     case 'projects': {
-      const title = text(store['workPageTitle'], DEFAULT_WORK_TITLE);
-      const description = text(store['workPageDescription'], DEFAULT_WORK_DESC);
+      const title = workPageTitle(store);
+      const description = workPageDescription(store);
       const projects = publicProjects(built, store);
       return site(suffixed(title), description, { kind: 'work', projects }, workIndexHtml(title, description, projects));
     }

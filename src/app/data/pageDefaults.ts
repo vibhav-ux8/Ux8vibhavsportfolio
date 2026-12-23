@@ -5,8 +5,21 @@
 export const DEFAULT_BLOG_TITLE = "Insights & Thinking";
 export const DEFAULT_BLOG_DESC = "Thoughts on design leadership, systems thinking, AI ethics, accessibility, and building products that serve the public good.";
 
-export const DEFAULT_WORK_TITLE = "Work";
-export const DEFAULT_WORK_DESC = "Case studies demonstrating strategic product design, systems thinking, and measurable impact across AI platforms, enterprise tools, and public-sector digital services.";
+export const DEFAULT_WORK_TITLE = "Selected Work & Research";
+export const DEFAULT_WORK_DESC = "An interdisciplinary design practice spanning technology, society, culture and the future of design — exploring how design can shape artefacts, systems, knowledge and human possibilities.";
+
+// The Work page's text before it was reorganised. The CMS may still hold it, so
+// a saved value equal to one of these counts as "not customised".
+const PREVIOUS_WORK_TEXT = [
+  "Work",
+  "Case studies demonstrating strategic product design, systems thinking, and measurable impact across AI platforms, enterprise tools, and public-sector digital services.",
+];
+
+const customised = (value: unknown, fallback: string): string =>
+  typeof value === "string" && value.trim() && !PREVIOUS_WORK_TEXT.includes(value.trim()) ? value : fallback;
+
+export const workPageTitle = (store: Record<string, any>) => customised(store["workPageTitle"], DEFAULT_WORK_TITLE);
+export const workPageDescription = (store: Record<string, any>) => customised(store["workPageDescription"], DEFAULT_WORK_DESC);
 
 export const DEFAULT_CONTACT_TITLE = "Get in Touch";
 export const DEFAULT_CONTACT_DESC = "I'm always interested in hearing about new opportunities, collaborations, or just connecting with fellow designers and product leaders. Feel free to reach out.";

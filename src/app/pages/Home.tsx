@@ -10,6 +10,8 @@ import dharmicFuturesIcon from "figma:asset/3814864fe79b8dfaf3cac21e9286d36e89b8
 import srujanalayaIcon from "figma:asset/b923f899c2bae651111cebc7798a8737cf209542.png";
 import { useAdminView } from "../contexts/AdminViewContext";
 import { useCMS } from "../contexts/CMSContext";
+import { DisciplineLinks } from "../components/work/DisciplineLinks";
+import { HomeDomains } from "../components/work/HomeDomains";
 import type { CMSKey } from "../lib/cms";
 import { DEFAULT_HOME_HEADING, DEFAULT_HOME_SUBTITLE } from '../data/pageDefaults';
 
@@ -362,6 +364,9 @@ export default function Home() {
         </div>
       </section>
 
+      {/* The work, by domain */}
+      <HomeDomains />
+
       {/* PANEL 2: APPROACH WITH SOPHISTICATED INFOGRAPHIC */}
       <section className="relative py-32 bg-gradient-to-b from-muted/30 via-muted/50 to-muted/30">
         <div className="max-w-7xl mx-auto px-6 lg:px-12">
@@ -695,10 +700,18 @@ export default function Home() {
 
                 <div className="space-y-6 text-lg text-muted-foreground leading-relaxed">
                   <div className="text-xl text-foreground/90">
-                    <Editable path="about.paragraph1" as="p" className="text-xl text-foreground/90" />
+                    {isAdminView ? (
+                      <Editable path="about.paragraph1" as="p" className="text-xl text-foreground/90" />
+                    ) : (
+                      <p className="text-xl text-foreground/90"><DisciplineLinks text={cmsData.about.paragraph1 ?? ""} /></p>
+                    )}
                   </div>
                   <div>
-                    <Editable path="about.paragraph2" as="p" className="text-lg text-muted-foreground" />
+                    {isAdminView ? (
+                      <Editable path="about.paragraph2" as="p" className="text-lg text-muted-foreground" />
+                    ) : (
+                      <p className="text-lg text-muted-foreground"><DisciplineLinks text={cmsData.about.paragraph2 ?? ""} /></p>
+                    )}
                   </div>
                   <div>
                     <Editable path="about.paragraph3" as="p" className="text-lg text-muted-foreground" />
