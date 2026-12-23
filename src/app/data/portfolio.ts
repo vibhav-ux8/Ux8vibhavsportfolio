@@ -75,19 +75,31 @@ export interface Discipline {
   name: string;
   /** The homepage names four disciplines, then six specialisations. */
   group: 'discipline' | 'specialisation';
+  /** What the discipline means in this practice, and the case study that shows it. */
+  practice: { text: string; project: string };
 }
 
 export const DISCIPLINES: Discipline[] = [
-  { id: 'ui-ux', name: 'UI/UX', group: 'discipline' },
-  { id: 'product-design', name: 'Product Design', group: 'discipline' },
-  { id: 'visual-design', name: 'Visual Design', group: 'discipline' },
-  { id: 'strategic-design', name: 'Strategic Design', group: 'discipline' },
-  { id: 'ai-product-design', name: 'AI Product Design', group: 'specialisation' },
-  { id: 'agentic-ai-interfaces', name: 'Agentic AI Interfaces', group: 'specialisation' },
-  { id: 'human-ai-interaction', name: 'Human-AI Interaction', group: 'specialisation' },
-  { id: 'explainable-ai', name: 'Explainable AI (XAI)', group: 'specialisation' },
-  { id: 'design-systems', name: 'Design Systems', group: 'specialisation' },
-  { id: 'decision-platforms', name: 'Data-Driven Decision Platforms', group: 'specialisation' },
+  { id: 'ui-ux', name: 'UI/UX', group: 'discipline',
+    practice: { text: 'Revealing depth on demand, so that the head of a unit and a routine investigator can use the same system.', project: 'predict' } },
+  { id: 'product-design', name: 'Product Design', group: 'discipline',
+    practice: { text: 'Deciding with the material in hand, whether the material is software, laterite or timber.', project: 'kuteeram' } },
+  { id: 'visual-design', name: 'Visual Design', group: 'discipline',
+    practice: { text: 'Giving knowledge a form that can be read: a lunar month, drawn as a wheel.', project: 'parv-darshini' } },
+  { id: 'strategic-design', name: 'Strategic Design', group: 'discipline',
+    practice: { text: 'Settling what a thing should be before how it looks. Eleven services became four practices.', project: 'a-consultancy-rebuilt' } },
+  { id: 'ai-product-design', name: 'AI Product Design', group: 'specialisation',
+    practice: { text: 'Turning scattered digital evidence into one readable case.', project: 'predict' } },
+  { id: 'agentic-ai-interfaces', name: 'Agentic AI Interfaces', group: 'specialisation',
+    practice: { text: 'If there is no information, the system must say so. A confident guess is dangerous.', project: 'predict' } },
+  { id: 'human-ai-interaction', name: 'Human-AI Interaction', group: 'specialisation',
+    practice: { text: 'Guidance that says what to do now, why, and what to watch for.', project: 'krishak' } },
+  { id: 'explainable-ai', name: 'Explainable AI (XAI)', group: 'specialisation',
+    practice: { text: 'Every flag must be able to answer one question: why was this flagged?', project: 'immune' } },
+  { id: 'design-systems', name: 'Design Systems', group: 'specialisation',
+    practice: { text: 'One shared language of components and rules, used across several security products.', project: 'immune' } },
+  { id: 'decision-platforms', name: 'Data-Driven Decision Platforms', group: 'specialisation',
+    practice: { text: 'Camera traps and patrol notes brought into one shared view, in time to act on.', project: 'aranya' } },
 ];
 
 /** The homepage's own words for each group of categories. */
@@ -115,6 +127,9 @@ export interface PortfolioEntry {
   status?: string;
   /** Signature projects lead their domain. */
   featured?: boolean;
+  /** For signature projects on the homepage: what kind of work it is, and the question it pursues. */
+  kind?: string;
+  inquiry?: string;
   /** Base name of the images in public/work (<image>-640.webp, -1400.webp). */
   image: string;
   alt: string;
@@ -141,6 +156,8 @@ export const PROJECTS: PortfolioEntry[] = [
       'human-ai-interaction', 'design-systems', 'decision-platforms',
     ],
     featured: true,
+    kind: 'Professional project, with Pinaca Technologies',
+    inquiry: 'Investigations slow down when the evidence overwhelms the investigator.',
     image: 'predict',
     alt: 'The building blocks of an investigation in Predict: eight kinds of evidence, each drawn as a symbol in five levels of risk',
     span: 12,
@@ -196,6 +213,8 @@ export const PROJECTS: PortfolioEntry[] = [
     domain: 'society',
     disciplines: ['ui-ux', 'product-design', 'decision-platforms'],
     featured: true,
+    kind: 'Independent project',
+    inquiry: 'Conflict with wildlife is often a problem of late information.',
     image: 'aranya',
     alt: 'A tiger walking towards the viewer through sunlit forest',
     span: 7,
@@ -210,6 +229,8 @@ export const PROJECTS: PortfolioEntry[] = [
     disciplines: ['product-design', 'strategic-design'],
     status: 'First cottage under construction',
     featured: true,
+    kind: 'Work in development',
+    inquiry: 'A campus should earn its form from what is already there.',
     image: 'kuteeram',
     alt: 'Concept visualisation of the laterite cottage at Kuteeram, with a deep tiled verandah under trees',
     span: 5,
@@ -264,6 +285,8 @@ export const PROJECTS: PortfolioEntry[] = [
     domain: 'culture',
     disciplines: ['ui-ux', 'product-design', 'visual-design'],
     featured: true,
+    kind: 'Independent project, with Coolture Design',
+    inquiry: 'Time drawn as a circle, as the sky keeps it.',
     image: 'parv-darshini',
     alt: 'The month of Chaitra drawn as a wheel, with moon phases, lunar days and festivals around its rim',
     span: 8,
@@ -345,6 +368,8 @@ export const PROJECTS: PortfolioEntry[] = [
     disciplines: ['ui-ux', 'visual-design', 'strategic-design'],
     status: 'Website designed',
     featured: true,
+    kind: 'Independent research',
+    inquiry: 'What does design look like when it is reasoned from Vedānta, Sāṅkhya, Tantra and Yoga?',
     image: 'dharmic-futures',
     alt: 'Two hands drawn in fine gold lines shaping a vessel on a turning wheel of symbols',
     span: 12,
@@ -359,6 +384,8 @@ export const PROJECTS: PortfolioEntry[] = [
     disciplines: ['strategic-design'],
     status: 'Proposal in formation',
     featured: true,
+    kind: 'Conceptual initiative',
+    inquiry: 'Competence can be taught. Judgement must be exercised. Disposition must be cultivated.',
     image: 'svadharma-school-of-design',
     alt: 'Generated image of a stone colonnade, with sunlight falling between the pillars',
     span: 7,

@@ -248,8 +248,10 @@
   filter: brightness(0) invert(1);
 }
 
-/* The Work page's view selector sticks below the header. The hidden overflow
-   that body has elsewhere turns it into a scroll container, which stops that. */
-body:has([data-work-page]) {
+/* The Work page's view selector sticks below the header, and the homepage
+   scrolls with the window. The hidden overflow that body has elsewhere turns it
+   into a scroll container, which stops both. */
+body:has([data-work-page]),
+body:has([data-home-page]) {
   overflow-x: clip;
 }

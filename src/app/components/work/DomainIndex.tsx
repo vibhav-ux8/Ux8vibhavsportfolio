@@ -16,7 +16,7 @@ const GLYPHS: ReactNode[] = [
   <path key="leads" d="M12 3 22 20H2Z" />,
 ];
 
-function EvidenceMatrix() {
+export function EvidenceMatrix() {
   return (
     <svg viewBox="0 0 312 264" preserveAspectRatio="xMidYMid slice" aria-hidden className="w-full h-full bg-[#fdf6da]">
       {RISK.map((fill, row) =>
@@ -32,7 +32,7 @@ function EvidenceMatrix() {
 
 // The three fields that meet in each platform of this domain, as Kavach's case
 // study draws them.
-function MeetingFields() {
+export function MeetingFields() {
   return (
     <svg viewBox="0 0 220 380" preserveAspectRatio="xMidYMid slice" aria-hidden className="w-full h-full bg-[#080f1e]">
       <g fill="#0a1a7a" fillOpacity="0.38" stroke="#b9c2ea" strokeWidth="1.2" strokeDasharray="1.5 3">

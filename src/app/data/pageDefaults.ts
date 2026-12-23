@@ -24,8 +24,9 @@ export const workPageDescription = (store: Record<string, any>) => customised(st
 export const DEFAULT_CONTACT_TITLE = "Get in Touch";
 export const DEFAULT_CONTACT_DESC = "I'm always interested in hearing about new opportunities, collaborations, or just connecting with fellow designers and product leaders. Feel free to reach out.";
 
-export const DEFAULT_HOME_HEADING = "Envisioning smart UI-UX";
-export const DEFAULT_HOME_SUBTITLE = "Bridging AI innovation, enterprise systems, and public-sector digital infrastructure through strategic design leadership.";
+// Title and description of the homepage in search results and link previews.
+export const DEFAULT_HOME_HEADING = "Design leader and educator";
+export const DEFAULT_HOME_SUBTITLE = "An interdisciplinary design practice at the intersection of technology, society, culture and education.";
 
 export const DEFAULT_ABOUT_LEAD = "I have always been curious about the relationship between humans, technology, the times and environments we live in.";
 

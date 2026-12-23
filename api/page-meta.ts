@@ -126,7 +126,7 @@ export async function metaFor(segments: string[], origin: string): Promise<PageM
       `${SITE_NAME} | ${heading}`,
       subtitle,
       { kind: 'home' },
-      homeHtml(store, heading, subtitle, publicPosts(store), publicProjects(built, store)),
+      homeHtml(store, publicPosts(store), publicProjects(built, store)),
     );
   }
 
