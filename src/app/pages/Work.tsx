@@ -8,6 +8,7 @@ import { DomainIndex } from "../components/work/DomainIndex";
 import { DomainView } from "../components/work/DomainView";
 import { DisciplineView } from "../components/work/DisciplineView";
 import { AllWorkView } from "../components/work/AllWorkView";
+import { AccentLine, Reveal } from "../components/work/Reveal";
 import { ViewSelector, type View } from "../components/work/ViewSelector";
 import { usePortfolio } from "../components/work/usePortfolio";
 import { useAdminView } from "../contexts/AdminViewContext";
@@ -66,12 +67,17 @@ function Portfolio() {
       <main>
         <div className="max-w-7xl mx-auto px-6 lg:px-12 pt-36 lg:pt-44">
           <header className="grid lg:grid-cols-12 gap-x-8 gap-y-8 lg:items-end">
-            <h1 className="lg:col-span-7 text-[46px] md:text-[64px] lg:text-[80px] font-medium leading-[0.98] tracking-[-0.04em] text-balance">
-              {workPageTitle(store)}
-            </h1>
-            <p className="lg:col-span-5 text-[18px] lg:text-[20px] leading-[1.55] text-muted-foreground max-w-[52ch] lg:pb-2">
-              {workPageDescription(store)}
-            </p>
+            <Reveal className="lg:col-span-7">
+              <AccentLine width={80} className="mb-8" />
+              <h1 className="text-[46px] md:text-[64px] lg:text-[80px] font-medium leading-[0.98] tracking-[-0.04em] text-balance">
+                {workPageTitle(store)}
+              </h1>
+            </Reveal>
+            <Reveal delay={0.1} className="lg:col-span-5 lg:pb-2">
+              <p className="text-[18px] lg:text-[20px] leading-[1.55] text-muted-foreground max-w-[52ch]">
+                {workPageDescription(store)}
+              </p>
+            </Reveal>
           </header>
 
           <section aria-labelledby="domains-heading" className="mt-16 lg:mt-24 pb-24 lg:pb-36">
@@ -88,7 +94,7 @@ function Portfolio() {
           <h2 id="collection-heading" className="sr-only">The work</h2>
           <ViewSelector view={view} total={projects.length} />
           <div className="max-w-7xl mx-auto px-6 lg:px-12 pt-16 lg:pt-24 pb-28 lg:pb-40 min-h-screen">
-            <AnimatePresence mode="wait" initial={false}>
+            <AnimatePresence mode="wait">
               <motion.div
                 key={view + (discipline?.id ?? "")}
                 initial={{ opacity: 0 }}
