@@ -26,42 +26,9 @@ export interface ContentBlock {
   };
 }
 
-export const blogPosts: BlogPost[] = [
-  ...canonPosts,
-  {
-    id: "1",
-    title: "Designing AI Interfaces That Build Trust",
-    excerpt: "Exploring principles of transparency, explainability, and ethical design when creating user experiences for AI-powered platforms in regulated industries.",
-    date: "March 18, 2026",
-    readTime: "8 min read",
-    tags: ["AI/ML", "Product Strategy"],
-    category: "Services",
-    slug: "designing-ai-interfaces-trust",
-    image: "https://images.unsplash.com/photo-1758626052247-79003b45f802?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800"
-  },
-  {
-    id: "2",
-    title: "Scaling Design Systems Across Enterprise Organizations",
-    excerpt: "Lessons learned from building and maintaining a design system that serves 200+ team members across 15 product teams—focusing on governance, adoption, and measuring impact.",
-    date: "January 22, 2026",
-    readTime: "12 min read",
-    tags: ["Leadership", "Process"],
-    category: "DPI & Governance",
-    slug: "scaling-design-systems-enterprise",
-    image: "https://images.unsplash.com/photo-1562601555-513820e5d0eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800"
-  },
-  {
-    id: "3",
-    title: "Accessibility as a Strategic Advantage",
-    excerpt: "Why WCAG compliance is just the starting point. How inclusive design practices improve experiences for all users while expanding market reach and reducing legal risk.",
-    date: "January 10, 2026",
-    readTime: "6 min read",
-    tags: ["Accessibility", "Product Strategy"],
-    category: "Services",
-    slug: "accessibility-strategic-advantage",
-    image: "https://images.unsplash.com/photo-1611926653670-e18689373857?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800"
-  }
-];
+// Only written articles belong here. Whatever this list holds is what visitors
+// see until the CMS answers, so an entry without a text would appear and vanish.
+export const blogPosts: BlogPost[] = [...canonPosts];
 
 export function getAllBlogTags(): string[] {
   const tags = new Set<string>();

@@ -100,22 +100,13 @@ export const INITIATIVES = [
   },
 ];
 
-/** What an essay is about, and the project it speaks to. Essays without an entry show their own category. */
-export const ESSAY_NOTES: Record<string, { theme: string; project?: string; partOf?: string }> = {
-  'designing-from-our-own-ground': { theme: 'Design philosophy', project: 'dharmic-futures' },
-  'the-first-teachers': { theme: 'Design education', project: 'svadharma-school-of-design' },
-  'training-designers-for-the-rooms-that-matter': { theme: 'Design education and institutions', project: 'svadharma-school-of-design' },
-  'the-user-who-cannot-leave': { theme: 'Public systems and responsibility', project: 'predict' },
-  'the-user-who-cannot-leave-part-2': { theme: 'Public systems and responsibility', partOf: 'the-user-who-cannot-leave' },
-};
-
-/** From the About page. */
+/** The professional record, for the homepage, the About page and the crawler pages. */
 export const CAREER = [
-  { years: 'Since 2025', role: 'UI/UX Design Consultant', place: 'Goa', text: 'Strategy and product design for cybersecurity and governance. Clients include Pinaca Technologies / Saptang Labs and Coolture Design.' },
-  { years: '2023–2025', role: 'Senior UI/UX Designer', place: 'Pinaca Technologies', text: 'Led the central design team for cybersecurity and investigative intelligence platforms.' },
-  { years: '2022–2023', role: 'UI/UX & Product Designer', place: 'Folium Labs, Bengaluru', text: 'Blockchain and digital asset workflows, turned into task-led interfaces.' },
-  { years: '2017–2020', role: 'Design Consultancy', place: 'Goa, Hyderabad and Chennai', text: 'Public events, interactive environments and learning spaces for children.' },
-  { years: '2011–2013', role: 'Visual Designer', place: 'Cognizant Technology Solutions, Pune', text: 'Visual and communication design for enterprise clients.' },
+  { years: 'Since 2025', dates: 'December 2025 to present', role: 'UI/UX Design Consultant', place: 'Goa', text: 'Strategy and product design for cybersecurity and governance. Clients include Pinaca Technologies / Saptang Labs and Coolture Design.' },
+  { years: '2023–2025', dates: 'December 2023 to November 2025', role: 'Senior UI/UX Designer', place: 'Pinaca Technologies', text: 'Led the central design team for cybersecurity and investigative intelligence platforms.' },
+  { years: '2022–2023', dates: 'July 2022 to November 2023', role: 'UI/UX & Product Designer', place: 'Folium Labs, Bengaluru', text: 'Blockchain and digital asset workflows, turned into task-led interfaces.' },
+  { years: '2017–2020', dates: '2017 to 2020', role: 'Design Consultancy', place: 'Goa, Hyderabad and Chennai', text: 'Public events, interactive environments and learning spaces for children.' },
+  { years: '2011–2013', dates: '2011 to 2013', role: 'Visual Designer', place: 'Cognizant Technology Solutions, Pune', text: 'Visual and communication design for enterprise clients.' },
 ];
 
 export const EDUCATION = [
@@ -128,7 +119,7 @@ export const ENGAGEMENTS = [
   'Strategic design leadership',
   'Design research collaboration',
   'Academic and institutional engagement',
-  'Curriculum development',
+  'Curriculum and pedagogical development',
   'Mentorship and design education',
   'Interdisciplinary advisory work',
 ];

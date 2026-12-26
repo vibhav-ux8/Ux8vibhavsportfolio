@@ -4,9 +4,13 @@ import type { ReactNode } from "react";
 // [text](url) links, **bold** and *italic*. Anything else stays plain text,
 // so posts without markup render exactly as before.
 const TOKEN =
-  /\[([^\]]+)\]\(((?:[^()\s]|\([^()\s]*\))+)\)|\*\*([^*]+)\*\*|\*([^*]+)\*/g;
+  /\[([^\]]+)\]\(((?:[^()\s]|\([^()\s]*\))+)\)|\*\*([^*]+)\*\*|\*([^*]+)\*|\[(\d+(?:\s?[–,-]\s?\d+)*)\]/g;
 
-export function renderInline(text: string, keyPrefix = "md"): ReactNode[] {
+/**
+ * `cite` draws a bracketed citation such as [3] or [10–11]. Without it, or when
+ * it returns null, the citation stays as plain text.
+ */
+export function renderInline(text: string, keyPrefix = "md", cite?: (numbers: string, key: string) => ReactNode): ReactNode[] {
   const nodes: ReactNode[] = [];
   let last = 0;
   let i = 0;
@@ -14,7 +18,7 @@ export function renderInline(text: string, keyPrefix = "md"): ReactNode[] {
     const start = match.index ?? 0;
     if (start > last) nodes.push(text.slice(last, start));
     const key = `${keyPrefix}-${i++}`;
-    const [, linkText, href, bold, italic] = match;
+    const [, linkText, href, bold, italic, citation] = match;
     if (linkText !== undefined && href !== undefined) {
       const external = /^https?:/.test(href);
       nodes.push(
@@ -28,9 +32,11 @@ export function renderInline(text: string, keyPrefix = "md"): ReactNode[] {
         </a>
       );
     } else if (bold !== undefined) {
-      nodes.push(<strong key={key}>{renderInline(bold, key)}</strong>);
+      nodes.push(<strong key={key}>{renderInline(bold, key, cite)}</strong>);
     } else if (italic !== undefined) {
       nodes.push(<em key={key}>{italic}</em>);
+    } else if (citation !== undefined) {
+      nodes.push(cite?.(citation, key) ?? match[0]);
     }
     last = start + match[0].length;
   }

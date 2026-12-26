@@ -1,402 +1,200 @@
-import { useParams, Link } from "react-router";
-import { useEffect } from "react";
-import { getMergedBlogPosts } from "../data/blog";
+import { useEffect, useMemo } from "react";
+import { Link, useLocation, useParams } from "react-router";
+import { ArrowLeft } from "lucide-react";
+import { MotionConfig } from "motion/react";
 import { Navigation } from "../components/Navigation";
 import { Footer } from "../components/Footer";
 import { ShareButton } from "../components/ShareButton";
-import { ArrowLeft, Calendar, Clock } from "lucide-react";
-import { motion } from "motion/react";
+import { articleSections, renderArticle, splitSubtitle } from "../components/journal/ArticleBody";
+import { Contents } from "../components/journal/Contents";
+import { minutes } from "../components/journal/essay";
+import { SeriesParts, SeriesTurn } from "../components/journal/SeriesNav";
+import { COVER_LINK, TEXT_LINK } from "../components/links";
+import { usePageTitle } from "../components/usePageTitle";
+import { PICTURE_HOVER, ProjectImage } from "../components/work/ProjectImage";
+import { AccentLine, Reveal } from "../components/work/Reveal";
+import { usePortfolio } from "../components/work/usePortfolio";
+import { useAdminView } from "../contexts/AdminViewContext";
 import { useCMS } from "../contexts/CMSContext";
-import { renderInline } from "../lib/inlineMarkdown";
+import { getBlogBySlug, type BlogPost as Post } from "../data/blog";
+import { britishDate, essayEntry, isoDate, publishedEssays, relatedEssays, seriesOf, themeById, themeName, themeUrl } from "../data/journal";
 
 export default function BlogPost() {
-  const { slug } = useParams();
+  const { slug = "" } = useParams();
+  const { isAdminView } = useAdminView();
   const { store, loading } = useCMS();
-  const blogPosts = getMergedBlogPosts(store);
-  const post = blogPosts.find((p) => p.slug === slug);
+  const posts = useMemo(() => publishedEssays(store), [store]);
+  // Drafts and test entries open only for a signed-in admin.
+  const post = posts.find((p) => p.slug === slug) ?? (isAdminView ? getBlogBySlug(slug, store) : undefined);
 
-  // Set Open Graph meta tags for social media sharing
-  useEffect(() => {
-    if (post) {
-      // Set page title
-      document.title = `${post.title} | Vibhav Kamat`;
-
-      // Get or create meta tags
-      const setMetaTag = (property: string, content: string, isOg = true) => {
-        const attr = isOg ? "property" : "name";
-        let meta = document.querySelector(`meta[${attr}="${property}"]`);
-        if (!meta) {
-          meta = document.createElement("meta");
-          meta.setAttribute(attr, property);
-          document.head.appendChild(meta);
-        }
-        meta.setAttribute("content", content);
-      };
-
-      // Open Graph tags
-      setMetaTag("og:title", post.title);
-      setMetaTag("og:description", post.excerpt);
-      setMetaTag("og:image", post.image);
-      setMetaTag("og:url", window.location.href);
-      setMetaTag("og:type", "article");
-      
-      // Twitter Card tags
-      setMetaTag("twitter:card", "summary_large_image", false);
-      setMetaTag("twitter:title", post.title, false);
-      setMetaTag("twitter:description", post.excerpt, false);
-      setMetaTag("twitter:image", post.image, false);
-      
-      // Standard meta tags
-      setMetaTag("description", post.excerpt, false);
-    }
-
-    // Cleanup: reset title on unmount
-    return () => {
-      document.title = "Vibhav Kamat | Principal Product Designer";
-    };
-  }, [post]);
-
-  // Wait for CMS posts to load before deciding the post doesn't exist
-  if (loading) {
-    return null;
-  }
-
-  if (!post) {
-    return (
-      <div className="min-h-screen flex items-center justify-center">
-        <div className="text-center">
-          <h1 className="text-4xl font-medium mb-4">Blog Post Not Found</h1>
-          <p className="text-muted-foreground mb-6">
-            The blog post you're looking for doesn't exist.
-          </p>
-          <Link
-            to="/blog"
-            className="inline-flex items-center gap-2 text-primary hover:underline"
-          >
-            <ArrowLeft size={16} />
-            Back to Blog
-          </Link>
-        </div>
+  // The CMS may hold a newer copy of the article, or say that it has been
+  // withdrawn, so wait for its answer before showing either.
+  if (loading) return <div className="min-h-screen bg-background"><Navigation /></div>;
+  return (
+    <MotionConfig reducedMotion="user">
+      <div data-sticky-page className="min-h-screen bg-background">
+        <Navigation />
+        {post ? <Article key={post.slug} post={post} posts={posts} /> : <Missing />}
+        <Footer />
       </div>
-    );
-  }
+    </MotionConfig>
+  );
+}
 
-  const fadeInUp = {
-    hidden: { opacity: 0, y: 40 },
-    visible: { opacity: 1, y: 0 },
-  };
+function Missing() {
+  usePageTitle("Article not found");
+  return (
+    <main className="max-w-7xl mx-auto px-6 lg:px-12 pt-32 lg:pt-44">
+      <h1 className="text-[42px] lg:text-[64px] font-medium leading-[1.02] tracking-[-0.038em]">This article isn’t here</h1>
+      <p className="mt-6 text-[19px] leading-[1.55] text-muted-foreground max-w-[48ch]">The address may be mistyped, or the article may no longer be published.</p>
+      <p className="mt-8 text-[18px]"><Link to="/blog" className={TEXT_LINK}>See all writing</Link></p>
+    </main>
+  );
+}
+
+/** Tags for sharing a page reached without a reload. api/page-meta.ts writes them for the first page served. */
+function useShareTags(post: Post) {
+  useEffect(() => {
+    const set = (attribute: "property" | "name", key: string, content: string) => {
+      let tag = document.querySelector(`meta[${attribute}="${key}"]`);
+      if (!tag) {
+        tag = document.createElement("meta");
+        tag.setAttribute(attribute, key);
+        document.head.appendChild(tag);
+      }
+      tag.setAttribute("content", content);
+    };
+    set("name", "description", post.excerpt);
+    set("property", "og:title", post.title);
+    set("property", "og:description", post.excerpt);
+    set("property", "og:image", new URL(post.image, window.location.origin).href);
+    set("property", "og:url", window.location.origin + window.location.pathname);
+    set("property", "og:type", "article");
+    set("name", "twitter:card", "summary_large_image");
+    set("name", "twitter:title", post.title);
+    set("name", "twitter:description", post.excerpt);
+    set("name", "twitter:image", new URL(post.image, window.location.origin).href);
+  }, [post]);
+}
+
+function Article({ post, posts }: { post: Post; posts: Post[] }) {
+  usePageTitle(post.title);
+  useShareTags(post);
+  const projects = usePortfolio();
+  const location = useLocation();
+  // Readers who came from a filtered list go back to that list.
+  const from = (location.state as { from?: string } | null)?.from;
+  const back = from?.startsWith("/blog?") ? from : "/blog";
+
+  const { subtitle, body } = useMemo(() => splitSubtitle(post.content ?? []), [post]);
+  const sections = useMemo(() => articleSections(body), [body]);
+  const text = useMemo(() => renderArticle(body), [body]);
+  const entry = essayEntry(post);
+  const theme = themeById(entry.themes[0]);
+  // The title already says which part this is.
+  const standfirst = entry.series?.subtitle ?? subtitle;
+  const series = seriesOf(post, posts);
+  const essays = relatedEssays(post, posts);
+  const work = entry.projects.flatMap((id) => projects.find((p) => p.id === id) ?? []);
+
+  // The text arrives after the page, too late for the browser to find #section itself.
+  useEffect(() => {
+    const id = decodeURIComponent(window.location.hash.slice(1));
+    if (!id) return;
+    const timer = setTimeout(() => document.getElementById(id)?.scrollIntoView(), 0);
+    return () => clearTimeout(timer);
+  }, []);
 
   return (
-    <div className="min-h-screen bg-background">
-      <Navigation />
+    <main>
+      <article>
+        <header className="max-w-7xl mx-auto px-6 lg:px-12 pt-28 lg:pt-36">
+          <Link to={back} className="group inline-flex items-center gap-2.5 min-h-11 text-[16px] text-muted-foreground hover:text-foreground transition-colors duration-500">
+            <ArrowLeft aria-hidden size={18} strokeWidth={1.5} className="transition-transform duration-500 group-hover:-translate-x-1 motion-reduce:transition-none" /> Writing
+          </Link>
+          <Reveal className="mt-6 lg:mt-10">
+            <AccentLine width={80} className="mb-7" />
+            <h1 className="text-[42px] md:text-[64px] lg:text-[88px] font-medium leading-[0.98] tracking-[-0.045em] text-balance max-w-[15ch]">{post.title}</h1>
+            {standfirst && <p className="mt-5 text-[23px] lg:text-[32px] leading-[1.25] tracking-[-0.022em] text-foreground/80 text-balance">{standfirst}</p>}
+          </Reveal>
 
-      <article className="pt-32 pb-24">
-        <div className="max-w-4xl mx-auto px-6 lg:px-12">
-          {/* Back Link */}
-          <motion.div
-            initial={{ opacity: 0, x: -20 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.5 }}
-            className="mb-8"
-          >
-            <Link
-              to="/blog"
-              className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors"
-            >
-              <ArrowLeft size={16} />
-              Back to Blog
-            </Link>
-          </motion.div>
-
-          {/* Hero Image */}
-          <motion.div
-            initial="hidden"
-            animate="visible"
-            variants={fadeInUp}
-            transition={{ duration: 0.6 }}
-            className="mb-12"
-          >
-            <div className="aspect-[21/9] overflow-hidden rounded-lg bg-muted mb-8">
-              <img
-                src={post.image}
-                alt={post.title}
-                className="w-full h-full object-cover"
-              />
-            </div>
-
-            {/* Tags */}
-            <div className="flex flex-wrap gap-2 mb-6">
-              {post.tags.map((tag) => (
-                <span
-                  key={tag}
-                  className="px-3 py-1.5 text-sm bg-muted rounded"
-                >
-                  {tag}
-                </span>
-              ))}
-            </div>
-
-            {/* Title */}
-            <h1 className="text-4xl md:text-5xl font-medium mb-6">
-              {post.title}
-            </h1>
-
-            {/* Meta */}
-            <div className="flex items-center gap-6 text-muted-foreground">
-              <span className="flex items-center gap-2">
-                <Calendar size={16} />
-                {post.date}
-              </span>
-              <span className="flex items-center gap-2">
-                <Clock size={16} />
-                {post.readTime}
-              </span>
-            </div>
-          </motion.div>
-
-          {/* Content */}
-          <motion.div
-            initial="hidden"
-            animate="visible"
-            variants={fadeInUp}
-            transition={{ duration: 0.6, delay: 0.2 }}
-            className="prose prose-lg max-w-none"
-          >
-            <div className="text-lg text-muted-foreground leading-relaxed space-y-6">
-              <p className="text-xl leading-relaxed">{post.excerpt}</p>
-
-              {/* Rich Content Blocks */}
-              {post.content && post.content.length > 0 ? (
-                <div className="pt-8 space-y-8">
-                  {post.content.map((block) => (
-                    <div key={block.id}>
-                      {/* Text Block */}
-                      {block.type === 'text' && (
-                        <p className="text-base text-foreground leading-relaxed whitespace-pre-wrap">
-                          {renderInline(block.content, block.id)}
-                        </p>
-                      )}
-
-                      {/* Heading Block */}
-                      {block.type === 'heading' && (
-                        <>
-                          {block.metadata?.level === 2 && (
-                            <h2 className="text-2xl font-medium mb-4 text-foreground">
-                              {block.content}
-                            </h2>
-                          )}
-                          {block.metadata?.level === 3 && (
-                            <h3 className="text-xl font-medium mb-3 text-foreground">
-                              {block.content}
-                            </h3>
-                          )}
-                          {block.metadata?.level === 4 && (
-                            <h4 className="text-lg font-medium mb-2 text-foreground">
-                              {block.content}
-                            </h4>
-                          )}
-                        </>
-                      )}
-
-                      {/* Image Block */}
-                      {block.type === 'image' && block.content && (
-                        <figure className="my-8">
-                          <img
-                            src={block.content}
-                            alt={block.metadata?.alt || ''}
-                            className="w-full rounded-lg"
-                          />
-                          {block.metadata?.caption && (
-                            <figcaption className="text-sm text-muted-foreground text-center mt-3">
-                              {block.metadata.caption}
-                            </figcaption>
-                          )}
-                        </figure>
-                      )}
-
-                      {/* Audio Block */}
-                      {block.type === 'audio' && block.content && (
-                        <figure className="my-8">
-                          <audio controls className="w-full">
-                            <source src={block.content} />
-                            Your browser does not support the audio element.
-                          </audio>
-                          {block.metadata?.caption && (
-                            <figcaption className="text-sm text-muted-foreground mt-3">
-                              {block.metadata.caption}
-                            </figcaption>
-                          )}
-                        </figure>
-                      )}
-
-                      {/* Video Block */}
-                      {block.type === 'video' && block.content && (
-                        <figure className="my-8">
-                          <div className="aspect-video bg-muted rounded-lg overflow-hidden">
-                            {block.content.includes('youtube.com') || block.content.includes('youtu.be') ? (
-                              <iframe
-                                src={block.content.replace('watch?v=', 'embed/')}
-                                className="w-full h-full"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                allowFullScreen
-                              />
-                            ) : block.content.includes('vimeo.com') ? (
-                              <iframe
-                                src={block.content.replace('vimeo.com/', 'player.vimeo.com/video/')}
-                                className="w-full h-full"
-                                allow="autoplay; fullscreen; picture-in-picture"
-                                allowFullScreen
-                              />
-                            ) : (
-                              <video controls className="w-full h-full">
-                                <source src={block.content} />
-                                Your browser does not support the video element.
-                              </video>
-                            )}
-                          </div>
-                          {block.metadata?.caption && (
-                            <figcaption className="text-sm text-muted-foreground text-center mt-3">
-                              {block.metadata.caption}
-                            </figcaption>
-                          )}
-                        </figure>
-                      )}
-                    </div>
-                  ))}
-                </div>
-              ) : (
-                // Fallback mock content if no content blocks exist
-                <div className="pt-8 space-y-8 text-base">
-                  <div>
-                    <h2 className="text-2xl font-medium mb-4 text-foreground">
-                      Introduction
-                    </h2>
-                    <p>
-                      This is where the full article content would appear. In a
-                      production environment, you would store the complete article
-                      text in your data source—whether that's a CMS, Markdown
-                      files, or a database.
-                    </p>
-                  </div>
-
-                  <div>
-                    <h2 className="text-2xl font-medium mb-4 text-foreground">
-                      Key Insights
-                    </h2>
-                    <p>
-                      The article would continue with detailed sections exploring
-                      the topic in depth, sharing insights from real-world
-                      experience, case studies, and actionable recommendations for
-                      designers and product leaders.
-                    </p>
-                    <ul className="list-disc pl-6 space-y-2 mt-4">
-                      <li>First key point with detailed explanation</li>
-                      <li>Second important insight backed by data</li>
-                      <li>Third actionable recommendation</li>
-                      <li>Fourth strategic consideration</li>
-                    </ul>
-                  </div>
-
-                  <div>
-                    <h2 className="text-2xl font-medium mb-4 text-foreground">
-                      Practical Applications
-                    </h2>
-                    <p>
-                      This section would dive into practical, actionable steps
-                      that readers can implement in their own work. It might
-                      include frameworks, checklists, templates, or step-by-step
-                      processes.
-                    </p>
-                  </div>
-
-                  <div>
-                    <h2 className="text-2xl font-medium mb-4 text-foreground">
-                      Lessons Learned
-                    </h2>
-                    <p>
-                      Here, you'd share candid reflections on what worked, what
-                      didn't, and what you'd do differently next time. This
-                      authenticity helps readers learn from both successes and
-                      challenges.
-                    </p>
-                  </div>
-
-                  <div>
-                    <h2 className="text-2xl font-medium mb-4 text-foreground">
-                      Conclusion
-                    </h2>
-                    <p>
-                      The article would conclude by tying together the main
-                      themes, reinforcing key takeaways, and potentially pointing
-                      readers toward additional resources or related topics to
-                      explore.
-                    </p>
-                  </div>
-                </div>
-              )}
-            </div>
-          </motion.div>
-
-          {/* Share Button */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.3 }}
-            className="mt-12 flex justify-center"
-          >
-            {post && (
-              <ShareButton
-                title={post.title}
-                excerpt={post.excerpt}
-                url={`/blog/${post.slug}`}
-                image={post.image}
-              />
-            )}
-          </motion.div>
-
-          {/* Author CTA */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.4 }}
-            className="mt-16 pt-12 border-t border-border"
-          >
-            <div className="bg-muted/30 rounded-lg p-8">
-              <h3 className="text-xl font-medium mb-3">
-                Written by Vibhav Kamat
-              </h3>
-              <p className="text-muted-foreground mb-6">
-                Principal Product Designer specializing in AI platforms,
-                enterprise systems, and public-sector digital services.
+          <Reveal delay={0.1} className="mt-9 lg:mt-14 border-t border-foreground pt-5 grid lg:grid-cols-12 gap-x-8 gap-y-7">
+            <div className="lg:col-span-4 text-[16px] leading-[1.65] text-muted-foreground">
+              <p className="text-foreground"><Link to="/about" rel="author" className={TEXT_LINK}>Vibhav Kamat</Link></p>
+              <p>
+                {post.published === false ? "Draft, not published" : <time dateTime={isoDate(post.date)}>{britishDate(post.date)}</time>}
+                {post.readTime && `, ${minutes(post)} to read`}
               </p>
-              <Link
-                to="/contact"
-                className="inline-flex items-center gap-2 text-primary hover:underline"
-              >
-                Get in touch
-              </Link>
+              <p>{entry.type} on {theme ? <Link to={themeUrl(theme.id)} className={TEXT_LINK}>{theme.title}</Link> : themeName(post)}</p>
             </div>
-          </motion.div>
+            <div className="lg:col-span-8">
+              <p className="text-[20px] lg:text-[25px] leading-[1.45] tracking-[-0.012em] max-w-[50ch]">{post.excerpt}</p>
+              {series && series.parts.length > 1 && <div className="mt-7 max-w-[620px]"><SeriesParts series={series} post={post} /></div>}
+            </div>
+          </Reveal>
 
-          {/* Back to Blog */}
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.6, delay: 0.5 }}
-            className="mt-12 text-center"
-          >
-            <Link
-              to="/blog"
-              className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors"
-            >
-              <ArrowLeft size={16} />
-              Back to all articles
-            </Link>
-          </motion.div>
+          {post.image && (
+            <Reveal delay={0.15} className="mt-10 lg:mt-14">
+              <img src={post.image} alt="" decoding="async" className="w-full rounded-lg bg-muted aspect-[16/10] sm:aspect-[21/9] object-cover" />
+            </Reveal>
+          )}
+        </header>
+
+        <div className="max-w-7xl mx-auto px-6 lg:px-12 mt-10 lg:mt-20 grid lg:grid-cols-12 gap-x-8 gap-y-8">
+          <div className="lg:col-span-4 lg:pr-6">{sections.length > 2 && <Contents sections={sections} />}</div>
+          <div className="min-w-0 lg:col-span-8">
+            <div className="max-w-[680px] text-[18px] lg:text-[19px] leading-[1.7] space-y-6 [&>*:first-child]:pt-0">{text}</div>
+            <footer className="mt-16 max-w-[680px] border-t border-foreground pt-5 text-[16px] leading-[1.65] text-muted-foreground">
+              <p>
+                Written and published independently by <Link to="/about" className={`text-foreground ${TEXT_LINK}`}>Vibhav Kamat</Link>. This {entry.type.toLowerCase()} has not been peer reviewed.
+                {entry.conceptualImages && " The cover and illustrations are conceptual images, not photographs of the people or places discussed."}
+              </p>
+              <div className="mt-6 flex flex-wrap items-center gap-x-7 gap-y-4 text-foreground">
+                <ShareButton title={post.title} excerpt={post.excerpt} url={`/blog/${post.slug}`} image={post.image} />
+                <Link to="/contact" className={`inline-flex items-center min-h-11 text-[17px] ${TEXT_LINK}`}>Write to me about it</Link>
+              </div>
+            </footer>
+          </div>
         </div>
       </article>
 
-      <Footer />
-    </div>
+      {series && <div className="mt-20 lg:mt-32"><SeriesTurn series={series} post={post} /></div>}
+
+      {(essays.length > 0 || work.length > 0) && (
+        <div className="max-w-7xl mx-auto px-6 lg:px-12 mt-20 lg:mt-32 grid lg:grid-cols-12 gap-x-8 gap-y-16">
+          {essays.length > 0 && (
+            <section aria-labelledby="related-essays" className={work.length ? "lg:col-span-7" : "lg:col-span-12"}>
+              <h2 id="related-essays" className="text-[30px] lg:text-[38px] font-medium leading-[1.1] tracking-[-0.03em]">Related writing</h2>
+              <ul className="mt-7 border-b border-border">
+                {essays.map((p) => (
+                  <li key={p.slug} className="group relative border-t border-border py-6 grid sm:grid-cols-[200px_1fr] gap-x-7 gap-y-4">
+                    <div className="aspect-[16/10] overflow-hidden rounded-lg bg-muted">
+                      <img src={p.image} alt="" loading="lazy" decoding="async" className={`w-full h-full object-cover ${PICTURE_HOVER}`} />
+                    </div>
+                    <div>
+                      <h3 className="text-[24px] font-medium leading-[1.2] tracking-[-0.022em] text-balance"><Link to={`/blog/${p.slug}`} className={COVER_LINK}>{seriesOf(p, posts)?.title ?? p.title}</Link></h3>
+                      <p className="mt-2 text-[16px] leading-[1.55] text-muted-foreground">{themeName(p)}</p>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+          {work.length > 0 && (
+            <section aria-labelledby="related-work" className={essays.length ? "lg:col-start-9 lg:col-span-4" : "lg:col-span-6"}>
+              <h2 id="related-work" className="text-[30px] lg:text-[38px] font-medium leading-[1.1] tracking-[-0.03em]">Related work</h2>
+              <ul className="mt-7 border-b border-border">
+                {work.map((p, i) => (
+                  <li key={p.id} className="group relative border-t border-border py-6">
+                    {i === 0 && <div className="mb-5 aspect-[16/10] overflow-hidden rounded-lg bg-muted"><ProjectImage project={p} sizes="(min-width: 1024px) 380px, 100vw" className={PICTURE_HOVER} /></div>}
+                    <h3 className="text-[20px] font-medium leading-[1.3] tracking-[-0.015em]"><Link to={p.url} className={COVER_LINK}>{p.title}</Link></h3>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+        </div>
+      )}
+    </main>
   );
 }

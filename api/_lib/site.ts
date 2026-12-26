@@ -5,7 +5,8 @@
 // src/app/data merged with what the admin CMS saved in Supabase), so crawlers
 // and AI tools see the same essays and case studies a visitor sees.
 
-import { getMergedBlogPosts, type BlogPost } from '../../src/app/data/blog';
+import type { BlogPost } from '../../src/app/data/blog';
+import { publishedEssays } from '../../src/app/data/journal';
 import { DEFAULT_WORK_DESC } from '../../src/app/data/pageDefaults';
 import { projectId, publicAnonKey } from '../../utils/supabase/info';
 
@@ -24,7 +25,8 @@ export const PERSON = {
   description:
     'Indian design leader and educator. NID-trained, with 10+ years designing AI, governance, defence and digital public infrastructure (DPI) products, and writing on design for public systems and Indian Knowledge Systems.',
   email: 'vibhav.ux8@gmail.com',
-  location: 'Goa, India',
+  location: 'Goa, Bengaluru and Pune, India',
+  cities: ['Goa', 'Bengaluru', 'Pune'],
   sameAs: [
     'https://www.linkedin.com/in/vibhav-kamat-504460153/',
     'https://medium.com/@vibhav.ux8',
@@ -234,14 +236,8 @@ export function isPlaceholder(title: unknown): boolean {
   return typeof title !== 'string' || !title.trim() || PLACEHOLDER_TITLE.test(title);
 }
 
-/** Essays a visitor can read, newest first, without duplicates or test posts. */
-export function publicPosts(store: Store): BlogPost[] {
-  const seen = new Set<string>();
-  return getMergedBlogPosts(store)
-    .filter((p) => p.published !== false && p.slug && !isPlaceholder(p.title))
-    .filter((p) => (seen.has(p.slug) ? false : (seen.add(p.slug), true)))
-    .sort((a, b) => (toIsoDate(b.date) ?? '').localeCompare(toIsoDate(a.date) ?? ''));
-}
+/** Essays a visitor can read, newest first: the same list the site shows. */
+export const publicPosts = (store: Store): BlogPost[] => publishedEssays(store);
 
 /** Case studies shown on the Work page, without archived or test entries. */
 export function publicProjects(built: ShareProject[], store: Store): ShareProject[] {

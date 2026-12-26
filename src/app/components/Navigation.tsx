@@ -19,11 +19,11 @@ export function Navigation() {
     { path: "/", label: "Home", Icon: House },
     { path: "/about", label: "About", Icon: UserCircle },
     { path: "/work", label: "Work", Icon: Briefcase },
-    { path: "/blog", label: "Blog", Icon: PenNib },
+    { path: "/blog", label: "Writing", Icon: PenNib },
     { path: "/contact", label: "Contact", Icon: EnvelopeSimple },
   ];
 
-  const isActive = (path: string) => location.pathname === path;
+  const isActive = (path: string) => location.pathname === path || (path !== "/" && location.pathname.startsWith(`${path}/`));
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">

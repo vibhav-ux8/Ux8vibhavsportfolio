@@ -12,14 +12,15 @@
 // it carries schema.org structured data (who wrote what) and the page's text
 // as plain HTML inside <div id="root">, which React replaces on load.
 
-import { getBlogBySlug } from '../src/app/data/blog';
+import { aboutPageContent } from '../src/app/data/aboutContent';
 import {
   DEFAULT_BLOG_DESC,
-  DEFAULT_BLOG_TITLE,
-  DEFAULT_CONTACT_DESC,
-  DEFAULT_CONTACT_TITLE,
   DEFAULT_HOME_HEADING,
   DEFAULT_HOME_SUBTITLE,
+  blogPageDescription,
+  blogPageTitle,
+  contactPageDescription,
+  contactPageTitle,
   workPageDescription,
   workPageTitle,
 } from '../src/app/data/pageDefaults';
@@ -36,7 +37,6 @@ import {
   type ShareProject,
 } from './_lib/site';
 import {
-  aboutData,
   aboutHtml,
   blogIndexHtml,
   contactHtml,
@@ -131,7 +131,9 @@ export async function metaFor(segments: string[], origin: string): Promise<PageM
   }
 
   if (section === 'blog' && item) {
-    const post = getBlogBySlug(item, store);
+    // Drafts are not published, so they get no preview and no text here.
+    const posts = publicPosts(store);
+    const post = posts.find((p) => p.slug === item);
     if (!post) return null;
     return {
       title: post.title,
@@ -141,7 +143,7 @@ export async function metaFor(segments: string[], origin: string): Promise<PageM
       image: imageSrc(post.image),
       tags: post.tags,
       page: { kind: 'post', post },
-      body: postHtml(post, publicPosts(store)),
+      body: postHtml(post, posts),
     };
   }
 
@@ -169,17 +171,19 @@ export async function metaFor(segments: string[], origin: string): Promise<PageM
       return site(suffixed(title), description, { kind: 'work', projects }, workIndexHtml(title, description, projects));
     }
     case 'blog': {
-      const title = text(store['blogPageTitle'], DEFAULT_BLOG_TITLE);
-      const description = text(store['blogPageDescription'], DEFAULT_BLOG_DESC);
+      const title = blogPageTitle(store);
+      const description = blogPageDescription(store);
       const posts = publicPosts(store);
       return site(suffixed(title), description, { kind: 'blog', posts }, blogIndexHtml(title, description, posts));
     }
-    case 'about':
-      return site(suffixed('About'), aboutData(store).hero.lead, { kind: 'about' }, aboutHtml(store));
+    case 'about': {
+      const { role, lead } = aboutPageContent(store).hero;
+      return site(suffixed('About'), `${role} ${lead}`, { kind: 'about' }, aboutHtml(store));
+    }
     case 'contact': {
-      const title = text(store['contactPageTitle'], DEFAULT_CONTACT_TITLE);
-      const description = text(store['contactPageDescription'], DEFAULT_CONTACT_DESC);
-      return site(suffixed(title), description, { kind: 'contact' }, contactHtml(title, description));
+      const title = contactPageTitle(store);
+      const description = contactPageDescription(store);
+      return site(suffixed(title.replace(/\.$/, '')), description, { kind: 'contact' }, contactHtml(title, description));
     }
   }
   return null;
