@@ -5,6 +5,7 @@ import { domainById, type PortfolioProject } from "../../data/portfolio";
 import { PICTURE_HOVER, WorkImage } from "../work/ProjectImage";
 import { Reveal } from "../work/Reveal";
 import { Text } from "./HomeContent";
+import { PotterPlate } from "./PotterPlate";
 
 interface Plate {
   id: string;
@@ -24,6 +25,8 @@ interface Plate {
   caption?: string;
   position?: string;
   large?: boolean;
+  /** Draws the Dharmic Futures animation in place of a picture. */
+  live?: boolean;
 }
 
 // The composition of the section. What each project says comes from
@@ -35,7 +38,7 @@ const PLATES: Plate[] = [
     caption: "Cover illustration" },
   { id: "parv-darshini", place: "md:col-span-7 md:mt-28 lg:mt-44", ratio: "3 / 2", sizes: "(min-width: 768px) 58vw, 100vw", large: true, whole: true,
     caption: "The month of Chaitra" },
-  { id: "dharmic-futures", place: "md:col-span-12", ratio: "2 / 1", sizes: "100vw", large: true, below: true, position: "50% 8%",
+  { id: "dharmic-futures", place: "md:col-span-12", ratio: "2 / 1", sizes: "100vw", large: true, below: true, live: true,
     caption: "Interactive study, drawn in code" },
   { id: "kuteeram", place: "md:col-span-7", ratio: "6 / 5", sizes: "(min-width: 768px) 58vw, 100vw", large: true, whole: true,
     image: "kuteeram-tower", alt: "Dimensioned elevation of a water tower: a steel frame on a laterite base, with a sky deck above the tank",
@@ -80,7 +83,9 @@ function SignatureProject({ project, plate }: { project: PortfolioProject; plate
     <Reveal as="article" className={`group relative ${plate.place} ${plate.beside ? "md:grid md:grid-cols-12 md:gap-x-8 md:items-end" : ""}`}>
       <figure className={plate.beside ? "md:col-span-8" : ""}>
         <div style={{ "--ratio": plate.ratio, "--small": plate.whole ? plate.ratio : undefined } as CSSProperties} className="isolate overflow-hidden rounded-lg bg-muted [aspect-ratio:var(--small,4/3)] md:[aspect-ratio:var(--ratio)] transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-safe:group-hover:-translate-y-1.5 motion-reduce:transition-none">
-          {image && (
+          {plate.live ? (
+            <PotterPlate alt={plate.alt ?? project.alt} sizes={plate.sizes} className={PICTURE_HOVER} />
+          ) : image && (
             <WorkImage name={image} alt={plate.alt ?? project.alt} sizes={plate.sizes} position={plate.position ?? project.focus}
               className={PICTURE_HOVER} />
           )}

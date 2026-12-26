@@ -11,6 +11,7 @@
 import type { BlogPost } from '../../src/app/data/blog';
 import { CAREER_NOTES, EDUCATION_NOTES, LEADERSHIP, PROPOSITIONS, RESEARCH_STAGES, STAGES, aboutPageContent } from '../../src/app/data/aboutContent';
 import { britishDate, essayEntry, seriesOf, themeName, THEMES, themeUrl } from '../../src/app/data/journal';
+import { INDEPENDENT_INITIATIVES } from '../../src/app/data/independentInitiatives';
 import { CAREER, EDUCATION, ENGAGEMENTS, INITIATIVES, homePageContent } from '../../src/app/data/homeContent';
 import { DISCIPLINES, DOMAINS, PROJECTS, disciplineUrl, domainUrl, listedTitle } from '../../src/app/data/portfolio';
 import {
@@ -112,6 +113,14 @@ export function homeHtml(store: Store, posts: BlogPost[], projects: ShareProject
       `<section><h2>${escapeHtml(page.intro.heading)}</h2>${[page.intro.p1, page.intro.p2, page.intro.p3]
         .map((p) => `<p>${escapeHtml(p)}</p>`)
         .join('')}<p><a href="/about">More about Vibhav</a></p></section>`,
+      section(
+        page.initiatives.heading,
+        page.initiatives.lead,
+        `<ul>${INDEPENDENT_INITIATIVES.map(({ title, line, url }) => {
+          const name = escapeHtml(title.join(' '));
+          return `<li>${url ? `<a href="${escapeHtml(url)}">${name}</a>` : name}: ${escapeHtml(line)}</li>`;
+        }).join('')}</ul>`,
+      ),
       projects.length ? section(page.work.heading, page.work.lead, projectList(projects)) : '',
       section(
         page.dimensions.heading,
