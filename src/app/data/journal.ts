@@ -57,6 +57,12 @@ export const SERIES: Record<string, { title: string; introduction: string }> = {
 };
 
 export const ESSAYS: Record<string, EssayEntry> = {
+  'the-operators-console': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['judgement', 'public', 'leadership'],
+    projects: ['predict', 'svadharma-school-of-design'],
+  },
   'designing-from-our-own-ground': {
     conceptualImages: true,
     type: 'Essay',
