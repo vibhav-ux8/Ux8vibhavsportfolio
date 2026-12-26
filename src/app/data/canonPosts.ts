@@ -5,6 +5,550 @@ import type { BlogPost } from './blog';
 
 export const canonPosts: BlogPost[] = [
   {
+    "id": "canon-006",
+    "title": "The Operator’s Console",
+    "excerpt": "What qualifies us to design the consoles behind consequential public work, how should we support the people who use them, and what does conscience require when our instruments amplify institutional power?",
+    "date": "December 27, 2026",
+    "readTime": "11 min read",
+    "tags": [
+      "LEA & Defence",
+      "Human Factors",
+      "AI/ML"
+    ],
+    "category": "LEA & Defence",
+    "slug": "the-operators-console",
+    "image": "/blog/the-operators-console/cover.jpg",
+    "content": [
+      {
+        "id": "toc-001",
+        "type": "text",
+        "content": "*On human judgement, institutional power and the conscience of consequential design*"
+      },
+      {
+        "id": "toc-002",
+        "type": "heading",
+        "content": "I. The Person at the Console",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "toc-003",
+        "type": "text",
+        "content": "There is a person who sits at a console in a room most of us will never enter, doing work most of us are glad someone is doing. The screen before them is dense with consequence. A missed detail may mean that a person in need is not found in time. A mistaken conclusion may fall on someone who did nothing. The stakes run in both directions."
+      },
+      {
+        "id": "toc-004",
+        "type": "text",
+        "content": "I have spent a substantial part of my professional life designing for investigative and intelligence environments, often with restrictions on direct access to the people using the tools. What struck me was the sheer volume and diversity of information, the complexity of relationships between records, and how much interpretation still depended on human expertise."
+      },
+      {
+        "id": "toc-005",
+        "type": "image",
+        "content": "/blog/the-operators-console/fig-01.webp",
+        "metadata": {
+          "alt": "Diagram: information (fragmented facts and relationships) leads to the console (an environment for reasoning), which leads to human judgement (decisions with consequences)",
+          "caption": "Figure 1. The console as an intermediary between information and judgement."
+        }
+      },
+      {
+        "id": "toc-006",
+        "type": "text",
+        "content": "These operators have limited freedom to abandon the systems their institutions provide. They must work through interruptions, uncertainty, uneven information quality and the pressures of time. A design that satisfies a demonstration may prove inadequate in their actual working conditions."
+      },
+      {
+        "id": "toc-007",
+        "type": "text",
+        "content": "A console is an environment for reasoning. It gives form to what a person can perceive, what they consider relevant, what they may trust and what they recognise as uncertain. Its influence extends beyond the person in the chair, to people who may never know the interface exists."
+      },
+      {
+        "id": "toc-008",
+        "type": "text",
+        "content": "This essay asks what qualifies us to design such environments, how we should support the people who use them, and what conscience requires when the instruments we create amplify institutional power."
+      },
+      {
+        "id": "toc-009",
+        "type": "text",
+        "content": "*The consequences of the interface extend beyond its user.*"
+      },
+      {
+        "id": "toc-010",
+        "type": "heading",
+        "content": "II. When Responsibility Precedes Authority",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "toc-011",
+        "type": "text",
+        "content": "When I joined the organisation, I expected to work alongside experienced designers under whose guidance I could develop my practice. Instead, I found a team composed predominantly of interns and junior designers. With around eight years of experience, I was the most senior designer in the team."
+      },
+      {
+        "id": "toc-012",
+        "type": "text",
+        "content": "The responsibility was unprecedented for me. I had to develop an understanding of cybersecurity and investigative intelligence, establish design direction across several complex products, align engineering and design, earn management’s confidence and mentor young professionals. My own learning and the formation of the team had to happen concurrently."
+      },
+      {
+        "id": "toc-013",
+        "type": "text",
+        "content": "The gaps extended beyond proficiency with design tools. They included domain understanding, research, visual fundamentals, systems thinking, independent judgement, communication and an awareness of the consequences of design decisions."
+      },
+      {
+        "id": "toc-014",
+        "type": "image",
+        "content": "/blog/the-operators-console/fig-02.webp",
+        "metadata": {
+          "alt": "Diagram: learn the domain (research, curiosity and humility), develop the team (mentorship, critique and standards), enable ownership (independent judgement and responsibility)",
+          "caption": "Figure 2. Leadership as a process of building independent capability."
+        }
+      },
+      {
+        "id": "toc-015",
+        "type": "text",
+        "content": "We sought to develop these capabilities through individual mentorship, collective critiques, independent research, shared design systems, structured documentation and greater ownership of work. I learned that a leader must continue to learn, and that credibility depends on understanding the domain in which one exercises authority."
+      },
+      {
+        "id": "toc-016",
+        "type": "text",
+        "content": "The formation of independent thinkers became as important as the formation of a team. In a consequential environment, the design leader also has to cultivate ethical discernment: the ability to ask whether a technically possible intervention is appropriate, and to consider the responsibilities accompanying it."
+      },
+      {
+        "id": "toc-017",
+        "type": "text",
+        "content": "This experience left me with an educational question that continues to guide my work: how do we prepare young designers for responsibilities that may far exceed what their education has prepared them for?"
+      },
+      {
+        "id": "toc-018",
+        "type": "heading",
+        "content": "III. Familiarity as an Inherited Resource",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "toc-019",
+        "type": "text",
+        "content": "One of our important design decisions was to build upon familiar interaction conventions found in widely used digital products, including Google and Microsoft’s productivity tools."
+      },
+      {
+        "id": "toc-020",
+        "type": "text",
+        "content": "Operators already knew how to search, organise files and folders, navigate tables, work with documents, use contextual menus and keyboard shortcuts, and recognise common navigation patterns. That experience was an existing resource. Their work demanded attention, and they had little time to learn unfamiliar interaction models."
+      },
+      {
+        "id": "toc-021",
+        "type": "text",
+        "content": "We deliberately preserved useful conventions to accommodate different levels of digital literacy, reduce training effort and support continuity across applications. We concentrated innovation on information architecture, visual representation, specialised workflows, cross-product consistency, cognitive ergonomics and AI-assisted interpretation."
+      },
+      {
+        "id": "toc-022",
+        "type": "image",
+        "content": "/blog/the-operators-console/fig-03.webp",
+        "metadata": {
+          "alt": "Diagram: existing literacy (search, files and familiar conventions), transfer knowledge (reduce unnecessary learning), selective innovation (domain workflows, IA and visualisation)",
+          "caption": "Figure 3. A proposed method of selective innovation."
+        }
+      },
+      {
+        "id": "toc-023",
+        "type": "text",
+        "content": "Informal observations and stakeholder feedback suggested that people became familiar with interfaces more readily, needed fewer explanations and appeared more confident. These observations encouraged us; we did not conduct a formal study, and they should not be reported as quantified improvements."
+      },
+      {
+        "id": "toc-024",
+        "type": "heading",
+        "content": "IV. The Weight on the Screen",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "toc-025",
+        "type": "text",
+        "content": "Information acquires meaning through context. A connection between records may be significant in one situation and incidental in another. Evidence, inference and speculation must remain distinguishable, even when they appear within the same environment."
+      },
+      {
+        "id": "toc-026",
+        "type": "text",
+        "content": "Human factors offers a substantial body of knowledge for understanding these problems. Endsley’s model of situation awareness describes perception, comprehension and projection as distinct but related aspects of dynamic decision-making. [1] Working-memory research also points to a limited capacity under specific conditions; Cowan’s review suggests about four chunks on average in controlled circumstances, not a universal rule for every operator. [2]"
+      },
+      {
+        "id": "toc-027",
+        "type": "image",
+        "content": "/blog/the-operators-console/fig-04.webp",
+        "metadata": {
+          "alt": "Diagram: perception (notice relevant information), comprehension (understand the context), projection (anticipate what may follow)",
+          "caption": "Figure 4. Three levels of situation awareness, adapted conceptually from Endsley [1]."
+        }
+      },
+      {
+        "id": "toc-028",
+        "type": "text",
+        "content": "A clear screen supports recognition of relevant information without implying certainty. Familiar conventions reduce unnecessary learning, but must not make the consequences of an action ambiguous."
+      },
+      {
+        "id": "toc-029",
+        "type": "text",
+        "content": "The 1979 Three Mile Island accident illustrates the importance of human-factors engineering. The US Nuclear Regulatory Commission identifies difficulties in interpreting plant conditions and describes subsequent changes in control-room design, operator training and emergency procedures. [3] The lesson is institutional as well as visual: the interface, procedures, training and technical system interact."
+      },
+      {
+        "id": "toc-030",
+        "type": "text",
+        "content": "Evaluation should therefore extend beyond ease of use under ideal conditions. In controlled simulations, designers can consider interruptions, ambiguous information, competing demands, recognition of errors and perceived workload. NASA’s Task Load Index offers one established instrument for assessing subjective workload. [4]"
+      },
+      {
+        "id": "toc-031",
+        "type": "text",
+        "content": "*Clarity is a safety property in consequential environments.*"
+      },
+      {
+        "id": "toc-032",
+        "type": "heading",
+        "content": "V. Intelligence and Human Judgement",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "toc-033",
+        "type": "text",
+        "content": "The emergence of artificial intelligence changes the relationship between an operator and the console. Systems increasingly organise information, offer interpretations and produce outputs that can appear remarkably confident. Their fluency, however, does not establish the truth of a conclusion."
+      },
+      {
+        "id": "toc-034",
+        "type": "text",
+        "content": "Lisanne Bainbridge’s 1983 paper, *Ironies of Automation*, identified a difficulty that remains relevant: automating routine work can leave people responsible for the exceptional conditions in which their skills are both most needed and least practised. [5] The designer must consider whether oversight is meaningful in the circumstances in which a person is expected to exercise it."
+      },
+      {
+        "id": "toc-035",
+        "type": "image",
+        "content": "/blog/the-operators-console/fig-05.webp",
+        "metadata": {
+          "alt": "Diagram: evidence (what is established), interpretation (what may be inferred), human judgement (assess, challenge and decide)",
+          "caption": "Figure 5. AI-assisted interpretation must preserve distinctions between evidence and inference."
+        }
+      },
+      {
+        "id": "toc-036",
+        "type": "text",
+        "content": "In our work, technical possibilities and user requirements were not always aligned. Collaborative discussions with engineering, prototypes, design principles and alternative approaches helped us examine the problem from more than one perspective. The question was what would assist comprehension and judgement, and what longer-term consequences an intervention might produce."
+      },
+      {
+        "id": "toc-037",
+        "type": "text",
+        "content": "A human being must have the opportunity to challenge a machine-generated interpretation and to recognise its limitations. The existence of an approval step alone does not establish that a person understands, controls or endorses the outcome."
+      },
+      {
+        "id": "toc-038",
+        "type": "text",
+        "content": "The value of an intelligent interface lies in how well it supports the quality of human understanding. It should recognise the importance of context, reveal uncertainty appropriately, and maintain a meaningful distinction between what is established and what is inferred."
+      },
+      {
+        "id": "toc-039",
+        "type": "text",
+        "content": "*Intelligence can assist judgement; it cannot absolve responsibility.*"
+      },
+      {
+        "id": "toc-040",
+        "type": "heading",
+        "content": "VI. The Conscience of the Console",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "toc-041",
+        "type": "text",
+        "content": "To design for state institutions is to design for power. A more usable instrument can make legitimate public service more effective, while also increasing the consequences of error or misuse. The designer must recognise both possibilities."
+      },
+      {
+        "id": "toc-042",
+        "type": "text",
+        "content": "The person in the chair deserves a tool that respects their attention and supports their work. The citizen deserves a system in which institutional authority is bounded, exercised proportionately and subject to meaningful review."
+      },
+      {
+        "id": "toc-043",
+        "type": "text",
+        "content": "Conscience in this domain has concrete implications. Privacy, transparent limitations, proportionate authorisation, review and correction are design concerns. They must be considered alongside operational clarity. A safeguard should be evaluated in context: if it becomes so routine that people ignore it, or obstructs legitimate activity without protecting anyone, its intended purpose has not been met."
+      },
+      {
+        "id": "toc-044",
+        "type": "text",
+        "content": "**Figure 6.** Conscience as a relationship between design and governance.\n**Operational clarity.** Respect attention and support comprehension.\n**Bounded authority.** Build proportionate safeguards and privacy.\n**Institutional review.** Distribute accountability and enable correction."
+      },
+      {
+        "id": "toc-045",
+        "type": "text",
+        "content": "Yet accountability has its own difficulty. Madeleine Clare Elish describes the moral crumple zone: the human operator who bears responsibility when control and agency are distributed across a complex automated system. [6] The person at the console may be easier to identify than the designers, managers or commissioners whose decisions shaped the circumstances of a failure."
+      },
+      {
+        "id": "toc-046",
+        "type": "text",
+        "content": "A responsible institution considers the consequences of system design throughout development and deployment. It must create conditions in which people can raise concerns, question assumptions and correct errors. Responsibility must follow actual authority and influence."
+      },
+      {
+        "id": "toc-047",
+        "type": "text",
+        "content": "The interface can contribute to these conditions, but ethical design cannot replace institutional governance."
+      },
+      {
+        "id": "toc-048",
+        "type": "heading",
+        "content": "VII. Four Duties of Consequential Design",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "toc-049",
+        "type": "text",
+        "content": "I propose four duties as a way to examine the quality of consequential interfaces. They extend ordinary questions of usability towards the people and institutions affected by the system."
+      },
+      {
+        "id": "toc-050",
+        "type": "text",
+        "content": "**Figure 7.** Four proposed duties, offered as a design-review framework.\n**Clarity.** Support comprehension and informed judgement.\n**Restraint.** Bound authority and protect affected people.\n**Recoverability.** Make errors visible and support correction.\n**Accountability.** Keep responsibility distributed and reviewable."
+      },
+      {
+        "id": "toc-051",
+        "type": "text",
+        "content": "Clarity supports the operator’s ability to understand. Restraint concerns the boundaries of legitimate authority. Recoverability recognises that human and technical systems can fail. Accountability asks whether the people who exercise influence can also be held responsible for it."
+      },
+      {
+        "id": "toc-052",
+        "type": "text",
+        "content": "These duties sometimes come into tension. A safeguard that slows a time-sensitive task may create another harm; an interface that favours speed without regard for consequences may be equally deficient. Designers must examine these trade-offs with domain experts and affected stakeholders."
+      },
+      {
+        "id": "toc-053",
+        "type": "text",
+        "content": "This is a proposed framework, grounded in professional experience and informed by human-factors and socio-technical research. Its usefulness and limitations require further evaluation through controlled studies and ethical review."
+      },
+      {
+        "id": "toc-054",
+        "type": "heading",
+        "content": "VIII. The Person on Both Sides",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "toc-055",
+        "type": "text",
+        "content": "In designing for an operator, it is easy to concentrate on the person who interacts directly with the interface. Yet the citizen affected by a decision is also a stakeholder, even when they never see the system."
+      },
+      {
+        "id": "toc-056",
+        "type": "text",
+        "content": "India’s Dial 112 Emergency Response Support System offers a concrete expression of this relationship. The Ministry of Home Affairs describes a unified emergency-response initiative intended to improve access to emergency assistance. [7] The citizen who seeks help and the person who interprets their situation occupy different sides of a service. The purpose of the service cannot be understood by examining the interface alone."
+      },
+      {
+        "id": "toc-057",
+        "type": "text",
+        "content": "A second lesson comes from the 2018 Hawaii false emergency alert. The Federal Communications Commission’s investigation identified deficiencies in safeguards and organisational practices, and recommended measures to prevent and promptly correct inaccurate public alerts. [8] The public experienced fear and uncertainty, although the event originated within an institutional system they could neither see nor control."
+      },
+      {
+        "id": "toc-058",
+        "type": "image",
+        "content": "/blog/the-operators-console/fig-06.webp",
+        "metadata": {
+          "alt": "Diagram: within institutional responsibility, the operator uses the system, the console mediates decisions and the citizen experiences the consequences",
+          "caption": "Figure 8. Two people, one institutional system; conceptual model."
+        }
+      },
+      {
+        "id": "toc-059",
+        "type": "text",
+        "content": "Design evaluation must therefore ask what happens to the person outside the room. Operational convenience is only one of the values a public institution must uphold."
+      },
+      {
+        "id": "toc-060",
+        "type": "heading",
+        "content": "IX. Power, Technology and Conscience",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "toc-061",
+        "type": "text",
+        "content": "There is a familiar saying, remembered by many through Spider-Man: with great power comes great responsibility."
+      },
+      {
+        "id": "toc-062",
+        "type": "text",
+        "content": "The state, law enforcement and security institutions possess tremendous power over society. Artificial intelligence is expanding human technological capability so rapidly that some of its possibilities can feel almost godlike. The question that concerns me is whether we are sufficiently prepared, as human beings, to exercise such capability."
+      },
+      {
+        "id": "toc-063",
+        "type": "text",
+        "content": "Technical competence alone cannot qualify us to wield extraordinary power. There must be a corresponding cultivation of moral conscience, discernment and responsibility."
+      },
+      {
+        "id": "toc-064",
+        "type": "text",
+        "content": "Where does this conscience come from? I believe it emerges from the lived realities of human relationships: belonging to a family, caring for another person, experiencing vulnerability, feeling affection and understanding what it means to love and to be loved."
+      },
+      {
+        "id": "toc-065",
+        "type": "text",
+        "content": "A person represented as a record within an information system also belongs to a world of relationships. They may be someone’s child, parent, sibling, friend or companion. Their life extends far beyond what can be represented on a screen."
+      },
+      {
+        "id": "toc-066",
+        "type": "image",
+        "content": "/blog/the-operators-console/fig-07.webp",
+        "metadata": {
+          "alt": "Diagram: a record beside a person in relationships of family, friends, care and community. A life extends beyond what a screen can represent",
+          "caption": "Figure 9. A conceptual distinction between a record and the whole human being."
+        }
+      },
+      {
+        "id": "toc-067",
+        "type": "text",
+        "content": "The abstractions of data, intelligence and institutional efficiency must continually be reconciled with this larger human reality. We do not want to create a world without love. The technologies we design now will shape the environments in which future generations learn, work, relate to one another and experience their humanity."
+      },
+      {
+        "id": "toc-068",
+        "type": "text",
+        "content": "For me, this is the deepest question of design: what kind of world are we creating, and what kind of human beings are we becoming in the process?"
+      },
+      {
+        "id": "toc-069",
+        "type": "heading",
+        "content": "X. Discernment and Collective Welfare",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "toc-070",
+        "type": "text",
+        "content": "Indian philosophical traditions offer a vocabulary through which I can reflect on this question. I approach these concepts as contemporary design lenses rather than as historical equivalents of modern human-factors theories."
+      },
+      {
+        "id": "toc-071",
+        "type": "text",
+        "content": "**Viveka**, discernment, invites attention to the distinction between evidence and inference, possibility and appropriateness. **Dharma**, in its many meanings, invites consideration of responsibility within relationships and institutions. **Saṃyama**, interpreted here as disciplined self-restraint, offers a lens on the exercise of capability."
+      },
+      {
+        "id": "toc-072",
+        "type": "text",
+        "content": "**Prema**, love, returns the designer to the human relationships that give institutional safeguards a deeper purpose. And **lokasaṅgraha**, appearing in the Bhagavad Gītā’s discussion of action in chapter 3, verse 20, invites reflection on responsibility for the wider social order. [9]"
+      },
+      {
+        "id": "toc-073",
+        "type": "text",
+        "content": "**Figure 10.** Five philosophical lenses interpreted for contemporary design.\n**Viveka.** Distinguish what is possible from what is appropriate.\n**Dharma.** Recognise responsibility within relationships and institutions.\n**Saṃyama.** Exercise capability with disciplined self-restraint.\n**Prema.** Keep human relationships and care at the centre.\n**Lokasaṅgraha.** Consider collective welfare and wider social order."
+      },
+      {
+        "id": "toc-074",
+        "type": "text",
+        "content": "These interpretations do not replace constitutional protections, democratic oversight, human rights or empirical evaluation. Public institutions serve diverse populations, and their responsibilities must remain intelligible and accountable to everyone affected."
+      },
+      {
+        "id": "toc-075",
+        "type": "text",
+        "content": "Design education must cultivate not only competence, research and technological fluency, but also curiosity, humility, patience, independent judgement and emotional maturity. Designers must recognise the limits of their knowledge and the consequences of the systems they create."
+      },
+      {
+        "id": "toc-076",
+        "type": "text",
+        "content": "*The cultivation of capability must be accompanied by the cultivation of conscience.*"
+      },
+      {
+        "id": "toc-077",
+        "type": "heading",
+        "content": "XI. Designing for Consequence",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "toc-078",
+        "type": "text",
+        "content": "A proposed studio for advanced design education. Ten weeks of interdisciplinary inquiry into consequential interfaces, human factors and institutional responsibility. This studio could contribute to the developing Svadharma Design Programme. It is a proposal awaiting pedagogical evaluation."
+      },
+      {
+        "id": "toc-079",
+        "type": "text",
+        "content": "**Figure 11.** The proposed ten-week studio sequence.\n**Weeks 1–2: Context and institutions.** Study public incident reports, stakeholder relationships and ethical responsibilities.\n**Weeks 3–4: Human factors.** Explore attention, workload, uncertainty and accessibility using fictional materials.\n**Week 5: Ethical analysis.** Identify tensions between operational needs, citizen welfare and institutional authority.\n**Weeks 6–7: Design exploration.** Compare fictional interface concepts, critique assumptions and document trade-offs.\n**Weeks 8–9: Controlled evaluation.** Assess comprehension, perceived workload, error recognition and recovery in a safe simulation.\n**Week 10: Critical review.** Defend decisions, limitations and proposed safeguards through evidence and reflection."
+      },
+      {
+        "id": "toc-080",
+        "type": "text",
+        "content": "Students should use synthetic scenarios and data. No live operational systems, personal records or confidential materials are required. Domain specialists, human-factors researchers and educators could review the curriculum and its ethical assumptions before piloting."
+      },
+      {
+        "id": "toc-081",
+        "type": "heading",
+        "content": "References",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "toc-082",
+        "type": "text",
+        "content": "[1] Endsley, M. R. (1995). Toward a theory of situation awareness in dynamic systems. *Human Factors*, 37(1), 32–64. [doi.org](https://doi.org/10.1518/001872095779049543)"
+      },
+      {
+        "id": "toc-083",
+        "type": "text",
+        "content": "[2] Cowan, N. (2001). The magical number 4 in short-term memory: A reconsideration of mental storage capacity. *Behavioral and Brain Sciences*, 24(1), 87–114. [doi.org](https://doi.org/10.1017/S0140525X01003922)"
+      },
+      {
+        "id": "toc-084",
+        "type": "text",
+        "content": "[3] US Nuclear Regulatory Commission. Backgrounder on the Three Mile Island accident. [nrc.gov](https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-the-three-mile-island-accident)"
+      },
+      {
+        "id": "toc-085",
+        "type": "text",
+        "content": "[4] NASA. Task Load Index (TLX): Human Systems Integration Division. [nasa.gov](https://www.nasa.gov/human-systems-integration-division/nasa-task-load-index-tlx/)"
+      },
+      {
+        "id": "toc-086",
+        "type": "text",
+        "content": "[5] Bainbridge, L. (1983). Ironies of automation. *Automatica*, 19(6), 775–779. [doi.org](https://doi.org/10.1016/0005-1098(83)90046-8)"
+      },
+      {
+        "id": "toc-087",
+        "type": "text",
+        "content": "[6] Elish, M. C. (2019). Moral crumple zones: Cautionary tales in human-robot interaction. *Engaging Science, Technology, and Society*, 5, 40–60. [doi.org](https://doi.org/10.17351/ests2019.260)"
+      },
+      {
+        "id": "toc-088",
+        "type": "text",
+        "content": "[7] Ministry of Home Affairs, Government of India. Dial 112 Emergency Response Support System (ERSS). [mha.gov.in](https://www.mha.gov.in/index.php/scheme/dial-112-emergency-response-support-system-erss)"
+      },
+      {
+        "id": "toc-089",
+        "type": "text",
+        "content": "[8] Federal Communications Commission (2018). Hawaii Emergency Management Agency January 13, 2018 False Alert: Report and Recommendations. April. [docs.fcc.gov](https://docs.fcc.gov/public/attachments/DOC-350119A1.pdf)"
+      },
+      {
+        "id": "toc-090",
+        "type": "text",
+        "content": "[9] *Bhagavad Gītā*, 3.20. Sanskrit text and translations, Heritage IIT Kanpur. [heritage.iitk.ac.in](https://heritage.iitk.ac.in/SBG/3.20)"
+      },
+      {
+        "id": "toc-091",
+        "type": "heading",
+        "content": "Research notes",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "toc-092",
+        "type": "text",
+        "content": "Author’s note: professional experiences are first-person reflections. Observed outcomes were informal; the proposed frameworks and studio have not been formally validated. Cover imagery is conceptual; diagrams are explanatory. The cover is a conceptual illustration, AI-generated; not an actual facility."
+      }
+    ]
+  },
+  {
     "id": "canon-004",
     "title": "Designing from Our Own Ground",
     "excerpt": "On whether India has a design imagination of its own: reading satyam, śivam, sundaram, ṛta, rasa and lokasaṅgraha as working design lenses, not as decoration.",
