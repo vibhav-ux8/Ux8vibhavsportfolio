@@ -7,6 +7,7 @@ import { Essays } from "../components/home/Essays";
 import { Hero } from "../components/home/Hero";
 import { HomeContentProvider } from "../components/home/HomeContent";
 import { HomeDomains } from "../components/home/HomeDomains";
+import { IndependentInitiatives } from "../components/home/IndependentInitiatives";
 import { Introduction } from "../components/home/Introduction";
 import { PracticeDimensions } from "../components/home/PracticeDimensions";
 import { Record } from "../components/home/Record";
@@ -23,6 +24,7 @@ export default function Home() {
         <main>
           <Hero />
           <Introduction />
+          <IndependentInitiatives />
           <SignatureWork projects={projects} />
           <PracticeDimensions projects={projects} />
           <HomeDomains projects={projects} />

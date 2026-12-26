@@ -26,6 +26,10 @@ export const DEFAULT_HOME_PAGE = {
     research: 'Reading Indian philosophical traditions for their methods as much as their conclusions, and allowing projects to correct the theory.',
     education: 'Mentoring in practice, essays on how designers are formed, a course in development and a proposal for a design programme.',
   },
+  initiatives: {
+    heading: 'Independent Initiatives',
+    lead: 'Three interconnected inquiries into the foundations of design, the expression of culture and the formation of designers.',
+  },
   work: {
     heading: 'Selected Work & Research',
     lead: 'Six projects across the range of the practice, each introduced by the idea it pursues.',
