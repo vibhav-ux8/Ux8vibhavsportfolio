@@ -110,8 +110,8 @@ export function renderArticle(blocks: ContentBlock[]): ReactNode[] {
       case "image":
         return block.content ? (
           <Figure key={block.id} caption={block.metadata?.caption}>
-            {/* The figures are drawn on white, so they keep a white ground in the dark theme. */}
-            <img src={block.content} alt={block.metadata?.alt || ""} {...sizeOf(block.content)} loading="lazy" decoding="async" className="w-full h-auto rounded-lg bg-white" />
+            {/* Diagrams are drawn on white up to their edges, so the dark theme gives them a white margin. */}
+            <img src={block.content} alt={block.metadata?.alt || ""} {...sizeOf(block.content)} loading="lazy" decoding="async" className={`w-full h-auto rounded-lg bg-white ${/^(diagram|chart|table)\b/i.test(block.metadata?.alt ?? "") ? "dark:p-4 lg:dark:p-6" : ""}`} />
           </Figure>
         ) : null;
       case "audio":
