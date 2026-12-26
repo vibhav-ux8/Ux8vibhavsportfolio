@@ -348,7 +348,7 @@ export const PROJECTS: PortfolioEntry[] = [
   },
   {
     id: 'srijanalaya',
-    title: 'Srijanalaya',
+    title: 'Srujanalaya',
     description: 'A digital house for a community of makers.',
     year: '2026',
     domain: 'culture',
