@@ -28,12 +28,15 @@ export function LivingArt({ id, tile, paused }: { id: InitiativeId; tile: RefObj
 
     update.current = () => stage.current?.play(visible && !document.hidden && !stopped.current);
 
-    // The drawing code loads, and its shaders compile, as the tile comes near.
+    // The drawing code is small, so it is fetched at once: a slow answer would
+    // leave the tile empty. Its shaders compile as the tile comes near.
+    const drawing = import("./worlds");
+    drawing.catch(() => { if (!gone) setStill(true); });
     const near = new IntersectionObserver(async ([entry]) => {
       if (!entry.isIntersecting) return;
       near.disconnect();
       try {
-        const { createStage, WORLDS } = await import("./worlds");
+        const { createStage, WORLDS } = await drawing;
         if (gone) return;
         stage.current = createStage(el, WORLDS[id], () => setStill(true));
         if (stage.current) update.current();
