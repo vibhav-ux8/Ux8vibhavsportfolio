@@ -6,7 +6,7 @@
 // Keep this file free of React: api/ uses it for the crawler version of the page.
 
 export const DHARMIC_FUTURES_URL = 'https://claude.ai/artifact/WiuHNsuBbvaJsiBhobSTJH#play-5c08e0acca14';
-export const SRUJANALAYA_URL = '';
+export const SRUJANALAYA_URL = 'https://claude.ai/artifact/AqoDAL1ekLcfPGKCmuGthN#play-15dd8cd198dd';
 export const SVADHARMA_DESIGN_PROGRAMME_URL = '';
 
 export type InitiativeId = 'dharmic' | 'srujanalaya' | 'svadharma';
