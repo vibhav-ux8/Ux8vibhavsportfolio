@@ -25,7 +25,8 @@ export const PERSON = {
   description:
     'Indian design leader and educator. NID-trained, with 10+ years designing AI, governance, defence and digital public infrastructure (DPI) products, and writing on design for public systems and Indian Knowledge Systems.',
   email: 'vibhav.ux8@gmail.com',
-  location: 'Goa, India',
+  location: 'Goa, Bengaluru and Pune, India',
+  cities: ['Goa', 'Bengaluru', 'Pune'],
   sameAs: [
     'https://www.linkedin.com/in/vibhav-kamat-504460153/',
     'https://medium.com/@vibhav.ux8',

@@ -337,7 +337,7 @@ export function personNode(origin: string): Record<string, unknown> {
     jobTitle: PERSON.jobTitle,
     description: PERSON.description,
     email: `mailto:${PERSON.email}`,
-    homeLocation: { '@type': 'Place', name: PERSON.location },
+    workLocation: PERSON.cities.map((city) => ({ '@type': 'Place', name: `${city}, India` })),
     nationality: { '@type': 'Country', name: 'India' },
     alumniOf: PERSON.alumniOf.map((name) => ({ '@type': 'EducationalOrganization', name })),
     knowsAbout: PERSON.knowsAbout,

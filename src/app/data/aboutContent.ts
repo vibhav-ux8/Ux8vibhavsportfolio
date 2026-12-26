@@ -14,7 +14,7 @@ export const DEFAULT_ABOUT_PAGE = {
     role: 'Design leader, practitioner, researcher and educator.',
     lead: 'I have always been curious about the relationship between people, technology, and the times and places we live in.',
     intro: 'That curiosity has taken me from visual communication to learning spaces for children, from financial software to systems used in investigation and security, and lately towards the education of designers. I work across technology, society, culture and education because the questions I care about rarely stay inside one of them.',
-    location: 'Goa, India',
+    location: 'Goa, Bengaluru and Pune, India',
   },
   formation: {
     heading: 'The Formation of a Design Practice',
