@@ -394,7 +394,7 @@ export default function Contact() {
                         href={gmailUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 px-4 py-2 border border-border rounded-lg text-foreground hover:bg-muted transition-colors"
+                        className="inline-flex items-center gap-2 px-4 py-2 border border-border rounded-lg text-foreground text-sm font-medium hover:bg-muted transition-colors"
                       >
                         <ExternalLink size={16} />
                         <span>Open in Gmail</span>
@@ -402,7 +402,7 @@ export default function Contact() {
                       <button
                         type="button"
                         onClick={handleCopy}
-                        className="inline-flex items-center gap-2 px-4 py-2 border border-border rounded-lg text-foreground hover:bg-muted transition-colors"
+                        className="inline-flex items-center gap-2 px-4 py-2 border border-border rounded-lg text-foreground text-sm font-medium hover:bg-muted transition-colors"
                       >
                         {copyState === "copied" ? <Check size={16} /> : <Copy size={16} />}
                         <span>{copyState === "copied" ? "Copied" : "Copy message"}</span>
