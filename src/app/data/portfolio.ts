@@ -462,6 +462,12 @@ const FROM_CMS_DISCIPLINE: Record<string, DisciplineId> = {
 // Same rule as the sitemap: test entries in the CMS aren't portfolio work.
 const PLACEHOLDER_TITLE = /^\s*(test|untitled|demo)\b/i;
 
+/** The title a project is listed under: the CMS's, unless its entry here wins. */
+export function listedTitle(id: string, cmsTitle = ''): string {
+  const entry = PROJECTS.find((e) => e.id === id);
+  return entry && (entry.titleWins || !cmsTitle) ? entry.title : cmsTitle;
+}
+
 /**
  * @param cms The CMS projects, or null while it loads or if it is unreachable.
  */
@@ -471,7 +477,7 @@ export function buildPortfolio(cms: CmsProject[] | null): PortfolioProject[] {
     const p = saved.get(entry.id);
     return {
       ...entry,
-      title: (!entry.titleWins && p?.title) || entry.title,
+      title: listedTitle(entry.id, p?.title),
       description: p?.description || entry.description,
       year: p?.year || entry.year,
       url: `/work/${entry.id}`,

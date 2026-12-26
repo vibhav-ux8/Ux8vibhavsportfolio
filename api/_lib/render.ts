@@ -11,7 +11,7 @@
 import type { BlogPost } from '../../src/app/data/blog';
 import { DEFAULT_ABOUT_DATA } from '../../src/app/data/pageDefaults';
 import { CAREER, EDUCATION, ENGAGEMENTS, INITIATIVES, homePageContent } from '../../src/app/data/homeContent';
-import { DISCIPLINES, DOMAINS, PROJECTS, disciplineUrl, domainUrl } from '../../src/app/data/portfolio';
+import { DISCIPLINES, DOMAINS, PROJECTS, disciplineUrl, domainUrl, listedTitle } from '../../src/app/data/portfolio';
 import {
   PERSON,
   SITE_NAME,
@@ -90,7 +90,7 @@ function projectList(projects: ShareProject[]): string {
   return `<ul>\n${projects
     .map(
       (p) =>
-        `<li><article><h3><a href="/work/${encodeURIComponent(p.id)}">${escapeHtml(p.title)}</a></h3><p>${escapeHtml(p.description)}</p>${
+        `<li><article><h3><a href="/work/${encodeURIComponent(p.id)}">${escapeHtml(listedTitle(p.id, p.title))}</a></h3><p>${escapeHtml(p.description)}</p>${
           asList(p.category).length ? `<p>${escapeHtml(asList(p.category).join(', '))}</p>` : ''
         }</article></li>`,
     )
@@ -99,7 +99,7 @@ function projectList(projects: ShareProject[]): string {
 
 export function homeHtml(store: Store, posts: BlogPost[], projects: ShareProject[]): string {
   const page = homePageContent(store);
-  const titleOf = new Map(projects.map((p) => [p.id, p.title]));
+  const titleOf = new Map(projects.map((p) => [p.id, listedTitle(p.id, p.title)]));
   const section = (heading: string, lead: string, body: string) =>
     `<section><h2>${escapeHtml(heading)}</h2><p>${escapeHtml(lead)}</p>${body}</section>`;
   const entries = (items: { years: string; role: string; place: string; text?: string }[]) =>
