@@ -1,5 +1,6 @@
 import { useParams, Link, Navigate } from "react-router";
 import { getProjectById } from "../data/projects";
+import { isGeneratedCover } from "../data/generatedCovers";
 import { ArrowLeft, ArrowUp, Layers, ThumbsUp, Heart, Mail, Save, Type, Image as ImageIcon, Video, Trash2, Upload } from "lucide-react";
 import { ArrowsOut, ArrowsIn, CaretLeft, CaretRight, Plus, Minus } from "@phosphor-icons/react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
@@ -499,6 +500,8 @@ export default function CaseStudy() {
     );
   }
 
+  const coverSrc = editableProject?.coverImage || (project as any)?.coverImage || editableProject?.thumbnail || project.thumbnail;
+
   return (
     <div className="min-h-screen bg-background">
       <Navigation />
@@ -520,7 +523,7 @@ export default function CaseStudy() {
             <div className="relative min-h-[85vh] flex items-end">
               <div className="absolute inset-0">
                 <EditableImage editable={false}
-                  src={editableProject?.coverImage || (project as any)?.coverImage || editableProject?.thumbnail || project.thumbnail}
+                  src={coverSrc}
                   alt={editableProject?.title || project.title}
                   className="w-full h-full object-cover"
                   onReplace={(newUrl) => updateProjectField("coverImage", newUrl)}
@@ -530,6 +533,9 @@ export default function CaseStudy() {
                 {/* Multi-layer gradient for depth */}
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/70 to-transparent" />
                 <div className="absolute inset-0 bg-gradient-to-r from-black/30 via-transparent to-black/30" />
+                {isGeneratedCover(coverSrc) && (
+                  <p className="absolute bottom-5 right-6 md:right-12 lg:right-20 xl:right-32 text-[12px] leading-[1.5] text-white/75">Generated image</p>
+                )}
               </div>
 
               {/* Content Overlay */}
