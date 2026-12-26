@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { Navigation } from "../components/Navigation";
 import { Footer } from "../components/Footer";
-import { Mail, Linkedin, Send, Edit2 } from "lucide-react";
+import { Mail, Linkedin, Send, Edit2, Copy, Check, ExternalLink } from "lucide-react";
 import { motion } from "motion/react";
 import dealIcon from "../../imports/deal.png";
 import { useAdminView } from "../contexts/AdminViewContext";
@@ -9,6 +9,7 @@ import { useCMS } from "../contexts/CMSContext";
 import type { CMSKey } from "../lib/cms";
 import { DEFAULT_CONTACT_TITLE, DEFAULT_CONTACT_DESC } from '../data/pageDefaults';
 
+const CONTACT_EMAIL = "vibhav.ux8@gmail.com";
 
 export default function Contact() {
   const { isAdminView } = useAdminView();
@@ -19,7 +20,10 @@ export default function Contact() {
     subject: "",
     message: "",
   });
-  const [submitted, setSubmitted] = useState(false);
+  // "opened" means the visitor's email app was asked to open, not that a
+  // message was sent: only the visitor can send it, from their own account.
+  const [opened, setOpened] = useState(false);
+  const [copyState, setCopyState] = useState<"idle" | "copied" | "failed">("idle");
   const [isEditingTitle, setIsEditingTitle] = useState(false);
   const [isEditingDescription, setIsEditingDescription] = useState(false);
   const [pageTitle, setPageTitle] = useState(store['contactPageTitle'] ?? DEFAULT_CONTACT_TITLE);
@@ -32,19 +36,33 @@ export default function Contact() {
     }
   }, [loading]);
 
+  const emailSubject = formData.subject.trim();
+  const emailBody = `${formData.message.trim()}\n\n${formData.name.trim()}\n${formData.email.trim()}`;
+  // Email apps expect CRLF line breaks in mailto links (RFC 6068).
+  const encodedBody = encodeURIComponent(emailBody.replace(/\r?\n/g, "\r\n"));
+  const mailtoUrl = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(emailSubject)}&body=${encodedBody}`;
+  const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(CONTACT_EMAIL)}&su=${encodeURIComponent(emailSubject)}&body=${encodedBody}`;
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    console.log("Form submitted:", formData);
-    setSubmitted(true);
-    setTimeout(() => {
-      setSubmitted(false);
-      setFormData({ name: "", email: "", subject: "", message: "" });
-    }, 3000);
+    setCopyState("idle");
+    setOpened(true);
+    window.location.href = mailtoUrl;
+  };
+
+  const handleCopy = async () => {
+    try {
+      await navigator.clipboard.writeText(`To: ${CONTACT_EMAIL}\nSubject: ${emailSubject}\n\n${emailBody}`);
+      setCopyState("copied");
+    } catch {
+      setCopyState("failed");
+    }
   };
 
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
   ) => {
+    setOpened(false);
     setFormData({
       ...formData,
       [e.target.name]: e.target.value,
@@ -220,11 +238,11 @@ export default function Contact() {
                 <h3 className="font-medium mb-4">Email</h3>
                 <motion.a
                   whileHover={{ x: 4 }}
-                  href="mailto:vibhav.ux8@gmail.com"
+                  href={`mailto:${CONTACT_EMAIL}`}
                   className="flex items-center gap-3 text-muted-foreground hover:text-foreground transition-colors"
                 >
                   <Mail size={20} />
-                  <span>vibhav.ux8@gmail.com</span>
+                  <span>{CONTACT_EMAIL}</span>
                 </motion.a>
               </div>
 
@@ -353,31 +371,51 @@ export default function Contact() {
                   whileHover={{ scale: 1.02 }}
                   whileTap={{ scale: 0.98 }}
                   type="submit"
-                  disabled={submitted}
-                  className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-lg hover:opacity-90 transition-opacity disabled:opacity-50"
+                  className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-lg hover:opacity-90 transition-opacity"
                 >
-                  {submitted ? (
-                    <>
-                      <span>Message Sent!</span>
-                    </>
-                  ) : (
-                    <>
-                      <span>Send Message</span>
-                      <Send size={18} />
-                    </>
-                  )}
+                  <span>Continue in Email</span>
+                  <Send size={18} />
                 </motion.button>
               </form>
 
-              {submitted && (
-                <motion.p 
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  className="mt-4 text-sm text-muted-foreground"
-                >
-                  Thank you for reaching out! I'll get back to you soon.
-                </motion.p>
-              )}
+              <div role="status">
+                {opened && (
+                  <motion.div
+                    initial={{ opacity: 0, y: 10 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    className="mt-6 text-sm text-muted-foreground"
+                  >
+                    <p>
+                      Your email app should open with this message ready. Press send there to finish.
+                    </p>
+                    <p className="mt-3">Nothing opened? Use one of these instead:</p>
+                    <div className="mt-3 flex flex-wrap gap-3">
+                      <a
+                        href={gmailUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 px-4 py-2 border border-border rounded-lg text-foreground text-sm font-medium hover:bg-muted transition-colors"
+                      >
+                        <ExternalLink size={16} />
+                        <span>Open in Gmail</span>
+                      </a>
+                      <button
+                        type="button"
+                        onClick={handleCopy}
+                        className="inline-flex items-center gap-2 px-4 py-2 border border-border rounded-lg text-foreground text-sm font-medium hover:bg-muted transition-colors"
+                      >
+                        {copyState === "copied" ? <Check size={16} /> : <Copy size={16} />}
+                        <span>{copyState === "copied" ? "Copied" : "Copy message"}</span>
+                      </button>
+                    </div>
+                    {copyState === "failed" && (
+                      <p className="mt-3">
+                        Copying was blocked by your browser. Please write to {CONTACT_EMAIL}.
+                      </p>
+                    )}
+                  </motion.div>
+                )}
+              </div>
             </motion.div>
           </motion.div>
         </div>
