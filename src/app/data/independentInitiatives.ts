@@ -1,7 +1,7 @@
 // The three independent initiatives on the homepage. Each tile opens the
 // initiative's own website in a new tab. Paste the full address between the
 // quotes, such as 'https://example.org'. While an address is empty the tile is
-// shown but is not a link.
+// shown without its arrow and is not a link.
 //
 // Keep this file free of React: api/ uses it for the crawler version of the page.
 

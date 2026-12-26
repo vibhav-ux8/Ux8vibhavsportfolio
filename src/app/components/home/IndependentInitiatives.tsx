@@ -58,7 +58,7 @@ function Tile({ item, paused }: { item: (typeof INDEPENDENT_INITIATIVES)[number]
       className={`group @container relative isolate flex flex-col justify-end overflow-hidden rounded-lg aspect-[4/5] md:aspect-[9/16] lg:aspect-[8/11] ${GROUND[id]} text-[#f4efe4] has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-offset-4 has-[a:focus-visible]:outline-foreground`}
     >
       <LivingArt id={id} tile={tile} paused={paused} />
-      <Arrow />
+      {url && <Arrow />}
       {/* Not positioned, so that the title's link can cover the whole tile. */}
       <div className="p-[7cqw]">
         <h3 className="text-[10.6cqw] font-medium leading-[1.02] tracking-[-0.04em]">
