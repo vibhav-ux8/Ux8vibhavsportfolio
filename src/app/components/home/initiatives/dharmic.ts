@@ -13,7 +13,7 @@ export const dharmic: World = {
   from: 176,
   opening: 11,
   count: [300, 210],
-  segments: 220,
+  segments: 170,
   blend: "light",
   common: `
 const float LIFE = 64.;

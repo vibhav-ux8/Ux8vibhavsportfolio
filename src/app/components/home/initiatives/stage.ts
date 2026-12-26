@@ -81,9 +81,9 @@ void main() {
   float id = float(gl_InstanceID);
   float t = float(gl_VertexID >> 1) / uSegments;
   float side = float(gl_VertexID & 1) * 2. - 1.;
-  float dt = .5 / uSegments;
+  float dt = .25 / uSegments;
   vec2 p = curve(id, t);
-  vec2 d = curve(id, t + dt) - curve(id, t - dt);
+  vec2 d = curve(id, t + dt) - p;
   d = length(d) > 1e-6 ? normalize(d) : vec2(1, 0);
   vec4 c; float w;
   ink(id, t, p, c, w);
@@ -218,7 +218,7 @@ export function createStage(canvas: HTMLCanvasElement, world: World, lost: () =>
     paint();
   };
 
-  let frame = 0, last = 0, slow = 0, seen = 0, skip = false, half = false;
+  let frame = 0, last = 0, slow = 0, seen = 0, strikes = 0, skip = false, half = false;
   const tick = (now: number) => {
     frame = requestAnimationFrame(tick);
     if (half && (skip = !skip)) return;
@@ -230,12 +230,14 @@ export function createStage(canvas: HTMLCanvasElement, world: World, lost: () =>
     energy += (aim - energy) * (1 - Math.exp(-dt * 1.8));
     for (const i of [0, 1]) pointer[i] += (target[i] - pointer[i]) * (1 - Math.exp(-dt * 2.2));
     paint();
-    // Where frames come late, give up sharpness first and then every second frame.
+    // Where frames keep coming late, give up sharpness first and then every second frame.
     if (!half && gap < 500) {
       seen++;
       if (gap > 26) slow++;
       if (seen >= 60) {
-        if (slow > 30) {
+        strikes = slow > 30 ? strikes + 1 : 0;
+        if (strikes === 3) {
+          strikes = 0;
           if (ratio > 1) { sharpness = ratio > 1.5 ? 1.5 : 1; resize(); }
           else half = true;
         }
@@ -254,7 +256,7 @@ export function createStage(canvas: HTMLCanvasElement, world: World, lost: () =>
       cancelAnimationFrame(frame);
       if (!on) return;
       last = performance.now();
-      seen = slow = 0;
+      seen = slow = strikes = 0;
       frame = requestAnimationFrame(tick);
     },
     point(x, y) {
