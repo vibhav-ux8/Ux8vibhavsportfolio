@@ -119,6 +119,8 @@ export interface PortfolioEntry {
   /** Same id as in the CMS; the case study lives at /work/<id>. */
   id: string;
   title: string;
+  /** Use this title even while the CMS still holds an older one. */
+  titleWins?: boolean;
   description: string;
   year: string;
   domain: DomainId;
@@ -377,7 +379,8 @@ export const PROJECTS: PortfolioEntry[] = [
   },
   {
     id: 'svadharma-school-of-design',
-    title: 'Svadharma School of Design',
+    title: 'Svadharma Design Programme',
+    titleWins: true,
     description: 'A proposal for how designers could be formed.',
     year: '2025 onwards',
     domain: 'philosophy',
@@ -468,7 +471,7 @@ export function buildPortfolio(cms: CmsProject[] | null): PortfolioProject[] {
     const p = saved.get(entry.id);
     return {
       ...entry,
-      title: p?.title || entry.title,
+      title: (!entry.titleWins && p?.title) || entry.title,
       description: p?.description || entry.description,
       year: p?.year || entry.year,
       url: `/work/${entry.id}`,

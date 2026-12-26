@@ -24,7 +24,7 @@ export const DEFAULT_HOME_PAGE = {
     leadership: 'Led the central design team at Pinaca Technologies: a design system shared by its security products, common documentation standards, and six designers mentored.',
     practice: 'Investigation platforms, a lunisolar calendar, a laterite cottage, a dining table. The materials change. The method does not.',
     research: 'Reading Indian philosophical traditions for their methods as much as their conclusions, and allowing projects to correct the theory.',
-    education: 'Mentoring in practice, essays on how designers are formed, a course in development and a proposal for a school.',
+    education: 'Mentoring in practice, essays on how designers are formed, a course in development and a proposal for a design programme.',
   },
   work: {
     heading: 'Selected Work & Research',

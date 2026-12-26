@@ -30,7 +30,7 @@ export function BeyondPractice({ projects }: { projects: PortfolioProject[] }) {
           <p className="lg:col-start-8 lg:col-span-5 text-[18px] lg:text-[20px] leading-[1.55] text-foreground/85 max-w-[52ch] lg:pt-2"><Text section="beyond" field="lead" /></p>
         </Reveal>
 
-        <svg viewBox={`0 0 ${W} 330`} role="img" aria-label="A figure of eight. Dharmic Futures and the Dharmic Design Pocketbook stand on the loop of inquiry, Svadharma School of Design and Ideas, Power, and Policy on the loop of formation, and Kuteeram where the two loops cross." className="mt-10 lg:mt-14 w-full h-auto overflow-visible text-foreground max-lg:hidden">
+        <svg viewBox={`0 0 ${W} 330`} role="img" aria-label="A figure of eight. Dharmic Futures and the Dharmic Design Pocketbook stand on the loop of inquiry, Svadharma Design Programme and Ideas, Power, and Policy on the loop of formation, and Kuteeram where the two loops cross." className="mt-10 lg:mt-14 w-full h-auto overflow-visible text-foreground max-lg:hidden">
           <g fill="none" stroke="currentColor">
             {[0.55, 0.7, 0.85].map((s) => <path key={s} d={curve(s)} strokeWidth="0.8" opacity={0.12 + s * 0.2} />)}
             <motion.path d={curve(1)} strokeWidth="1.4" initial={{ pathLength: 0 }} whileInView={{ pathLength: 1 }} viewport={{ once: true }} transition={{ duration: 2.4, ease: "easeInOut" }} />

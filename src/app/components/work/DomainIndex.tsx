@@ -70,7 +70,7 @@ const PLATES: Record<DomainId, { wide: ReactNode; narrow: ReactNode; flip?: bool
   philosophy: {
     wide: <WorkImage name="dharmic-futures" sizes="(min-width: 768px) 32vw, 64vw" />,
     narrow: <WorkImage name="svadharma-school-of-design" sizes="(min-width: 768px) 18vw, 36vw" position="48% 50%" />,
-    caption: "Details from Dharmic Futures and Svadharma School of Design",
+    caption: "Details from Dharmic Futures and Svadharma Design Programme",
   },
 };
 
