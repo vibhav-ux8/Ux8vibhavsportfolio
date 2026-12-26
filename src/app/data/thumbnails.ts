@@ -60,17 +60,17 @@ export const THUMBNAILS: Record<string, Thumbnail> = {
   },
   aranya: {
     image: "aranya",
-    alt: "A tiger walking towards the viewer through shafts of forest light",
+    alt: "Generated image of a tiger walking towards the viewer through shafts of forest light",
     icon: { wide: [80, 26, 42], tall: [74, 20, 40] },
     ink: "light", accent: "#ffb45e", shade: DARK_SHADE, grey: [1.12, 1.04],
-    note: "Cover illustration",
+    note: "Generated image",
   },
   krishak: {
     image: "krishak",
-    alt: "Farmers crossing paddy fields below a cloud-covered hill",
+    alt: "Generated image of farmers crossing paddy fields below a cloud-covered hill",
     icon: { wide: [50, 25, 44], tall: [30, 21, 42] },
     ink: "light", accent: "#c8f06a", shade: DARK_SHADE, grey: [1.22, 1.12],
-    note: "Cover illustration",
+    note: "Generated image",
   },
   kuteeram: {
     image: "kuteeram",
