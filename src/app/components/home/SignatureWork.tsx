@@ -32,7 +32,7 @@ const PLATES: Plate[] = [
   { id: "predict", place: "md:col-span-12", ratio: "16 / 9.4", sizes: "(min-width: 768px) 66vw, 100vw", beside: true, large: true, whole: true,
     caption: "The building blocks of an investigation: kinds of evidence, in five levels of risk" },
   { id: "aranya", place: "md:col-span-5", ratio: "4 / 5", sizes: "(min-width: 768px) 42vw, 100vw",
-    caption: "Cover illustration" },
+    caption: "Generated image" },
   { id: "parv-darshini", place: "md:col-span-7 md:mt-28 lg:mt-44", ratio: "3 / 2", sizes: "(min-width: 768px) 58vw, 100vw", large: true, whole: true,
     caption: "The month of Chaitra" },
   { id: "dharmic-futures", place: "md:col-span-12", ratio: "2 / 1", sizes: "100vw", large: true, below: true, live: true,

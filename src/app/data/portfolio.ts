@@ -218,7 +218,7 @@ export const PROJECTS: PortfolioEntry[] = [
     kind: 'Independent project',
     inquiry: 'Conflict with wildlife is often a problem of late information.',
     image: 'aranya',
-    alt: 'A tiger walking towards the viewer through sunlit forest',
+    alt: 'Generated image of a tiger walking towards the viewer through sunlit forest',
     span: 7,
     ratio: '4 / 3',
   },
