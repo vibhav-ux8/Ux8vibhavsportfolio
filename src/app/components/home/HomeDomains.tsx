@@ -3,7 +3,7 @@ import { Link } from "react-router";
 import { ArrowRight } from "lucide-react";
 import { DOMAINS, domainUrl, type DomainId, type PortfolioProject } from "../../data/portfolio";
 import { EvidenceMatrix, MeetingFields } from "../work/DomainIndex";
-import { WorkImage } from "../work/ProjectImage";
+import { DOMAIN_PLATE_GREY, WorkImage } from "../work/ProjectImage";
 import { Reveal } from "../work/Reveal";
 import { Text } from "./HomeContent";
 
@@ -53,7 +53,7 @@ export function HomeDomains({ projects }: { projects: PortfolioProject[] }) {
               <Reveal as="li" delay={i * 0.1} key={domain.id} className="group relative flex flex-col">
                 <div aria-hidden className={`overflow-hidden rounded-lg transition-transform duration-500 ease-out group-hover:-translate-y-1.5 motion-reduce:transition-none motion-reduce:transform-none grid gap-1 aspect-[4/3] sm:aspect-[3/5] max-sm:grid-rows-none max-sm:grid-cols-2 ${plate.rows}`}>
                   {plate.details.map((detail, n) => (
-                    <div key={n} className="relative overflow-hidden min-w-0 min-h-0">
+                    <div key={n} className={`relative overflow-hidden min-w-0 min-h-0 ${DOMAIN_PLATE_GREY}`}>
                       <div className="absolute inset-0 transition-transform duration-[1600ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:transform-none">{detail}</div>
                     </div>
                   ))}

@@ -2,7 +2,8 @@ import type { CSSProperties } from "react";
 import { Link } from "react-router";
 import { ArrowRight } from "lucide-react";
 import { disciplineById, domainById, type PortfolioProject } from "../../data/portfolio";
-import { PICTURE_HOVER, ProjectImage } from "./ProjectImage";
+import { THUMBNAILS } from "../../data/thumbnails";
+import { ProjectThumbnail } from "../thumbnails/ProjectThumbnail";
 import { Reveal } from "./Reveal";
 
 interface ProjectCardProps {
@@ -26,6 +27,7 @@ export function ProjectCard({ project, span, ratio, aside, compact, showDomain, 
   const domain = domainById(project.domain);
   const disciplines = project.disciplines.map((id) => disciplineById(id)!.name);
   const large = span >= 7;
+  const note = THUMBNAILS[project.id]?.note;
 
   const layout = aside
     ? "md:grid md:grid-cols-12 md:gap-x-8 md:items-end"
@@ -46,16 +48,20 @@ export function ProjectCard({ project, span, ratio, aside, compact, showDomain, 
         onFocus={() => onActive?.(project.id)}
         onBlur={() => onActive?.(null)}
       >
+        <div className={aside ? "md:col-span-8" : ""}>
         <div
-          className={`isolate overflow-hidden rounded-lg bg-muted transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-safe:group-hover:-translate-y-1.5 motion-reduce:transition-none ${aside ? "md:col-span-8" : ""} ${
+          className={`isolate overflow-hidden rounded-lg bg-muted transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-safe:group-hover:-translate-y-1.5 motion-reduce:transition-none ${
             compact ? "max-md:aspect-[4/5] md:[aspect-ratio:var(--ratio)]" : "[aspect-ratio:var(--ratio)]"
           }`}
         >
-          <ProjectImage
+          <ProjectThumbnail
             project={project}
+            ratio={ratio}
+            phoneRatio={compact ? "4 / 5" : ratio}
             sizes={`(min-width: 1280px) ${Math.round(((aside ? 8 : span) / 12) * 1184)}px, (min-width: 768px) ${Math.round(((aside ? 8 : span) / 12) * 100)}vw, ${compact ? "38vw" : "100vw"}`}
-            className={PICTURE_HOVER}
           />
+        </div>
+        {note && <p className="mt-2 text-[12px] leading-[1.5] text-muted-foreground">{note}</p>}
         </div>
 
         <div className={aside ? "md:col-span-4 max-md:pt-5" : compact ? "md:pt-5" : "pt-5"}>
@@ -68,7 +74,7 @@ export function ProjectCard({ project, span, ratio, aside, compact, showDomain, 
               <ArrowRight
                 aria-hidden
                 strokeWidth={1.5}
-                className="absolute ml-2 mt-[0.2em] inline w-[0.8em] h-[0.8em] opacity-0 -translate-x-2 transition-all duration-500 group-hover:opacity-100 group-hover:translate-x-0 group-focus-within:opacity-100 group-focus-within:translate-x-0 motion-reduce:transition-none"
+                className="absolute ml-2 mt-[0.2em] inline w-[0.8em] h-[0.8em] opacity-0 -translate-x-2 transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:opacity-100 group-hover:translate-x-0 group-focus-within:opacity-100 group-focus-within:translate-x-0 motion-reduce:transition-none"
               />
             </Link>
           </h4>
