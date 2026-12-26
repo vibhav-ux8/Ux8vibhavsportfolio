@@ -5,7 +5,7 @@
 //
 // Keep this file free of React: api/ uses it for the crawler version of the page.
 
-export const DHARMIC_FUTURES_URL = '';
+export const DHARMIC_FUTURES_URL = 'https://claude.ai/artifact/WiuHNsuBbvaJsiBhobSTJH#play-5c08e0acca14';
 export const SRUJANALAYA_URL = '';
 export const SVADHARMA_DESIGN_PROGRAMME_URL = '';
 
