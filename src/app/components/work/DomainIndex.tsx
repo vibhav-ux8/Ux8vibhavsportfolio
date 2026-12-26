@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { Link } from "react-router";
 import { ArrowDown } from "lucide-react";
 import { DOMAINS, domainUrl, type DomainId, type PortfolioProject } from "../../data/portfolio";
-import { WorkImage } from "./ProjectImage";
+import { DOMAIN_PLATE_GREY, WorkImage } from "./ProjectImage";
 import { Reveal } from "./Reveal";
 
 // Predict's vocabulary of evidence, redrawn from its case study: kinds of
@@ -86,7 +86,7 @@ export function DomainIndex({ projects }: { projects: PortfolioProject[] }) {
               className={`isolate grid gap-1 aspect-[16/10] overflow-hidden rounded-lg transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-safe:group-hover:-translate-y-1.5 motion-reduce:transition-none ${plate.flip ? "grid-cols-[36fr_64fr]" : "grid-cols-[64fr_36fr]"}`}
             >
               {[plate.wide, plate.narrow].map((detail, i) => (
-                <div key={i} className={`overflow-hidden min-w-0 min-h-0 ${plate.flip && i === 0 ? "order-2" : ""}`}>
+                <div key={i} className={`overflow-hidden min-w-0 min-h-0 ${DOMAIN_PLATE_GREY} ${plate.flip && i === 0 ? "order-2" : ""}`}>
                   <div className="w-full h-full transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] motion-safe:group-hover:scale-[1.03] motion-reduce:transition-none">
                     {detail}
                   </div>
