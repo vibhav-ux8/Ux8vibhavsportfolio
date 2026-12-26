@@ -18,6 +18,7 @@ export const CMS_KEYS = [
   'blogPageDescription',
   'projectOrder',
   'blogOrder',
+  'blogFeatured',
   'cmsProjectsData',
   'cmsNewProjects',
   'cmsDeletedProjects',
