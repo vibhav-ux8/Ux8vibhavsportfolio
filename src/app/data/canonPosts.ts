@@ -482,7 +482,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "dog-078",
         "type": "text",
-        "content": "Svadharma School of Design seeks to explore."
+        "content": "Svadharma Design Programme seeks to explore."
       },
       {
         "id": "dog-079",
@@ -769,7 +769,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "dog-124",
         "type": "text",
-        "content": "I see Dharmic Futures, the proposed Svadharma School of Design and the Dharmic Design Pocketbook as complementary expressions of this larger inquiry. Kuteeram offers a possible place for experiential investigation of land, material culture, rural life and public needs. The article stands independently of these initiatives: its proposed framework is open to critical examination by any designer or school."
+        "content": "I see Dharmic Futures, the proposed Svadharma Design Programme and the Dharmic Design Pocketbook as complementary expressions of this larger inquiry. Kuteeram offers a possible place for experiential investigation of land, material culture, rural life and public needs. The article stands independently of these initiatives: its proposed framework is open to critical examination by any designer or school."
       },
       {
         "id": "dog-125",

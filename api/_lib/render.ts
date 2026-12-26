@@ -10,6 +10,8 @@
 
 import type { BlogPost } from '../../src/app/data/blog';
 import { DEFAULT_ABOUT_DATA } from '../../src/app/data/pageDefaults';
+import { CAREER, EDUCATION, ENGAGEMENTS, INITIATIVES, homePageContent } from '../../src/app/data/homeContent';
+import { DISCIPLINES, DOMAINS, PROJECTS, disciplineUrl, domainUrl, listedTitle } from '../../src/app/data/portfolio';
 import {
   PERSON,
   SITE_NAME,
@@ -88,25 +90,49 @@ function projectList(projects: ShareProject[]): string {
   return `<ul>\n${projects
     .map(
       (p) =>
-        `<li><article><h3><a href="/work/${encodeURIComponent(p.id)}">${escapeHtml(p.title)}</a></h3><p>${escapeHtml(p.description)}</p>${
+        `<li><article><h3><a href="/work/${encodeURIComponent(p.id)}">${escapeHtml(listedTitle(p.id, p.title))}</a></h3><p>${escapeHtml(p.description)}</p>${
           asList(p.category).length ? `<p>${escapeHtml(asList(p.category).join(', '))}</p>` : ''
         }</article></li>`,
     )
     .join('\n')}\n</ul>`;
 }
 
-export function homeHtml(store: Store, heading: string, subtitle: string, posts: BlogPost[], projects: ShareProject[]): string {
-  const about = store['cmsHomeData']?.about ?? {};
-  const aboutParas = ['paragraph1', 'paragraph2', 'paragraph3']
-    .map((k) => about[k])
-    .filter((p) => typeof p === 'string' && p.trim());
+export function homeHtml(store: Store, posts: BlogPost[], projects: ShareProject[]): string {
+  const page = homePageContent(store);
+  const titleOf = new Map(projects.map((p) => [p.id, listedTitle(p.id, p.title)]));
+  const section = (heading: string, lead: string, body: string) =>
+    `<section><h2>${escapeHtml(heading)}</h2><p>${escapeHtml(lead)}</p>${body}</section>`;
+  const entries = (items: { years: string; role: string; place: string; text?: string }[]) =>
+    `<ul>${items.map((e) => `<li>${escapeHtml(`${e.years}: ${e.role}, ${e.place}.${e.text ? ` ${e.text}` : ''}`)}</li>`).join('')}</ul>`;
   return wrap(
     [
-      `<h1>${escapeHtml(PERSON.name)}: ${escapeHtml(heading)}</h1>`,
-      `<p>${escapeHtml(subtitle)}</p>`,
-      aboutParas.length ? `<section><h2>About</h2>${aboutParas.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}<p><a href="/about">More about Vibhav</a></p></section>` : '',
-      posts.length ? `<section><h2>Writing</h2>${postList(posts)}</section>` : '',
-      projects.length ? `<section><h2>Case studies</h2>${projectList(projects)}</section>` : '',
+      `<h1>${escapeHtml(page.hero.name)}: ${escapeHtml(`${page.hero.line1} ${page.hero.line2} ${page.hero.line3}`)}</h1>`,
+      `<p>${escapeHtml(page.hero.role)}</p>`,
+      `<p>${escapeHtml(page.hero.statement)}</p>`,
+      `<section><h2>${escapeHtml(page.intro.heading)}</h2>${[page.intro.p1, page.intro.p2, page.intro.p3]
+        .map((p) => `<p>${escapeHtml(p)}</p>`)
+        .join('')}<p><a href="/about">More about Vibhav</a></p></section>`,
+      projects.length ? section(page.work.heading, page.work.lead, projectList(projects)) : '',
+      section(
+        page.dimensions.heading,
+        page.dimensions.lead,
+        `<ul>${DISCIPLINES.map((d) => `<li><a href="${disciplineUrl(d.id)}">${escapeHtml(d.name)}</a>: ${escapeHtml(d.practice.text)}</li>`).join('')}</ul>`,
+      ),
+      section(
+        page.domains.heading,
+        page.domains.lead,
+        `<ul>${DOMAINS.map((d) => `<li><a href="${domainUrl(d.id)}">${escapeHtml(d.title)}</a>: ${escapeHtml(d.statement)}</li>`).join('')}</ul>`,
+      ),
+      section(
+        page.beyond.heading,
+        page.beyond.lead,
+        `<ul>${INITIATIVES.filter((i) => titleOf.has(i.id))
+          .map((i) => `<li><a href="/work/${i.id}">${escapeHtml(titleOf.get(i.id)!)}</a> (${escapeHtml(i.role.toLowerCase())}): ${escapeHtml(`${i.text} ${i.link}`)}</li>`)
+          .join('')}</ul><p>${escapeHtml(page.beyond.note)}</p>`,
+      ),
+      posts.length ? section(page.essays.heading, page.essays.lead, postList(posts)) : '',
+      section(page.record.heading, page.record.lead, `<h3>Practice</h3>${entries(CAREER)}<h3>Education</h3>${entries(EDUCATION)}`),
+      section(page.closing.heading, page.closing.lead, `<ul>${ENGAGEMENTS.map((e) => `<li>${escapeHtml(e)}</li>`).join('')}</ul>`),
     ].join('\n'),
   );
 }
@@ -116,7 +142,15 @@ export function blogIndexHtml(title: string, description: string, posts: BlogPos
 }
 
 export function workIndexHtml(title: string, description: string, projects: ShareProject[]): string {
-  return wrap(`<h1>${escapeHtml(title)}</h1>\n<p>${escapeHtml(description)}</p>\n${projectList(projects)}`);
+  const domainOf = new Map(PROJECTS.map((p) => [p.id, p.domain]));
+  const groups = DOMAINS.map((domain) => {
+    const own = projects.filter((p) => domainOf.get(p.id) === domain.id);
+    return own.length
+      ? `<section><h2>${escapeHtml(domain.title)}</h2><p>${escapeHtml(domain.statement)}</p>${projectList(own)}</section>`
+      : '';
+  });
+  const rest = projects.filter((p) => !domainOf.has(p.id));
+  return wrap(`<h1>${escapeHtml(title)}</h1>\n<p>${escapeHtml(description)}</p>\n${groups.join('\n')}\n${projectList(rest)}`);
 }
 
 export function postHtml(post: BlogPost, related: BlogPost[]): string {

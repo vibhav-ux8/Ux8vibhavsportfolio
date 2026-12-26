@@ -62,7 +62,7 @@ export function Footer() {
             <div>
               <h3 className="font-medium mb-3">Vibhav Kamat</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Principal Product Designer specializing in AI, enterprise systems, and public-sector digital infrastructure.
+                UX8 is the design practice of Vibhav Kamat, across technology, society, culture and education.
               </p>
             </div>
 
