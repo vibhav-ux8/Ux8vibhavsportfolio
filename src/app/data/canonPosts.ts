@@ -549,6 +549,616 @@ export const canonPosts: BlogPost[] = [
     ]
   },
   {
+    "id": "canon-005",
+    "title": "The Underserved Citizen",
+    "excerpt": "On designing for people public systems fail to notice, and what that work demands.",
+    "date": "December 27, 2026",
+    "readTime": "14 min read",
+    "tags": [
+      "Public Systems",
+      "Design Philosophy",
+      "Design Education"
+    ],
+    "category": "DPI & Governance",
+    "slug": "the-underserved-citizen",
+    "image": "/blog/the-underserved-citizen/cover.jpg",
+    "content": [
+      {
+        "id": "tuc-001",
+        "type": "heading",
+        "content": "I. The Citizen I Never See",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tuc-002",
+        "type": "text",
+        "content": "Some years ago I worked on a forest monitoring system concerned with tiger protection. The work encompassed wildlife conservation, the reduction of human–animal conflict, support for forest department personnel and the monitoring of ecological activity. My contribution involved design leadership, information architecture, user experience, data visualisation and collaboration with engineers and domain specialists."
+      },
+      {
+        "id": "tuc-003",
+        "type": "text",
+        "content": "The person immediately before us in the design process was the forest department operator. Beyond that person were lives and environments that did not appear before us as users: people living near forests, agricultural communities, livestock, wildlife and the ecosystems on which they depend. The system’s interface was only one point of contact with this wider world."
+      },
+      {
+        "id": "tuc-004",
+        "type": "image",
+        "content": "/blog/the-underserved-citizen/fig-01.webp",
+        "metadata": {
+          "alt": "Diagram: the operator (immediate user) leads to the institution (action and responsibility), which leads to community and ecology (indirectly affected)",
+          "caption": "The users of an interface and the people affected by it need not be the same."
+        }
+      },
+      {
+        "id": "tuc-005",
+        "type": "text",
+        "content": "Much of my understanding of the people living around the forest came through domain experts, institutional stakeholders and my own familiarity with rural India. Direct engagement was limited. I cannot claim to have understood their experiences as fully as someone who had lived alongside them or undertaken sustained field research. That limitation is itself a central lesson of the work."
+      },
+      {
+        "id": "tuc-006",
+        "type": "text",
+        "content": "Designing for a person at a console is important, but the person affected by a decision may never see its screen. This is the relationship I examine further in [Article 006, The Operator’s Console](/blog/the-operators-console). The underserved citizen is often beyond the boundaries of the interface. We must extend the scope of our inquiry to the lives for which the system was built."
+      },
+      {
+        "id": "tuc-007",
+        "type": "text",
+        "content": "*The boundaries of the interface are not the boundaries of responsibility.*"
+      },
+      {
+        "id": "tuc-008",
+        "type": "heading",
+        "content": "II. The Intelligence We Fail to See",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tuc-009",
+        "type": "image",
+        "content": "/blog/the-underserved-citizen/fig-02.webp",
+        "metadata": {
+          "alt": "Illustration of two men building a wall of red laterite blocks at a rural house",
+          "caption": "Conceptual illustration of rural craftsmanship; not a photograph or depiction of Loka Mama."
+        }
+      },
+      {
+        "id": "tuc-010",
+        "type": "text",
+        "content": "At Kuteeram, where I am developing a small rural settlement, a shortage of labour challenged the progress of our cottage. Loka Mama, a senior mistry from the village, stepped in with remarkable self-driven effort to help build it. What stayed with me was the initiative: knowledge, responsibility and care expressed through action, not a formal qualification or an impressive designation."
+      },
+      {
+        "id": "tuc-011",
+        "type": "text",
+        "content": "The experience is modest but instructive. Rural intelligence cannot be understood simply by measuring digital literacy, formal education or economic status. People accumulate experience through cultivation, building, seasonal changes, human relationships and the repeated demands of ordinary life. It is a knowledge that is frequently practical, embodied and situated."
+      },
+      {
+        "id": "tuc-012",
+        "type": "text",
+        "content": "Their aspirations are fundamentally human: marriage, raising children, their education, grandchildren, building a house, farming, food and clothing. These aspirations are neither lesser than urban aspirations nor necessarily opposed to contemporary technology. They remind me that a design must begin with what people value, not with the lifestyle a designer assumes they should desire."
+      },
+      {
+        "id": "tuc-013",
+        "type": "text",
+        "content": "I wish to approach rural India as a place of tremendous human, cultural and ecological value. The possibility of affordable living, wellbeing, meaningful livelihoods and generational prosperity deserves serious study; it is not an assumption that every rural household already enjoys such circumstances. Inequality, insecurity and inadequate infrastructure remain real. I explore the wider rural economy in Article 012, The Village as a System."
+      },
+      {
+        "id": "tuc-014",
+        "type": "text",
+        "content": "*Digital literacy is not a measure of human intelligence.*"
+      },
+      {
+        "id": "tuc-015",
+        "type": "heading",
+        "content": "III. Not the Middle, the Margin",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tuc-016",
+        "type": "text",
+        "content": "Every design rests on assumptions: about language, the device a person possesses, the time at their disposal, the documents they can obtain and the knowledge they can bring to a task. When these assumptions go unexamined, they tend to resemble the circumstances familiar to the people making the service."
+      },
+      {
+        "id": "tuc-017",
+        "type": "text",
+        "content": "A person with a private smartphone, stable connectivity and experience of filling forms may understand a system quite differently from someone borrowing a device, choosing between work and a journey to an office, or depending on a relative to interpret an instruction. The same screen creates different demands upon different lives."
+      },
+      {
+        "id": "tuc-018",
+        "type": "image",
+        "content": "/blog/the-underserved-citizen/fig-03.webp",
+        "metadata": {
+          "alt": "Diagram: formal provision (a service exists), real capability (means, time and support), actual access (the person receives it)",
+          "caption": "Access involves more than the availability of an interface."
+        }
+      },
+      {
+        "id": "tuc-019",
+        "type": "text",
+        "content": "This is why I regard people with limited digital literacy, agricultural labourers, tribal communities, small entrepreneurs, women with limited access to technology and citizens facing complex institutions as central to design inquiry. They are not a single category. Their circumstances, abilities, aspirations and preferences differ."
+      },
+      {
+        "id": "tuc-020",
+        "type": "text",
+        "content": "The capability approach distinguishes formal provision from people’s substantive opportunities [5]. In public design, the question is not simply whether a service has been made available, but whether a person has the real means to obtain it. An accessible standard is necessary, and a path of assistance may also be necessary. I develop the distinction between equal rights and differentiated means in Article 009, Adhikāra-Bheda: Inclusion, Done Honestly."
+      },
+      {
+        "id": "tuc-021",
+        "type": "text",
+        "content": "Universal design offers an important ambition: broad usability without unnecessary adaptation [10]. But no one interface will resolve every circumstance. Multiple equally dignified pathways may be required."
+      },
+      {
+        "id": "tuc-022",
+        "type": "text",
+        "content": "*The margin is not an edge case when a right is at stake.*"
+      },
+      {
+        "id": "tuc-023",
+        "type": "heading",
+        "content": "IV. The Failures No Dashboard Shows",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tuc-024",
+        "type": "text",
+        "content": "At population scale a service can register successful enrolments, authentication events and completed transactions while overlooking people who never arrived, were turned away or abandoned the process. A dashboard cannot report what its underlying system never asks it to collect."
+      },
+      {
+        "id": "tuc-025",
+        "type": "text",
+        "content": "In 2017 the death of Santoshi Kumari in Jharkhand became a public controversy. Scroll reported the family’s account that they had been denied foodgrain after their ration card was cancelled in connection with Aadhaar linkage; officials disputed the reported cause of death [2]. The conflicting accounts should not be collapsed into a definitive causal claim. The case nevertheless demands attention to hardship, remedy and the ability of eligible households to obtain food."
+      },
+      {
+        "id": "tuc-026",
+        "type": "text",
+        "content": "*A service’s recorded activity is not the whole experience of the population.*\n**Recorded events.** Enrolment, completed transactions\n**Missing experiences.** Non-arrival, interruption, denial, abandonment\n**Institutional learning.** Investigate, correct, evaluate again"
+      },
+      {
+        "id": "tuc-027",
+        "type": "text",
+        "content": "Evidence from Muralidharan, Niehaus and Sukhtankar’s study of biometric identity requirements in welfare programmes is instructive [1]. Their working-paper abstract reports that corruption fell but legitimate beneficiaries also experienced substantial loss of access during the reforms. The authors associate adverse effects particularly with the way the transition was managed. This is neither a rejection of digital identity nor an unqualified endorsement. It is a demonstration of the importance of implementation."
+      },
+      {
+        "id": "tuc-028",
+        "type": "text",
+        "content": "In India, the National Food Security Act provides for grievance redressal structures [3]. The existence of a mechanism and a citizen’s actual ability to use it are distinct questions. This is a design question across policy, technology and administration, not merely a question about an error message."
+      },
+      {
+        "id": "tuc-029",
+        "type": "text",
+        "content": "The mathematics of small exclusions at scale is explored in Article 007, At the Scale of a Billion; the design of a reasoned adverse decision in Article 029, Removed Without a Reason."
+      },
+      {
+        "id": "tuc-030",
+        "type": "text",
+        "content": "*Count the people who were not served, not only the people who were.*"
+      },
+      {
+        "id": "tuc-031",
+        "type": "heading",
+        "content": "V. Passing the Audit, Failing the Person",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tuc-032",
+        "type": "text",
+        "content": "I have come to regard an accessibility audit as an essential but incomplete element of a public service review. A compliant screen can still form part of a service whose language, eligibility rules, documents, office hours or required actions are inaccessible to an actual person. Such a difficulty may arise before they encounter the interface, or well after they leave it."
+      },
+      {
+        "id": "tuc-033",
+        "type": "text",
+        "content": "The W3C recommends involving people in accessibility evaluation as well as evaluating conformance [4]. This is particularly useful for distinguishing a technical requirement from the experience of achieving a task. The two are complementary; one cannot replace the other."
+      },
+      {
+        "id": "tuc-034",
+        "type": "image",
+        "content": "/blog/the-underserved-citizen/fig-04.webp",
+        "metadata": {
+          "alt": "Diagram: conformance (meets standards), comprehension (understands what to do), completion (receives intended outcome)",
+          "caption": "A proposed distinction for evaluation; retain standards while examining actual use."
+        }
+      },
+      {
+        "id": "tuc-035",
+        "type": "text",
+        "content": "Consider a hypothetical citizen who has successfully opened a welfare application on a borrowed phone, but encounters a required document she cannot obtain. A technically readable form does not solve the missing document. A design team must ask whether the requirement is necessary, whether an appropriate alternative is available and whether the person knows how to proceed."
+      },
+      {
+        "id": "tuc-036",
+        "type": "text",
+        "content": "Public institutions should provide clear paths for interrupted applications, appropriate assisted access and a route to contest decisions. GOV.UK’s service manual describes assisted digital support [6]; India’s UPI123Pay shows an effort to provide payment options for feature-phone users [9]. Neither example establishes that all barriers have disappeared. They illustrate the importance of more than one route to a service."
+      },
+      {
+        "id": "tuc-037",
+        "type": "text",
+        "content": "Comprehension is equally important in transactions with lifelong consequences, as I discuss in Article 030, The Loan Card. A screen may be readable without the decision it asks a person to make being intelligible."
+      },
+      {
+        "id": "tuc-038",
+        "type": "text",
+        "content": "*Compliance is a beginning. The citizen’s experience is the test.*"
+      },
+      {
+        "id": "tuc-039",
+        "type": "heading",
+        "content": "VI. Trust Is Already There",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tuc-040",
+        "type": "text",
+        "content": "One of the things I admire about rural life is the way families and communities often depend on one another. People organise work, share knowledge and obtain assistance through relationships that are familiar to them. Trust flows through these networks; it is not something a new application can simply manufacture."
+      },
+      {
+        "id": "tuc-041",
+        "type": "text",
+        "content": "When institutions bring services to a village, they should understand the social infrastructure already present. Gram Panchayats, self-help groups, teachers, community health workers, farmer collectives, cooperatives, local entrepreneurs and community organisations can all provide valuable points of engagement. I would begin, as a design learner, with my own native village. Where relevant and welcomed, its Gram Devata or Gram Devi traditions may also help us understand the cultural fabric."
+      },
+      {
+        "id": "tuc-042",
+        "type": "image",
+        "content": "/blog/the-underserved-citizen/fig-05.webp",
+        "metadata": {
+          "alt": "Diagram: a public institution reaches the citizen experience through trusted social networks, with a separate route of direct access, and feedback returns from the citizen to the institution",
+          "caption": "Trusted networks can support access; independent routes protect choice and dignity."
+        }
+      },
+      {
+        "id": "tuc-043",
+        "type": "text",
+        "content": "Yet a village is not a single harmonious unit. Social structures may be difficult to change, and communities contain inequalities of status, caste, gender and influence. Working through a trusted network must never mean requiring an individual’s dependence on a single family, community group or gatekeeper. We must engage across sections of village society, preserve privacy and offer direct and independent access."
+      },
+      {
+        "id": "tuc-044",
+        "type": "text",
+        "content": "Institutions also need feedback that travels back from the community. The most basic requirement is listening to people regardless of stature. The MGNREGA social-audit framework provides a relevant example of formalised community involvement in examining implementation and accountability [7]. How such mechanisms work in practice must be studied, rather than assumed."
+      },
+      {
+        "id": "tuc-045",
+        "type": "text",
+        "content": "*Work with existing trust. Do not turn trust into compulsory dependency.*"
+      },
+      {
+        "id": "tuc-046",
+        "type": "heading",
+        "content": "VII. The Slow Work of Institutional Learning",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tuc-047",
+        "type": "text",
+        "content": "A large scheme is conceived with a purpose, announced, implemented and frequently measured through its reach. What interests me is the seriousness with which we observe how that purpose is actually realised over years. Policy intent, implementation and lived experience can diverge. It is that divergence which must become visible to the institution."
+      },
+      {
+        "id": "tuc-048",
+        "type": "text",
+        "content": "The absence of a primary research mindset, weak incentives for excellence and rigid social structures can make it difficult to acknowledge bad design. A designer’s role is to listen, identify failures, present evidence, offer alternatives and recognise the limits of their own authority. The work requires collaboration with the people who can change the conditions beyond the screen."
+      },
+      {
+        "id": "tuc-049",
+        "type": "image",
+        "content": "/blog/the-underserved-citizen/fig-06.webp",
+        "metadata": {
+          "alt": "Diagram: listen (across the village), observe (actual outcomes), correct (institutional response), return (assess over time), then back to listen",
+          "caption": "Proposed feedback loop: listening must lead to a response and further evaluation."
+        }
+      },
+      {
+        "id": "tuc-050",
+        "type": "text",
+        "content": "Regular field engagement, independent research, regional-language feedback, participatory evaluation, longitudinal studies and effective grievance redressal are ways to bring information back into decision-making. Ask not only how many people registered, but who completed a service, who needed help, who gave up and whether a correction actually reached them. These are proposed measures, not results from a programme I have evaluated."
+      },
+      {
+        "id": "tuc-051",
+        "type": "text",
+        "content": "Patience is essential. Every small systemic change may be painfully slow. We should study past work, anticipate foreseeable failure through immersion, observe effectiveness over time and use evidence to improve the service rather than assuming that good intentions guarantee good outcomes."
+      },
+      {
+        "id": "tuc-052",
+        "type": "text",
+        "content": "This relation to time is as significant in systems design as it is in designing with the land; I explore it in Article 013, The Long Clock of the Land."
+      },
+      {
+        "id": "tuc-053",
+        "type": "text",
+        "content": "*Excellence must be rewarded by evidence of human benefit.*"
+      },
+      {
+        "id": "tuc-054",
+        "type": "heading",
+        "content": "VIII. Aucitya and the Dignity of the Citizen",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tuc-055",
+        "type": "text",
+        "content": "The citizen comes first. I use the idea of *aucitya*, appropriateness, as a contemporary design lens: a decision must be appropriate to the dignity of the people we intend to serve, their capabilities and circumstances, and the consequences it may bring. Its wider philosophical context is discussed in [Article 004, Designing from Our Own Ground](/blog/designing-from-our-own-ground)."
+      },
+      {
+        "id": "tuc-056",
+        "type": "text",
+        "content": "An urban designer must not mistake unfamiliarity with software for a lack of intelligence, or limited economic resources for cultural backwardness. The aim is not to impose our own aspirations upon the people we encounter, but to recognise their aspirations and the means by which they may realise them."
+      },
+      {
+        "id": "tuc-057",
+        "type": "text",
+        "content": "*Aucitya as an interpretive lens for consequential public design.*\n**Dignity.** Who is served?\n**Appropriateness.** What fits this circumstance?\n**Consequence.** What does it enable or prevent?"
+      },
+      {
+        "id": "tuc-058",
+        "type": "text",
+        "content": "Gandhi’s talisman asks us to consider whether a contemplated action will benefit the poorest and weakest person we have encountered and restore some control over their life [8]. For me, this is not a substitute for evidence or public rights. It is a moral discipline that can accompany research, standards and accountability."
+      },
+      {
+        "id": "tuc-059",
+        "type": "text",
+        "content": "Human beings will have their human difficulties. A good design should not depend on everyone behaving flawlessly. I would like it to create conditions in which the best of human intentions have a greater chance of prevailing. Through immersion we may cultivate an intuitive sense of likely difficulties, but intuition must remain open to evidence, disagreement and correction."
+      },
+      {
+        "id": "tuc-060",
+        "type": "text",
+        "content": "The accomplishment of design is not merely the elimination of friction. Some safeguards, deliberations and respectful human encounters are valuable. The deeper question is whether the arrangements we make support agency, care and justice."
+      },
+      {
+        "id": "tuc-061",
+        "type": "text",
+        "content": "*Good design should give the best of human intentions a greater chance of prevailing.*"
+      },
+      {
+        "id": "tuc-062",
+        "type": "heading",
+        "content": "IX. Five Duties of Consequential Inclusion",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tuc-063",
+        "type": "text",
+        "content": "I propose these five duties as a way of examining public-service design. They are a contemporary synthesis of my professional and personal reflections, not a validated instrument. Their purpose is to move beyond nominal inclusion toward an enquiry into the conditions through which people can genuinely benefit."
+      },
+      {
+        "id": "tuc-064",
+        "type": "text",
+        "content": "*Proposed framework for consequential inclusion; requires field evaluation.*\n**Visibility.** Identify people missing from the system’s view.\n**Immersion.** Learn everyday realities, relationships and constraints.\n**Capability.** Create practical, dignified routes to access.\n**Dignity.** Respect individual intelligence, choice and agency.\n**Accountability.** Follow consequences and correction over time."
+      },
+      {
+        "id": "tuc-065",
+        "type": "text",
+        "content": "The duties are related. Visibility without immersion risks reducing people to categories. Immersion without respect can become intrusive. Capability without dignity can impose a dependency that diminishes autonomy. Accountability without real feedback can measure the wrong things. The framework must therefore be applied with people, not merely to them."
+      },
+      {
+        "id": "tuc-066",
+        "type": "text",
+        "content": "To test its usefulness, a team could examine a service journey alongside community participants and staff, identify unresolved barriers and agree on measurable outcomes. Compare different affected groups and avoid collection of unnecessary personal data. A successful review would need to examine whether alterations actually increase access, and whether they introduce new harms elsewhere."
+      },
+      {
+        "id": "tuc-067",
+        "type": "text",
+        "content": "This framework concerns inclusion; for the design of institutional operator interfaces I propose complementary duties in [Article 006, The Operator’s Console](/blog/the-operators-console)."
+      },
+      {
+        "id": "tuc-068",
+        "type": "heading",
+        "content": "X. Society as the Extended Campus",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tuc-069",
+        "type": "text",
+        "content": "Design education cannot be restricted to the geography of a campus. A school may be rooted in one place, but the realities for which its students will design are dispersed across the society. Students must learn to enter different environments with curiosity, patience and humility."
+      },
+      {
+        "id": "tuc-070",
+        "type": "text",
+        "content": "I would like a foundational form of immersion to begin in a student’s own native village or a community they can engage with responsibly. Learning should include the ordinary routines of life: cooking, washing, watering fields, understanding the work of artisans and families, observing how people care for each other and for the earth. Participation should be invited, respectful and proportionate; the community is not a laboratory."
+      },
+      {
+        "id": "tuc-071",
+        "type": "image",
+        "content": "/blog/the-underserved-citizen/fig-07.webp",
+        "metadata": {
+          "alt": "Diagram: the design school as a learning anchor, connected to villages, public institutions, farms and ecology, and artisans and families",
+          "caption": "The school as an anchor for learning across communities, institutions and environments."
+        }
+      },
+      {
+        "id": "tuc-072",
+        "type": "text",
+        "content": "The learner must engage beyond the most visible and influential people, seek multiple perspectives and make their assumptions explicit. They should understand household economies, infrastructure, institutional processes, languages, and the relationship between labour, time and resources. They should return after the intervention to learn what it enabled and what it did not."
+      },
+      {
+        "id": "tuc-073",
+        "type": "text",
+        "content": "The student should be assessed not merely on the elegance of a portfolio, but on the quality of primary research, ethical judgement, the accuracy of the problem framing and the willingness to revise a design. These concerns extend the educational arguments in [Article 002, Training Designers for the Rooms That Matter](/blog/training-designers-for-the-rooms-that-matter) and [Article 003, The First Teachers](/blog/the-first-teachers)."
+      },
+      {
+        "id": "tuc-074",
+        "type": "text",
+        "content": "I want a designer formed through this education to become someone who values the beauty of community life and care for the earth."
+      },
+      {
+        "id": "tuc-075",
+        "type": "text",
+        "content": "*The village is not the subject of a field visit. It can be a teacher.*"
+      },
+      {
+        "id": "tuc-076",
+        "type": "heading",
+        "content": "XI. Studio Brief: When the Machine Says No",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tuc-077",
+        "type": "text",
+        "content": "**Proposed eight-week studio, Svadharma Design Programme.** A fictional household has received a notice that its eligibility for a public benefit is in question after a data mismatch. The challenge is to design a clear and humane process through which a person can understand the issue, obtain assistance and seek correction or review. The scenario is hypothetical, not a claim about a specific current scheme."
+      },
+      {
+        "id": "tuc-078",
+        "type": "text",
+        "content": "**Weeks 1–2:** Study publicly available programme information, existing grievance mechanisms and accessibility requirements. Map the end-to-end service journey, consult suitable community-facing practitioners, and identify who might be missing from existing service metrics."
+      },
+      {
+        "id": "tuc-079",
+        "type": "image",
+        "content": "/blog/the-underserved-citizen/fig-08.webp",
+        "metadata": {
+          "alt": "Diagram: research (map exclusion), design (explain and assist), evaluate (test comprehension), review (correct and learn), then back to research",
+          "caption": "The fictional studio sequence is a proposal, not an existing programme."
+        }
+      },
+      {
+        "id": "tuc-080",
+        "type": "text",
+        "content": "**Weeks 3–5:** Develop several possible notice and support concepts, in relevant languages and accessible formats. Distinguish pending verification, confirmed ineligibility and technical failure. Make clear which information is required, how to seek assistance and how the outcome may be reviewed, without providing legal advice."
+      },
+      {
+        "id": "tuc-081",
+        "type": "text",
+        "content": "**Weeks 6–8:** Test fictional scenarios with consent, using non-sensitive synthetic records. Evaluate comprehension, ability to identify a next step, accessibility, time and effort, and perceived dignity. Present unresolved constraints and recommendations to a panel of design and domain reviewers."
+      },
+      {
+        "id": "tuc-082",
+        "type": "text",
+        "content": "The deliverables are a service blueprint, a decision-notice prototype, a proposed evaluation and an ethical reflection. The work should be reviewed with policy specialists before any real implementation. The broader argument for reasoned decisions is developed in Article 029, Removed Without a Reason."
+      },
+      {
+        "id": "tuc-083",
+        "type": "heading",
+        "content": "XII. Studio Brief: A Path That Does Not End",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tuc-084",
+        "type": "text",
+        "content": "**Proposed six-week studio.** A hypothetical citizen is unable to complete an authentication-dependent service at a local counter. Students investigate how a responsible institution might support a person when a standard path fails, without weakening legitimate safeguards or requiring unnecessary disclosure."
+      },
+      {
+        "id": "tuc-085",
+        "type": "text",
+        "content": "**Weeks 1–2:** Observe or simulate service journeys, review applicable public guidance and understand how users communicate uncertainty or ask for help. Seek approval and consent before fieldwork. Use synthetic data and do not collect biometrics, credentials or real welfare records."
+      },
+      {
+        "id": "tuc-086",
+        "type": "image",
+        "content": "/blog/the-underserved-citizen/fig-09.webp",
+        "metadata": {
+          "alt": "Diagram: standard path (service attempt), failure recognised (clear explanation), assistance and review (approved recovery path)",
+          "caption": "Conceptual teaching model; not operational authentication guidance."
+        }
+      },
+      {
+        "id": "tuc-087",
+        "type": "text",
+        "content": "**Weeks 3–4:** Co-design several accessible explanations and appropriate assistance concepts. Make an approved alternative or independent review understandable, rather than proposing a universal authentication bypass. Consult relevant institutional and technical specialists about what is actually permitted."
+      },
+      {
+        "id": "tuc-088",
+        "type": "text",
+        "content": "**Weeks 5–6:** Evaluate whether participants understand the issue, the available next step and the limits of the prototype. Examine both the experience of the citizen and the workload of the person assisting them. Reflect on privacy, error recovery and unequal access to intermediaries."
+      },
+      {
+        "id": "tuc-089",
+        "type": "text",
+        "content": "In these two studios, the design object is a public service and the student’s ethical formation is as important as the prototype. When we take the experience of the underserved citizen seriously, we begin to see design as a responsibility toward the conditions of human life. We can only fulfil that responsibility through the patient work of learning, listening and returning to the people for whom we design."
+      },
+      {
+        "id": "tuc-090",
+        "type": "text",
+        "content": "*A public service is not complete when the screen works, but when the person can act.*"
+      },
+      {
+        "id": "tuc-091",
+        "type": "heading",
+        "content": "References",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tuc-092",
+        "type": "text",
+        "content": "[1] Muralidharan, K., Niehaus, P. & Sukhtankar, S. (2025). Identity Verification Standards in Welfare Programs: Experimental Evidence from India. Review of Economics and Statistics, 107(2), 372–392. Working-paper abstract and published-version details. [nber.org](https://www.nber.org/papers/w26744)"
+      },
+      {
+        "id": "tuc-093",
+        "type": "text",
+        "content": "[2] Scroll.in (16 October 2017). Report on Santoshi Kumari and the denial of foodgrains in Jharkhand. The report describes competing accounts of the cause of death. [scroll.in](https://scroll.in/article/854225/denied-food-because-she-did-not-have-aadhaar-linked-ration-card-jharkhand-girl-dies-of-starvation)"
+      },
+      {
+        "id": "tuc-094",
+        "type": "text",
+        "content": "[3] Government of India. National Food Security Act, 2013, especially sections 14–16 (grievance redressal and State Food Commission). [prsindia.org](https://prsindia.org/files/bills_acts/acts_parliament/2013/national-food-security-act-2013.pdf)"
+      },
+      {
+        "id": "tuc-095",
+        "type": "text",
+        "content": "[4] W3C Web Accessibility Initiative. Involving Users in Evaluating Web Accessibility. [w3.org](https://www.w3.org/WAI/test-evaluate/involving-users/)"
+      },
+      {
+        "id": "tuc-096",
+        "type": "text",
+        "content": "[5] Robeyns, I. & Byskov, M. F. The Capability Approach. Stanford Encyclopedia of Philosophy. [plato.stanford.edu](https://plato.stanford.edu/entries/capability-approach/)"
+      },
+      {
+        "id": "tuc-097",
+        "type": "text",
+        "content": "[6] Government Digital Service. Designing assisted digital support. GOV.UK Service Manual. [gov.uk](https://www.gov.uk/service-manual/helping-people-to-use-your-service/designing-assisted-digital)"
+      },
+      {
+        "id": "tuc-098",
+        "type": "text",
+        "content": "[7] Ministry of Rural Development, Government of India. MGNREGA FAQs, chapter 13: transparency, accountability, social audit, vigilance and grievance redressal. [s3waas.gov.in](https://cdnbbsr.s3waas.gov.in/s3c3614206a443012045cfd75d2600af2d/uploads/2025/07/20250704789913422.pdf)"
+      },
+      {
+        "id": "tuc-099",
+        "type": "text",
+        "content": "[8] Gandhi, M. K. Gandhi’s Talisman (1948); reproduced with attribution to Mahatma Gandhi: The Last Phase, vol. II, p. 65. [mkgandhi.org](https://www.mkgandhi.org/gquots1.php)"
+      },
+      {
+        "id": "tuc-100",
+        "type": "text",
+        "content": "[9] Reserve Bank of India (8 March 2022). Launch of UPI123Pay for feature-phone users and DigiSaathi. [rbi.org.in](https://www.rbi.org.in/SCRIPTs/BS_PressReleaseDisplay.aspx?prid=53385)"
+      },
+      {
+        "id": "tuc-101",
+        "type": "text",
+        "content": "[10] Center for Universal Design, North Carolina State University. Principles of Universal Design. [design.ncsu.edu](https://design.ncsu.edu/wp-content/uploads/2022/11/principles-of-universal-design.pdf)"
+      },
+      {
+        "id": "tuc-102",
+        "type": "heading",
+        "content": "Research and authorship note",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tuc-103",
+        "type": "text",
+        "content": "The forest monitoring and Kuteeram accounts are first-person recollections supplied by the author. Direct engagement with forest-edge residents was limited; no formal impact evaluation is claimed. The welfare case remains contested. The five duties and studio briefs are proposals. Illustrations are conceptual and AI-generated, not documentary depictions. Articles 007, 009, 012, 013, 029 and 030, mentioned in the text, are not yet published on this site."
+      }
+    ]
+  },
+  {
     "id": "canon-004",
     "title": "Designing from Our Own Ground",
     "excerpt": "On whether India has a design imagination of its own: reading satyam, śivam, sundaram, ṛta, rasa and lokasaṅgraha as working design lenses, not as decoration.",
