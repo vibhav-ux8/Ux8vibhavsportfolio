@@ -21,9 +21,19 @@ uniform vec2 uWalker;           // in cells
 const float CELL = ${CELL}, CHAMBER = ${CHAMBER}.;
 /** The whole maze turns a very little, one way and back. */
 mat2 sway() { return turn(.035 * sin(uTime * .05)); }
+/**
+ * How the maze gives way to the cursor: it swells beneath it, ripples run outwards
+ * as over water, and the whole leans a little the same way.
+ */
+vec2 give(vec2 p) {
+  vec2 to = p - uPointer;
+  float d2 = dot(to, to), d = sqrt(d2);
+  float ripple = .013 * sin(d * 24. - uTime * 5.) * exp(-d2 * 3.5) * smoothstep(0., .14, d) / max(d, .001);
+  return uEnergy * (to * (.42 * exp(-d2 * 7.) + ripple) + uPointer * .035);
+}
 /** How far the first unfolding has reached a place. It starts from the walker. */
 float shown(vec2 m, float chance) {
-  return smoothstep(0., 1., uOpen * 5.2 - length(m - uWalker) * .085 - chance * 1.1);
+  return smoothstep(0., 1., uOpen * (5.2 + 3. * uOpen) - length(m - uWalker) * .085 - chance * 1.1);
 }
 `,
   ground: `
@@ -43,7 +53,10 @@ vec3 ground(vec2 p, vec2 uv) {
 
   c += vec3(.010, .110, .105) * exp(-dot(p, p) * 1.8);
 
-  vec2 m = p * sway() / CELL;
+  // The lines and the walker are moved by give(); find the place that was moved here.
+  vec2 q = p;
+  if (uEnergy > .001) for (int i = 0; i < 6; i++) q = p - give(q);
+  vec2 m = q * sway() / CELL;
   float r = length(m), ring = r < CHAMBER ? CHAMBER - 1. : floor(r);
   float turnOf = fract(atan(m.y, m.x) / TAU);
   float n = cells(ring), a = turnOf * n, at = floor(a), fa = a - at, wide = TAU * r / n;
@@ -94,12 +107,12 @@ vec3 ground(vec2 p, vec2 uv) {
   // Gold is laid over the turquoise rather than added to it, or it would turn green.
   float gild = 1. - exp(-(light * 1.15 + warm * .42) * calm * floorShade);
   c = mix(c, mix(vec3(.62, .40, .10), lamp, min(1., light * 1.6)), gild);
-  c += calm * floorShade * vec3(.03, .12, .11) * touch;
+  c += calm * floorShade * vec3(.05, .20, .18) * touch;
   // Walls.
   float thick = 1.15 + .35 * light + .2 * warm;
   float line = clamp((thick * .5 - wall * px) * uRatio + .5, 0., 1.) * min(1., thick * uRatio);
   float field = .42 + .26 * noise(m * .11 + uTime * .03) + .26 * exp(-away * 1.6);
-  vec3 stone = vec3(.40, .58, .54) * (field + .6 * touch);
+  vec3 stone = vec3(.40, .58, .54) * (field + 1.1 * touch);
   stone += vec3(.62, .30, .06) * warm * .6 + vec3(1., .62, .26) * light * 1.2;
   c = mix(c, c + stone * calm, line * grown);
   // A little of the lamp hangs in the air above the walls.
@@ -110,7 +123,8 @@ vec3 ground(vec2 p, vec2 uv) {
 vec2 stood(float i) { return texelFetch(uTrail, ivec2(int(i), 0), 0).xy; }
 vec2 curve(float id, float t) {
   float s = clamp(t, 0., 1.) * ${TRAIL - 1}., i = min(floor(s), ${TRAIL - 2}.);
-  return sway() * mix(stood(i), stood(i + 1.), s - i) * CELL;
+  vec2 p = sway() * mix(stood(i), stood(i + 1.), s - i) * CELL;
+  return p + give(p);
 }
 void ink(float id, float t, vec2 p, out vec4 colour, out float width) {
   float fresh = exp((t - 1.) * 9.);
@@ -122,6 +136,7 @@ void ink(float id, float t, vec2 p, out vec4 colour, out float width) {
   dots: `
 void dot_(float id, out vec2 p, out vec4 colour, out float size) {
   p = sway() * uWalker * CELL;
+  p += give(p);
   colour = vec4(1., .99, .95, smoothstep(0., .08, uOpen));
   size = max(7., .048 * uUnit) * (.5 + .5 * smoothstep(0., .12, uOpen));
 }`,
