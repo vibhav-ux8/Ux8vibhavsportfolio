@@ -2,7 +2,9 @@
 //
 // It is a round maze: rings of cells about an open chamber, with more cells in
 // a ring the further out it lies. It is a perfect maze, so exactly one way joins
-// any two places. The walker does not know that way. It tries side passages,
+// any two places. It never keeps its shape for long: here a wall slides open and there
+// another slides shut, always so that it stays a perfect maze, and never across the way
+// the walker is on. The walker does not know that way. It tries side passages,
 // meets their ends, turns back, and goes on until it stands in the chamber;
 // then it sets out again for somewhere else.
 //
@@ -11,17 +13,20 @@
 const TAU = Math.PI * 2;
 export const CHAMBER = 3; // radius of the open middle
 export const RINGS = 46;
+const INNER = 16; // the walker stays inside this ring, clear of the words however the maze turns
 export const CELL = 0.047; // one cell in art units
 export const TRAIL = 1000; // points of the way walked that stay visible
 const STEP = 0.2; // distance between two points of the way
 const PACE = 5.2; // cells a second on a straight run
+const CHANGES = 8; // walls that open, and as many that close, in a second
+const SLIDE = 2.6; // seconds a wall takes
 
 /** Cells in a ring. The shader uses the same formula. */
 const cellsIn = (ring: number) => 12 * 2 ** Math.max(0, Math.ceil(Math.log2((TAU * (ring + 0.5)) / 18)));
 export const WIDEST = cellsIn(RINGS - 1);
 
 export interface Moment {
-  /** One RGBA texel for each cell: open inwards, open to the cell before, light, memory. */
+  /** One RGBA texel for each cell: how far open inwards and to the cell before, nothing, memory. */
   map: Uint8Array;
   /** The way just walked as x, y pairs, oldest first. */
   trail: Float32Array;
@@ -56,27 +61,29 @@ export function createMaze(seed = 11) {
     }
     return list;
   };
-  /** The part of the tile that is clear of the words. The walker stays inside it. */
-  const inView = (cell: number) => {
-    const r = (ringOf(cell) + 0.5) * CELL, a = angleOf(cell);
-    return Math.abs(r * Math.cos(a)) < 0.92 && r * Math.sin(a) < 0.92 && r * Math.sin(a) > -0.6;
-  };
+  const inside = (cell: number) => ringOf(cell) < INNER;
 
   // Three ways leave the chamber, and each grows its own third of the maze: first
-  // the part in view, then the rest, which only frames it.
+  // the part the walker uses, then the rest, which only frames it.
   const joined = new Map<number, number[]>([[0, []]]);
+  const towards = new Map<number, number>(); // the next cell on the way to the chamber
   const join = (a: number, b: number) => {
     if (!joined.has(b)) joined.set(b, []);
     joined.get(a)!.push(b);
     joined.get(b)!.push(a);
+    towards.set(b, a);
   };
   const doors = [2, 10, 18].map((i) => CHAMBER * WIDEST + i);
   for (const door of doors) join(0, door);
-  const third = new Map(doors.map((door, i) => [door, i]));
-  for (const allowed of [inView, () => true]) {
-    const growing = doors.map((_, i) => [...third].filter(([, own]) => own === i).map(([cell]) => cell));
+  /** The way out of the chamber that leads to a cell. */
+  const doorOf = (cell: number) => {
+    while (towards.get(cell)) cell = towards.get(cell)!;
+    return cell;
+  };
+  for (const allowed of [inside, () => true]) {
+    const growing = doors.map((door) => [...joined.keys()].filter((cell) => cell && doorOf(cell) === door));
     while (growing.some((list) => list.length)) {
-      growing.forEach((list, own) => {
+      growing.forEach((list) => {
         if (!list.length) return;
         // Mostly on from the newest cell, which winds; now and then from an old one, which branches.
         const i = random() < 0.82 ? list.length - 1 : Math.floor(random() * list.length);
@@ -84,22 +91,65 @@ export function createMaze(seed = 11) {
         if (!free.length) { list.splice(i, 1); return; }
         const next = pick(free);
         join(list[i], next);
-        third.set(next, own);
         list.push(next);
       });
     }
   }
-  const places = [...joined.keys()].filter((cell) => cell && inView(cell) && ringOf(cell) > 10);
+  const places = [...joined.keys()].filter((cell) => inside(cell) && ringOf(cell) > 8);
+  const changing = [...joined.keys()].filter((cell) => cell && ringOf(cell) < 32); // the rest is hardly seen
 
   const map = new Uint8Array(WIDEST * RINGS * 4);
-  for (const [cell, others] of joined) {
-    if (!cell) continue;
-    const ring = ringOf(cell), n = cellsIn(ring);
-    for (const other of others) {
-      if (ringOf(other) < ring) map[cell * 4] = 255;
-      else if (ringOf(other) === ring && other % WIDEST === ((cell % WIDEST) + n - 1) % n) map[cell * 4 + 1] = 255;
+  /** Where the map keeps the wall between two cells. */
+  const wallOf = (a: number, b: number) => {
+    if (ringOf(a) !== ringOf(b)) return Math.max(a, b) * 4;
+    const n = cellsIn(ringOf(a));
+    return ((a % WIDEST) === ((b % WIDEST) + 1) % n ? a : b) * 4 + 1;
+  };
+  for (const [cell, next] of towards) map[wallOf(cell, next)] = 255;
+
+  // Changing the maze. A new opening closes a ring of passages, and closing any one
+  // passage of that ring makes the maze perfect again.
+  const sliding = new Map<number, { opens: boolean; since: number }>();
+  const walked = new Map<number, number>(); // wall: the last point of the way that goes through it
+  const change = (now: number, safe: number) => {
+    const a = pick(changing), b = pick(beside(a));
+    if (!b || joined.get(a)!.includes(b) || sliding.has(wallOf(a, b))) return;
+    const up = (cell: number) => {
+      const list = [cell];
+      while (cell) list.push((cell = towards.get(cell)!));
+      return list;
+    };
+    const fromB = up(b), known = new Set(fromB);
+    const wayA = up(a);
+    const meet = wayA.find((cell) => known.has(cell))!;
+    const kept = inside(a) && inside(b); // the inner part must stay whole by itself
+    const choices: [number, number][] = [];
+    for (const [start, list] of [[a, wayA], [b, fromB]] as const) {
+      for (const cell of list) {
+        if (cell === meet) break;
+        const next = towards.get(cell)!, wall = wallOf(cell, next);
+        if (!next || sliding.has(wall) || (walked.get(wall) ?? -1) > safe) continue;
+        if (kept === (inside(cell) && inside(next))) choices.push([start, cell]);
+      }
     }
-  }
+    if (!choices.length) return;
+    const [start, cut] = pick(choices);
+    const old = towards.get(cut)!;
+    for (const [one, other] of [[cut, old], [old, cut]]) joined.set(one, joined.get(one)!.filter((cell) => cell !== other));
+    joined.get(a)!.push(b);
+    joined.get(b)!.push(a);
+    // What was cut off now reaches the chamber through the new opening.
+    let cell = start, next = start === a ? b : a;
+    for (;;) {
+      const before = towards.get(cell)!;
+      towards.set(cell, next);
+      if (cell === cut) break;
+      next = cell;
+      cell = before;
+    }
+    sliding.set(wallOf(a, b), { opens: true, since: now });
+    sliding.set(wallOf(cut, old), { opens: false, since: now });
+  };
 
   const wayBetween = (from: number, to: number) => {
     const back = new Map([[to, to]]);
@@ -116,7 +166,7 @@ export function createMaze(seed = 11) {
   const wayInto = (cell: number, from: number, left: number): number[] => {
     let best: number[] = [];
     if (left > 1) for (const next of joined.get(cell)!) {
-      if (next === from || !inView(next)) continue;
+      if (next === from || !inside(next)) continue;
       const way = wayInto(next, cell, left - 1);
       if (way.length > best.length) best = way;
     }
@@ -127,6 +177,7 @@ export function createMaze(seed = 11) {
   let raw: { x: number; y: number; cell: number }[] = [];
   let way: { x: number; y: number; at: number }[] = [];
   let r = 0, a = 0, here = 0;
+  let gone = 0; // points already forgotten
   const put = () => {
     const ring = Math.floor(r), n = cellsIn(ring);
     const cell = ring < CHAMBER ? 0 : ring * WIDEST + (Math.floor((a / TAU) * n + n) % n);
@@ -144,6 +195,7 @@ export function createMaze(seed = 11) {
   };
   const near = (angle: number) => a + ((((angle - a) % TAU) + TAU * 1.5) % TAU) - Math.PI;
   const go = (cell: number) => {
+    walked.set(wallOf(here, cell), gone + raw.length);
     if (!cell) slide(1.6, a);
     else if (!here) {
       // Once round the chamber before setting out again.
@@ -164,8 +216,8 @@ export function createMaze(seed = 11) {
     if (here) route = wayBetween(here, 0);
     else {
       // Somewhere far, and not back where it came from.
-      const last = third.get(arrived);
-      const options = Array.from({ length: 14 }, () => pick(places)).filter((cell) => third.get(cell) !== last);
+      const last = doorOf(arrived);
+      const options = Array.from({ length: 14 }, () => pick(places)).filter((cell) => doorOf(cell) !== last);
       const routes = options.map((cell) => wayBetween(0, cell)).filter((w) => w.length < 280);
       route = routes.sort((p, q) => q.length - p.length)[0] ?? wayBetween(0, pick(places));
     }
@@ -173,7 +225,7 @@ export function createMaze(seed = 11) {
       if (i) go(cell);
       if (!cell || i < 1 || i + 1 >= route.length || !route[i - 1]) return;
       for (const side of joined.get(cell)!) {
-        if (side === route[i - 1] || side === route[i + 1] || !side || !inView(side) || random() > 0.3) continue;
+        if (side === route[i - 1] || side === route[i + 1] || !side || !inside(side) || random() > 0.3) continue;
         const tried = wayInto(side, cell, 11);
         tried.forEach(go);
         tried.reverse().slice(1).forEach(go);
@@ -200,27 +252,34 @@ export function createMaze(seed = 11) {
       way.push(p);
     }
   };
-  here = pick(places.filter((cell) => ringOf(cell) > 15));
+  here = pick(places.filter((cell) => ringOf(cell) > 12));
   r = ringOf(here) + 0.5;
   a = angleOf(here);
   put();
 
   const trail = new Float32Array(TRAIL * 2);
-  const lit = new Map<number, number>();
   const visited = new Map<number, number>();
-  let head = 0, remembered = 0;
-
-  /** Lets light run on through the passages from one cell. */
-  const shine = (cell: number, from: number, strength: number) => {
-    lit.set(cell, (lit.get(cell) ?? 0) + strength);
-    if (strength > 0.004) for (const next of joined.get(cell)!) if (next !== from) shine(next, cell, strength * 0.8);
-  };
+  let head = 0, remembered = 0, due = -1;
 
   /** Where things stand at a time in seconds. Time only runs forward. */
   return (time: number): Moment => {
-    while (!way.length || way[way.length - 1].at < time + 1) extend();
-    while (way[head + 1].at <= time) head++;
+    const reach = (to: number) => {
+      while (!way.length || way[way.length - 1].at < to + 1) extend();
+      while (way[head + 1].at <= to) head++;
+    };
+    if (due < 0) due = time;
+    for (; due <= time; due += 1 / CHANGES) {
+      reach(due);
+      // The last stretch walked stays open too, so that nothing closes at the walker's heels.
+      change(due, gone + head - 250);
+    }
+    reach(time);
     const f = (time - way[head].at) / (way[head + 1].at - way[head].at);
+    for (const [wall, { opens, since }] of sliding) {
+      const t = Math.min(1, Math.max(0, (time - since) / SLIDE)), eased = t * t * (3 - 2 * t);
+      map[wall] = 255 * (opens ? eased : 1 - eased);
+      if (t === 1) sliding.delete(wall);
+    }
 
     for (; remembered <= head; remembered++) visited.set(raw[remembered].cell, way[remembered].at);
     for (const [cell, at] of visited) {
@@ -228,17 +287,6 @@ export function createMaze(seed = 11) {
       map[cell * 4 + 3] = memory * 255;
       if (memory < 0.004) visited.delete(cell);
     }
-
-    for (const cell of lit.keys()) map[cell * 4 + 2] = 0;
-    lit.clear();
-    const window = 5, share = new Map<number, number>();
-    for (let i = -window; i <= window + 1; i++) {
-      const weight = window + 1 - Math.abs(i - f);
-      const p = raw[Math.max(0, head + i)];
-      if (weight > 0) share.set(p.cell, (share.get(p.cell) ?? 0) + weight / (window + 1) ** 2);
-    }
-    for (const [cell, weight] of share) shine(cell, -1, weight);
-    for (const [cell, light] of lit) map[cell * 4 + 2] = Math.min(255, light * 255);
 
     const p = way[head], q = way[head + 1];
     const walker: [number, number] = [p.x + (q.x - p.x) * f, p.y + (q.y - p.y) * f];
@@ -255,6 +303,8 @@ export function createMaze(seed = 11) {
       raw = raw.slice(cut);
       head -= cut;
       remembered -= cut;
+      gone += cut;
+      for (const [wall, at] of walked) if (at < gone) walked.delete(wall);
     }
     return { map, trail, walker };
   };
