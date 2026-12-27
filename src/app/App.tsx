@@ -16,7 +16,6 @@ import NewBlogPost from "./pages/NewBlogPost";
 import { AdminViewProvider } from "./contexts/AdminViewContext";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import { CMSProvider } from "./contexts/CMSContext";
-import { initializeStorage } from "./lib/supabase";
 
 const NotFound = () => (
   <div className="min-h-screen flex items-center justify-center">
@@ -31,11 +30,6 @@ const NotFound = () => (
 );
 
 export default function App() {
-  useEffect(() => {
-    // Initialize Supabase storage bucket on app load
-    initializeStorage();
-  }, []);
-
   return (
     <BrowserRouter>
       <ThemeProvider>
