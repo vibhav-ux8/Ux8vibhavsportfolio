@@ -63,6 +63,12 @@ export const ESSAYS: Record<string, EssayEntry> = {
     themes: ['judgement', 'public', 'leadership'],
     projects: ['predict', 'svadharma-school-of-design'],
   },
+  'the-underserved-citizen': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['public', 'education', 'philosophy'],
+    projects: ['aranya', 'kuteeram', 'svadharma-school-of-design'],
+  },
   'designing-from-our-own-ground': {
     conceptualImages: true,
     type: 'Essay',
