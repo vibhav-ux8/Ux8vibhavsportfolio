@@ -57,6 +57,12 @@ export const SERIES: Record<string, { title: string; introduction: string }> = {
 };
 
 export const ESSAYS: Record<string, EssayEntry> = {
+  'at-the-scale-of-a-billion': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['public', 'judgement', 'education'],
+    projects: ['svadharma-school-of-design'],
+  },
   'the-operators-console': {
     conceptualImages: true,
     type: 'Essay',
