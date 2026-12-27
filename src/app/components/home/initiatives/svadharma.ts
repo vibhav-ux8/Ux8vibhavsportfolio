@@ -34,9 +34,14 @@ vec4 cell(float ring, float at) {
   return texelFetch(uMap, ivec2(mod(at + n, n), ring), 0);
 }
 vec3 ground(vec2 p, vec2 uv) {
-  vec3 c = mix(vec3(.012, .078, .068), vec3(.030, .160, .134), smoothstep(-.05, 1.05, uv.y));
+  // Turquoise laid on like paint, in washes of deeper and greener blue.
+  float wash = noise(p * 1.5 + vec2(noise(p * 2.3 + 4.), noise(p * 2.1 + 9.)) * 1.6 + uTime * .012);
+  float grain = noise(p * vec2(9., 5.) + wash * 4.);
+  vec3 c = mix(vec3(.000, .150, .185), vec3(.010, .470, .490), smoothstep(-.05, .85, uv.y));
+  c *= .74 + .42 * wash + .10 * grain;
+  c = mix(c, c.rbg * vec3(1., 1.04, .94), .5 * smoothstep(.3, .8, noise(p * 1.1 + 20.)));
 
-  c += vec3(.012, .050, .040) * exp(-dot(p, p) * 1.8);
+  c += vec3(.010, .110, .105) * exp(-dot(p, p) * 1.8);
 
   vec2 m = p * sway() / CELL;
   float r = length(m), ring = r < CHAMBER ? CHAMBER - 1. : floor(r);
@@ -85,17 +90,20 @@ vec3 ground(vec2 p, vec2 uv) {
   float warm = lit.y * grown;
   // Floors: dark, warm where the walker has been, bright where its lamp reaches.
   float floorShade = 1. - .5 * exp(-wall * wall * 12.);
-  vec3 lamp = vec3(1., .74, .36);
-  c += calm * floorShade * (lamp * light * .50 + vec3(.200, .175, .055) * warm + vec3(.03, .10, .08) * touch);
+  vec3 lamp = vec3(1., .70, .24);
+  // Gold is laid over the turquoise rather than added to it, or it would turn green.
+  float gild = 1. - exp(-(light * 1.15 + warm * .42) * calm * floorShade);
+  c = mix(c, mix(vec3(.62, .40, .10), lamp, min(1., light * 1.6)), gild);
+  c += calm * floorShade * vec3(.03, .12, .11) * touch;
   // Walls.
   float thick = 1.15 + .35 * light + .2 * warm;
   float line = clamp((thick * .5 - wall * px) * uRatio + .5, 0., 1.) * min(1., thick * uRatio);
   float field = .42 + .26 * noise(m * .11 + uTime * .03) + .26 * exp(-away * 1.6);
-  vec3 stone = vec3(.40, .66, .54) * (field + .6 * touch);
-  stone += vec3(.62, .52, .26) * warm * .65 + lamp * light * 1.1;
+  vec3 stone = vec3(.40, .58, .54) * (field + .6 * touch);
+  stone += vec3(.62, .30, .06) * warm * .6 + vec3(1., .62, .26) * light * 1.2;
   c = mix(c, c + stone * calm, line * grown);
   // A little of the lamp hangs in the air above the walls.
-  c += calm * vec3(1., .78, .42) * (.22 * exp(-away * away * 160.) + .11 * exp(-away * away * 11.)) * smoothstep(0., .2, uOpen);
+  c += calm * vec3(1., .52, .14) * (.26 * exp(-away * away * 160.) + .11 * exp(-away * away * 11.)) * smoothstep(0., .2, uOpen);
   return c;
 }`,
   lines: `
@@ -106,9 +114,9 @@ vec2 curve(float id, float t) {
 }
 void ink(float id, float t, vec2 p, out vec4 colour, out float width) {
   float fresh = exp((t - 1.) * 9.);
-  float a = smoothstep(0., .35, t) * (.22 + .45 * fresh) * mix(.2, 1., hush(p));
+  float a = smoothstep(0., .35, t) * (.30 + .40 * fresh) * mix(.2, 1., hush(p));
   a *= shown(p * sway() / CELL, .5);
-  colour = vec4(mix(vec3(.86, .70, .36), vec3(1., .90, .66), fresh), a);
+  colour = vec4(mix(vec3(1., .50, .08), vec3(1., .66, .34), fresh), a);
   width = 1. + .5 * fresh;
 }`,
   dots: `
