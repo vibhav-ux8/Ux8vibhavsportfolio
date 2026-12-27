@@ -24,7 +24,7 @@ export const DEFAULT_HOME_PAGE = {
     leadership: 'Led the central design team at Pinaca Technologies: a design system shared by its security products, common documentation standards, and six designers mentored.',
     practice: 'Investigation platforms, a lunisolar calendar, a laterite cottage, a dining table. The materials change. The method does not.',
     research: 'Reading Indian philosophical traditions for their methods as much as their conclusions, and allowing projects to correct the theory.',
-    education: 'Mentoring in practice, essays on how designers are formed, a course in development and a proposal for a design programme.',
+    education: 'Mentoring in practice, essays on how designers are formed, and a proposal for a design programme.',
   },
   initiatives: {
     heading: 'Independent Initiatives',
@@ -32,7 +32,7 @@ export const DEFAULT_HOME_PAGE = {
   },
   work: {
     heading: 'Selected Work & Research',
-    lead: 'Six projects across the range of the practice, each introduced by the idea it pursues.',
+    lead: 'Eight projects across the range of the practice, each introduced by the idea it pursues.',
   },
   dimensions: {
     heading: 'Dimensions of Practice',
@@ -41,11 +41,6 @@ export const DEFAULT_HOME_PAGE = {
   domains: {
     heading: 'Four Domains of Inquiry',
     lead: 'The disciplines are how I practise design. The domains are where: the intellectual and societal territories the work belongs to. The projects are the evidence.',
-  },
-  beyond: {
-    heading: 'Beyond the Practice of Design',
-    lead: 'Five initiatives form one line of research. Philosophy proposes, a field tests, and what survives becomes something that can be taught. Then the teaching asks new questions of the philosophy.',
-    note: 'These are inquiries in progress. Nothing here is an operating institution or a validated method, and each is described at the stage it has reached.',
   },
   essays: {
     heading: 'Essays & Publications',
@@ -69,40 +64,6 @@ export function homePageContent(store: Record<string, any>): HomePageContent {
     Object.entries(DEFAULT_HOME_PAGE).map(([section, text]) => [section, { ...text, ...(saved[section] ?? {}) }]),
   ) as HomePageContent;
 }
-
-/** The five initiatives, in the order the diagram draws them, left to right. */
-export const INITIATIVES = [
-  {
-    id: 'dharmic-futures',
-    role: 'Philosophical inquiry',
-    text: 'Asks what design becomes when it is reasoned from Indian philosophy, and labels every idea by the kind of claim it makes.',
-    link: 'Its concepts must survive a project before they are kept.',
-  },
-  {
-    id: 'dharmic-design-pocketbook',
-    role: 'Philosophical and pedagogical exploration',
-    text: 'Turns that vocabulary into 108 sūtras short enough to be read aloud in a studio.',
-    link: 'Its use with students is still to be tested.',
-  },
-  {
-    id: 'kuteeram',
-    role: 'Potential field laboratory',
-    text: 'Tests the five elements as a planning tool on real land, with a local crew and laterite.',
-    link: 'Field studios for design students are proposed here.',
-  },
-  {
-    id: 'svadharma-school-of-design',
-    role: 'Educational philosophy and institutional design',
-    text: 'Works out how judgement might be formed: observe, practise, reflect, return.',
-    link: 'A proposal, without students or accreditation.',
-  },
-  {
-    id: 'ideas-power-and-policy',
-    role: 'Curriculum development and civic education',
-    text: 'Plans a course on how an idea becomes an institution, a rule and a daily life.',
-    link: 'Storyboarded and sourced. Not yet taught.',
-  },
-];
 
 /** The professional record, for the homepage, the About page and the crawler pages. */
 export const CAREER = [

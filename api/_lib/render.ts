@@ -12,7 +12,7 @@ import type { BlogPost } from '../../src/app/data/blog';
 import { CAREER_NOTES, EDUCATION_NOTES, LEADERSHIP, PROPOSITIONS, RESEARCH_STAGES, STAGES, aboutPageContent } from '../../src/app/data/aboutContent';
 import { britishDate, essayEntry, seriesOf, themeName, THEMES, themeUrl } from '../../src/app/data/journal';
 import { INDEPENDENT_INITIATIVES } from '../../src/app/data/independentInitiatives';
-import { CAREER, EDUCATION, ENGAGEMENTS, INITIATIVES, homePageContent } from '../../src/app/data/homeContent';
+import { CAREER, EDUCATION, ENGAGEMENTS, homePageContent } from '../../src/app/data/homeContent';
 import { DISCIPLINES, DOMAINS, PROJECTS, disciplineUrl, domainUrl, listedTitle } from '../../src/app/data/portfolio';
 import {
   PERSON,
@@ -100,7 +100,6 @@ function projectList(projects: ShareProject[]): string {
 
 export function homeHtml(store: Store, posts: BlogPost[], projects: ShareProject[]): string {
   const page = homePageContent(store);
-  const titleOf = new Map(projects.map((p) => [p.id, listedTitle(p.id, p.title)]));
   const section = (heading: string, lead: string, body: string) =>
     `<section><h2>${escapeHtml(heading)}</h2><p>${escapeHtml(lead)}</p>${body}</section>`;
   const entries = (items: { years: string; role: string; place: string; text?: string }[]) =>
@@ -131,13 +130,6 @@ export function homeHtml(store: Store, posts: BlogPost[], projects: ShareProject
         page.domains.heading,
         page.domains.lead,
         `<ul>${DOMAINS.map((d) => `<li><a href="${domainUrl(d.id)}">${escapeHtml(d.title)}</a>: ${escapeHtml(d.statement)}</li>`).join('')}</ul>`,
-      ),
-      section(
-        page.beyond.heading,
-        page.beyond.lead,
-        `<ul>${INITIATIVES.filter((i) => titleOf.has(i.id))
-          .map((i) => `<li><a href="/work/${i.id}">${escapeHtml(titleOf.get(i.id)!)}</a> (${escapeHtml(i.role.toLowerCase())}): ${escapeHtml(`${i.text} ${i.link}`)}</li>`)
-          .join('')}</ul><p>${escapeHtml(page.beyond.note)}</p>`,
       ),
       posts.length ? section(page.essays.heading, page.essays.lead, postList(posts)) : '',
       section(page.record.heading, page.record.lead, `<h3>Practice</h3>${entries(CAREER)}<h3>Education</h3>${entries(EDUCATION)}`),

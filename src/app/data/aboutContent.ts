@@ -105,8 +105,8 @@ export const DEFAULT_ABOUT_PAGE = {
     heading: 'Research, Philosophy & Education',
     lead: 'Professional work left me with questions it could not answer by itself. What should a designer understand before being trusted with a public system? Which traditions can that understanding draw on? How is judgement formed?',
     p1: 'Dharmic Futures is where I study the concepts, and the Dharmic Design Pocketbook condenses them into sūtras for the studio. Kuteeram puts ideas on real land, with a building crew and a material that answer back.',
-    p2: 'The Svadharma Design Programme asks how designers might be formed by work of this kind. Ideas, Power, and Policy plans one course in that direction. Teaching, in turn, will show which of the concepts are of use to anyone else.',
-    p3: 'So far I have taught within practice, by mentoring designers at work. The programme and the course are proposals, and I would like to develop them with institutions, scholars and practitioners.',
+    p2: 'The Svadharma Design Programme asks how designers might be formed by work of this kind. Teaching, in turn, will show which of the concepts are of use to anyone else.',
+    p3: 'So far I have taught within practice, by mentoring designers at work. The programme is a proposal, and I would like to develop it with institutions, scholars and practitioners.',
   },
   record: {
     heading: 'Education and Credentials',
@@ -184,11 +184,11 @@ export const CAPABILITIES: { field: 'form' | 'direction' | 'intelligence'; disci
   { field: 'intelligence', disciplines: ['ai-product-design', 'agentic-ai-interfaces', 'human-ai-interaction', 'explainable-ai'] },
 ];
 
-/** The five initiatives by the stage each has reached. */
+/** The initiatives by the stage each has reached. */
 export const RESEARCH_STAGES = [
   { stage: 'Ongoing research', projects: ['dharmic-futures'], text: 'Concepts under study. Each must survive a project before it is kept.' },
   { stage: 'Work in development', projects: ['dharmic-design-pocketbook', 'kuteeram'], text: 'The final edition is being merged, and the first cottage is under construction. Neither has yet been used for teaching.' },
-  { stage: 'Proposed education', projects: ['svadharma-school-of-design', 'ideas-power-and-policy'], text: 'A programme in formation, without students or accreditation, and a course that is storyboarded but not yet taught.' },
+  { stage: 'Proposed education', projects: ['svadharma-school-of-design'], text: 'A programme in formation, without students or accreditation.' },
 ] as const;
 
 /** What each qualification covered. Same order as EDUCATION in homeContent.ts. */

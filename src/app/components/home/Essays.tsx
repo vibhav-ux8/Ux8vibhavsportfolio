@@ -45,7 +45,7 @@ export function Essays({ projects }: { projects: PortfolioProject[] }) {
 }
 
 function Essay({ post, lead, projects, next }: { post: BlogPost; lead: boolean; projects: PortfolioProject[]; next?: BlogPost }) {
-  const project = projects.find((p) => p.id === essayEntry(post).projects[0]);
+  const project = essayEntry(post).projects.flatMap((id) => projects.find((p) => p.id === id) ?? [])[0];
   const link = "underline decoration-1 decoration-foreground/30 underline-offset-[5px] hover:decoration-foreground transition-colors duration-500";
   return (
     <li className="border-t border-border">

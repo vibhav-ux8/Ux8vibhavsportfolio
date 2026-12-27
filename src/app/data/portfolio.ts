@@ -127,9 +127,14 @@ export interface PortfolioEntry {
   disciplines: DisciplineId[];
   /** Only what the case study itself states. Leave out when it states nothing. */
   status?: string;
+  /**
+   * Leaves the project out of the homepage and the Work page. Its case study
+   * keeps its address, and the essays and the About page can still link to it.
+   */
+  offList?: boolean;
   /** Signature projects lead their domain. */
   featured?: boolean;
-  /** For signature projects on the homepage: what kind of work it is, and the question it pursues. */
+  /** For projects on the homepage: what kind of work it is, and the question it pursues. */
   kind?: string;
   inquiry?: string;
   /** Base name of the images in public/work (<image>-640.webp, -1400.webp). */
@@ -176,6 +181,8 @@ export const PROJECTS: PortfolioEntry[] = [
       'ui-ux', 'product-design', 'strategic-design', 'ai-product-design', 'explainable-ai',
       'design-systems', 'decision-platforms',
     ],
+    kind: 'Professional project, with Pinaca Technologies',
+    inquiry: 'The important signal is usually quiet, and the noise is not.',
     image: 'immune',
     alt: 'Three overlapping circles: social media intelligence, AI analytics and risk detection',
     span: 4,
@@ -302,6 +309,8 @@ export const PROJECTS: PortfolioEntry[] = [
     domain: 'culture',
     disciplines: ['product-design'],
     status: 'In production',
+    kind: 'Furniture and digital fabrication',
+    inquiry: 'Furniture for a coast that moves with every monsoon.',
     image: 'the-vyasa-table',
     alt: 'Dimensioned drawing of the table’s crossed wooden legs',
     span: 4,
@@ -315,6 +324,9 @@ export const PROJECTS: PortfolioEntry[] = [
     domain: 'culture',
     disciplines: ['product-design', 'visual-design'],
     status: 'Research and rules complete',
+    featured: true,
+    kind: 'Game design',
+    inquiry: 'Most games reward gathering. Here even merit is weight.',
     image: 'kashi',
     alt: 'Line drawing of the city of Kāśī at night, with a boat crossing the river below the ghats',
     span: 12,
@@ -330,7 +342,7 @@ export const PROJECTS: PortfolioEntry[] = [
     status: 'First piece in production',
     image: 'spiritual-light-arts',
     alt: 'Digital study of a pierced brass-coloured disc, lit from behind',
-    span: 3,
+    span: 4,
     ratio: '4 / 5',
   },
   {
@@ -343,11 +355,12 @@ export const PROJECTS: PortfolioEntry[] = [
     status: 'First edition complete',
     image: 'bharat-fabric-atlas',
     alt: 'Concept image of Lambani embroidery with mirrors and cowrie shells on red cloth',
-    span: 6,
+    span: 8,
     ratio: '8 / 5',
   },
   {
     id: 'srijanalaya',
+    offList: true,
     title: 'Srujanalaya',
     description: 'A digital house for a community of makers.',
     year: '2026',
@@ -361,8 +374,12 @@ export const PROJECTS: PortfolioEntry[] = [
   },
 
   // 04 Design Philosophy, Education & Futures
+  // Dharmic Futures, Srujanalaya and the Svadharma Design Programme have their
+  // own tiles on the homepage (independentInitiatives.ts), so they are off the
+  // project lists.
   {
     id: 'dharmic-futures',
+    offList: true,
     title: 'Dharmic Futures',
     description: 'An inquiry into design from our own philosophical ground.',
     year: '2026',
@@ -379,6 +396,7 @@ export const PROJECTS: PortfolioEntry[] = [
   },
   {
     id: 'svadharma-school-of-design',
+    offList: true,
     title: 'Svadharma Design Programme',
     titleWins: true,
     description: 'A proposal for how designers could be formed.',
@@ -401,10 +419,11 @@ export const PROJECTS: PortfolioEntry[] = [
     year: '2026',
     domain: 'philosophy',
     disciplines: ['ui-ux', 'product-design', 'decision-platforms'],
+    featured: true,
     image: 'rajmandala',
     alt: 'Three overlapping circles: strategic philosophy, data and visualisation, and geopolitical intelligence',
-    span: 5,
-    ratio: '1 / 1',
+    span: 7,
+    ratio: '4 / 3',
   },
   {
     id: 'dharmic-design-pocketbook',
@@ -414,13 +433,16 @@ export const PROJECTS: PortfolioEntry[] = [
     domain: 'philosophy',
     disciplines: ['visual-design'],
     status: 'Final edition being merged',
+    kind: 'Book, typography and pedagogy',
+    inquiry: 'Design books explain. Few accompany.',
     image: 'dharmic-design-pocketbook',
     alt: 'The book’s hundred line figures laid out in rows',
     span: 5,
-    ratio: '4 / 3',
+    ratio: '4 / 5',
   },
   {
     id: 'ideas-power-and-policy',
+    offList: true,
     title: 'Ideas, Power, and Policy',
     description: 'A video course on how ideas become the rules we live by.',
     year: 'In development',
@@ -469,6 +491,7 @@ export function listedTitle(id: string, cmsTitle = ''): string {
 }
 
 /**
+ * Every project with a case study, including those off the project lists.
  * @param cms The CMS projects, or null while it loads or if it is unreachable.
  */
 export function buildPortfolio(cms: CmsProject[] | null): PortfolioProject[] {
@@ -502,6 +525,9 @@ export function buildPortfolio(cms: CmsProject[] | null): PortfolioProject[] {
 
   return [...listed, ...unlisted].filter((p) => !saved.get(p.id)?.archived);
 }
+
+/** The projects shown on the homepage and the Work page. */
+export const isListed = (id: string) => !PROJECTS.find((e) => e.id === id)?.offList;
 
 export const domainById = (id?: string | null) => DOMAINS.find((d) => d.id === id);
 export const disciplineById = (id?: string | null) => DISCIPLINES.find((d) => d.id === id);
