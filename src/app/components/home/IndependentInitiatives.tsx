@@ -10,7 +10,7 @@ import { LivingArt } from "./initiatives/LivingArt";
 const GROUND: Record<InitiativeId, string> = {
   dharmic: "bg-[#05060d]",
   srujanalaya: "bg-[#2a080a]",
-  svadharma: "bg-[#04545a]",
+  svadharma: "bg-[#1b1d1f]",
 };
 
 /** Three initiatives beyond the portfolio, each a drawing that never repeats. */

@@ -14,9 +14,6 @@ export interface World {
    * its colour (alpha is opacity) and width in CSS pixels.
    */
   lines?: string;
-  /** Optional dots: `void dot_(float id, out vec2 p, out vec4 colour, out float size)`. */
-  dots?: string;
-  dotCount?: number;
   /** Lines on a full-size and on a small tile. */
   count?: [number, number];
   segments?: number;
@@ -112,28 +109,6 @@ void main() {
   colour = vec4(vInk.rgb * a, a);
 }`;
 
-const DOT_VERTEX = `
-out vec4 vInk;
-out float vRadius;
-void main() {
-  vec2 p; vec4 c; float size;
-  dot_(float(gl_VertexID), p, c, size);
-  vInk = c;
-  vRadius = size * uRatio * .5;
-  gl_PointSize = vRadius * 2. + 2.;
-  gl_Position = vec4((p * uUnit + uCentre) / uSize * 2. - 1., 0, 1);
-}`;
-
-const DOT_FRAGMENT = `
-in vec4 vInk;
-in float vRadius;
-out vec4 colour;
-void main() {
-  float d = length(gl_PointCoord - .5) * (vRadius * 2. + 2.);
-  float a = clamp(vRadius + .5 - d, 0., 1.) * vInk.a;
-  colour = vec4(vInk.rgb * a, a);
-}`;
-
 type Uniforms = Record<string, number | number[]>;
 
 export interface Stage {
@@ -185,7 +160,6 @@ export function createStage(canvas: HTMLCanvasElement, world: World, lost: () =>
 
   const ground = program(GROUND_VERTEX, world.ground + GROUND_FRAGMENT);
   const lines = world.lines ? program(world.lines + LINE_VERTEX, LINE_FRAGMENT) : null;
-  const dots = world.dots ? program(world.lines + world.dots + DOT_VERTEX, DOT_FRAGMENT) : null;
   // Every position comes from the shaders, so there are no buffers to fill.
   gl.bindVertexArray(gl.createVertexArray());
   gl.enable(gl.BLEND);
@@ -200,7 +174,7 @@ export function createStage(canvas: HTMLCanvasElement, world: World, lost: () =>
   if (mind) {
     texture(0);
     texture(1);
-    for (const each of [ground, lines, dots]) each?.sample({ uMap: 0, uTrail: 1 });
+    for (const each of [ground, lines]) each?.sample({ uMap: 0, uTrail: 1 });
   }
 
   let w = 0, h = 0, ratio = 1, sharpness = 2;
@@ -234,10 +208,6 @@ export function createStage(canvas: HTMLCanvasElement, world: World, lost: () =>
     if (lines) {
       lines.use(shared);
       gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 2 * (segments + 1), count);
-    }
-    if (dots) {
-      dots.use(shared);
-      gl.drawArrays(gl.POINTS, 0, world.dotCount!);
     }
   };
 
