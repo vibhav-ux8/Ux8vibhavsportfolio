@@ -9,6 +9,7 @@ import type { BlogPost } from '../../src/app/data/blog';
 import { publishedEssays } from '../../src/app/data/journal';
 import { DEFAULT_WORK_DESC } from '../../src/app/data/pageDefaults';
 import { projectId, publicAnonKey } from '../../utils/supabase/info';
+import { blockText, writtenCaseStudy } from '../../src/app/data/writtenCaseStudies';
 
 export const SITE_NAME = 'Vibhav Kamat';
 const CMS_BASE = `https://${projectId}.supabase.co/functions/v1/make-server-79e7cc1a`;
@@ -81,7 +82,10 @@ export interface ShareProject {
   /** Written case-study sections, where the project has them. */
   sections?: { heading: string; text: string }[];
   /** Images in the case study, with what they show where known. */
-  images?: { url: string; caption?: string }[];
+  images?: { url: string; caption?: string; alt?: string }[];
+  coverAlt?: string;
+  /** Further facts about the project, such as who it was made with. */
+  details?: { label: string; value: string }[];
 }
 
 async function fetchWithTimeout(input: string, init: RequestInit = {}): Promise<Response> {
@@ -191,6 +195,23 @@ function caseStudySections(p: any): { heading: string; text: string }[] {
     });
   }
   return sections;
+}
+
+/** For a case study kept in writtenCaseStudies.ts, what its own page says. */
+export function withWrittenPage(project: ShareProject | undefined): ShareProject | undefined {
+  const written = writtenCaseStudy(project?.id);
+  if (!project || !written) return project;
+  const { title, description, category, year, role, details, coverImage, coverAlt, shareImage, sectionsData } = written;
+  return {
+    ...project, title, description, category, year, role, details, coverAlt,
+    image: shareImage,
+    source: coverImage,
+    sections: sectionsData.map((s) => ({ heading: s.title, text: s.content.flatMap(blockText).join('\n\n') })),
+    images: sectionsData
+      .flatMap((s) => s.content)
+      .flatMap((b) => (b.type === 'figures' ? b.images : []))
+      .map(({ src, alt, caption }) => ({ url: `${src}.webp`, alt, caption })),
+  };
 }
 
 /** One case study as a visitor sees it, or undefined if it's deleted or missing. */

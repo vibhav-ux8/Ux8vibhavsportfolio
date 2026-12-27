@@ -229,12 +229,13 @@ export function projectHtml(project: ShareProject, origin: string): string {
     asList(project.category).length ? `<li>Sector: ${escapeHtml(asList(project.category).join(', '))}</li>` : '',
     asList(project.sector).length ? `<li>Discipline: ${escapeHtml(asList(project.sector).join(', '))}</li>` : '',
     project.tags?.length ? `<li>Topics: ${escapeHtml(project.tags.join(', '))}</li>` : '',
+    ...(project.details ?? []).map((d) => `<li>${escapeHtml(d.label)}: ${escapeHtml(d.value)}</li>`),
   ].filter(Boolean);
   const cover = absoluteUrl(project.source ?? project.image, origin);
   const sections = (project.sections ?? []).map((s) => `<section><h2>${escapeHtml(s.heading)}</h2>${paragraphs(s.text)}</section>`);
   const images = (project.images ?? []).map(
     (img, i) =>
-      `<figure><img src="${escapeHtml(img.url)}" alt="${escapeHtml(img.caption ?? `${project.title}, case study image ${i + 1}`)}" loading="lazy" />${
+      `<figure><img src="${escapeHtml(img.url)}" alt="${escapeHtml(img.alt ?? img.caption ?? `${project.title}, case study image ${i + 1}`)}" loading="lazy" />${
         img.caption ? `<figcaption>${escapeHtml(img.caption)}</figcaption>` : ''
       }</figure>`,
   );
@@ -244,7 +245,7 @@ export function projectHtml(project: ShareProject, origin: string): string {
       `<header><h1>${escapeHtml(project.title)}</h1><p>${escapeHtml(project.description)}</p>`,
       `<p>Case study by <a href="/about" rel="author">${escapeHtml(PERSON.name)}</a></p></header>`,
       facts.length ? `<ul>${facts.join('')}</ul>` : '',
-      cover ? `<figure><img src="${escapeHtml(cover)}" alt="${escapeHtml(project.title)} cover" /></figure>` : '',
+      cover ? `<figure><img src="${escapeHtml(cover)}" alt="${escapeHtml(project.coverAlt ?? `${project.title} cover`)}" /></figure>` : '',
       ...sections,
       ...images,
       `</article>`,

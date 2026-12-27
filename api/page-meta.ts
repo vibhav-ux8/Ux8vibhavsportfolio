@@ -35,6 +35,7 @@ import {
   publicPosts,
   publicProjects,
   text,
+  withWrittenPage,
   type ShareProject,
 } from './_lib/site';
 import {
@@ -149,7 +150,7 @@ export async function metaFor(segments: string[], origin: string): Promise<PageM
   }
 
   if (section === 'work' && item) {
-    const project = findProject(item, built, store);
+    const project = withWrittenPage(findProject(item, built, store));
     if (!project) return null;
     return {
       title: project.title,

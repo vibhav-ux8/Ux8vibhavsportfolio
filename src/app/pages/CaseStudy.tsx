@@ -1,6 +1,9 @@
 import { useParams, Link, Navigate } from "react-router";
 import { getProjectById } from "../data/projects";
 import { isGeneratedCover } from "../data/generatedCovers";
+import { withWritten, writtenCaseStudy, type CaseStudyImage } from "../data/writtenCaseStudies";
+import { WrittenBlockView, isWrittenBlock } from "../components/work/WrittenBlockView";
+import { usePageTitle } from "../components/usePageTitle";
 import { ArrowLeft, ArrowUp, Layers, ThumbsUp, Heart, Mail, Save, Type, Image as ImageIcon, Video, Trash2, Upload } from "lucide-react";
 import { ArrowsOut, ArrowsIn, CaretLeft, CaretRight, Plus, Minus } from "@phosphor-icons/react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
@@ -85,15 +88,21 @@ export default function CaseStudy() {
   const [currentSlide, setCurrentSlide] = useState<number>(0);
   const [isCarouselFullscreen, setIsCarouselFullscreen] = useState(false);
   const [zoomLevel, setZoomLevel] = useState(1);
+  /** Set only for pictures opened from writtenCaseStudies.ts. */
+  const [fullscreenAlt, setFullscreenAlt] = useState("");
   const scrollTimeoutRef = useRef<NodeJS.Timeout | null>(null);
   const fullscreenContainerRef = useRef<HTMLDivElement>(null);
 
-  const project = id ? getProjectById(id, store) : undefined;
+  const project = id ? withWritten(getProjectById(id, store)) : undefined;
+  const written = writtenCaseStudy(project?.id);
+  usePageTitle(written?.title);
   const [editableProject, setEditableProject] = useState(project);
 
   useEffect(() => {
-    setEditableProject(id ? getProjectById(id, store) : undefined);
+    setEditableProject(id ? withWritten(getProjectById(id, store)) : undefined);
   }, [id, store]);
+
+  useEffect(() => setFullscreenAlt(""), [id]);
 
   const handleSaveChanges = async () => {
     if (!project || !editableProject) return;
@@ -463,9 +472,37 @@ export default function CaseStudy() {
     setZoomLevel(prev => Math.max(prev - 0.25, 0.5)); // Min 0.5x zoom
   };
 
+  // Pictures from writtenCaseStudies.ts carry small lettering, so the viewer lets
+  // the reader zoom in and move around them in both directions.
+  const openWrittenImage = (image: CaseStudyImage) => {
+    setFullscreenImage(`${image.src}.webp`);
+    setFullscreenAlt(image.alt);
+    setIsCarouselFullscreen(false);
+    setIsFullscreen(true);
+  };
+
   const handleResetZoom = () => {
     setZoomLevel(1);
   };
+
+  // Keep the middle of the picture in view while zooming, and let Escape close it.
+  useEffect(() => {
+    const box = fullscreenContainerRef.current;
+    if (!isFullscreen || !fullscreenAlt || !box) return;
+    box.scrollLeft = (box.scrollWidth - box.clientWidth) / 2;
+  }, [zoomLevel, isFullscreen, fullscreenAlt]);
+
+  useEffect(() => {
+    if (!isFullscreen || !fullscreenAlt) return;
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") setIsFullscreen(false); };
+    const { overflow } = document.body.style;
+    document.body.style.overflow = "hidden";
+    window.addEventListener("keydown", onKey);
+    return () => {
+      document.body.style.overflow = overflow;
+      window.removeEventListener("keydown", onKey);
+    };
+  }, [isFullscreen, fullscreenAlt]);
 
   // Reset zoom when opening fullscreen
   useEffect(() => {
@@ -503,7 +540,7 @@ export default function CaseStudy() {
   const coverSrc = editableProject?.coverImage || (project as any)?.coverImage || editableProject?.thumbnail || project.thumbnail;
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className={`min-h-screen bg-background ${written ? "font-sans-iast" : ""}`}>
       <Navigation />
       
       {/* Reading Progress Bar */}
@@ -524,7 +561,7 @@ export default function CaseStudy() {
               <div className="absolute inset-0">
                 <EditableImage editable={false}
                   src={coverSrc}
-                  alt={editableProject?.title || project.title}
+                  alt={written?.coverAlt || editableProject?.title || project.title}
                   className="w-full h-full object-cover"
                   onReplace={(newUrl) => updateProjectField("coverImage", newUrl)}
                   onDelete={() => updateProjectField("coverImage", "")}
@@ -641,6 +678,12 @@ export default function CaseStudy() {
                       rows={2}
                     />
                   </div>
+                  {written?.details.map(({ label, value }) => (
+                    <div key={label} className="space-y-2">
+                      <p className="text-[11px] uppercase tracking-[0.2em] text-white/50 font-bold">{label}</p>
+                      <p className="text-[22px] md:text-[24px] font-semibold tracking-[-0.02em] text-white">{value}</p>
+                    </div>
+                  ))}
                 </motion.div>
               </div>
             </div>
@@ -1305,7 +1348,7 @@ export default function CaseStudy() {
                       .map((block: any) => (
                         <div key={block.id}>
                           {/* Admin View - Editable */}
-                          {isAdminView && (
+                          {isAdminView && !isWrittenBlock(block) && (
                             <div className="group relative bg-muted/20 border border-border/50 rounded-xl p-6">
                               {block.type === "text" && (
                                 <div>
@@ -1372,6 +1415,8 @@ export default function CaseStudy() {
                               )}
                             </div>
                           )}
+
+                          {isWrittenBlock(block) && <WrittenBlockView block={block} onOpen={openWrittenImage} />}
 
                           {/* Public View - Read-only */}
                           {!isAdminView && (
@@ -1613,7 +1658,7 @@ export default function CaseStudy() {
                       .map((block: any) => (
                         <div key={block.id}>
                           {/* Admin View - Editable */}
-                          {isAdminView && (
+                          {isAdminView && !isWrittenBlock(block) && (
                             <div className="group relative bg-muted/20 border border-border/50 rounded-xl p-6">
                               {block.type === "text" && (
                                 <div>
@@ -1680,6 +1725,8 @@ export default function CaseStudy() {
                               )}
                             </div>
                           )}
+
+                          {isWrittenBlock(block) && <WrittenBlockView block={block} onOpen={openWrittenImage} />}
 
                           {/* Public View - Read-only */}
                           {!isAdminView && (
@@ -1815,7 +1862,7 @@ export default function CaseStudy() {
                       .map((block: any) => (
                         <div key={block.id}>
                           {/* Admin View - Editable */}
-                          {isAdminView && (
+                          {isAdminView && !isWrittenBlock(block) && (
                             <div className="group relative bg-muted/20 border border-border/50 rounded-xl p-6">
                               {block.type === "text" && (
                                 <div>
@@ -1882,6 +1929,8 @@ export default function CaseStudy() {
                               )}
                             </div>
                           )}
+
+                          {isWrittenBlock(block) && <WrittenBlockView block={block} onOpen={openWrittenImage} />}
 
                           {/* Public View - Read-only */}
                           {!isAdminView && (
@@ -2123,7 +2172,7 @@ export default function CaseStudy() {
                       .map((block: any) => (
                         <div key={block.id}>
                           {/* Admin View - Editable */}
-                          {isAdminView && (
+                          {isAdminView && !isWrittenBlock(block) && (
                             <div className="group relative bg-muted/20 border border-border/50 rounded-xl p-6">
                               {block.type === "text" && (
                                 <div>
@@ -2190,6 +2239,8 @@ export default function CaseStudy() {
                               )}
                             </div>
                           )}
+
+                          {isWrittenBlock(block) && <WrittenBlockView block={block} onOpen={openWrittenImage} />}
 
                           {/* Public View - Read-only */}
                           {!isAdminView && (
@@ -2376,7 +2427,7 @@ export default function CaseStudy() {
                       .map((block: any) => (
                         <div key={block.id}>
                           {/* Admin View - Editable */}
-                          {isAdminView && (
+                          {isAdminView && !isWrittenBlock(block) && (
                             <div className="group relative bg-muted/20 border border-border/50 rounded-xl p-6">
                               {block.type === "text" && (
                                 <div>
@@ -2443,6 +2494,8 @@ export default function CaseStudy() {
                               )}
                             </div>
                           )}
+
+                          {isWrittenBlock(block) && <WrittenBlockView block={block} onOpen={openWrittenImage} />}
 
                           {/* Public View - Read-only */}
                           {!isAdminView && (
@@ -2578,7 +2631,7 @@ export default function CaseStudy() {
                       .map((block: any) => (
                         <div key={block.id}>
                           {/* Admin View - Editable */}
-                          {isAdminView && (
+                          {isAdminView && !isWrittenBlock(block) && (
                             <div className="group relative bg-muted/20 border border-border/50 rounded-xl p-6">
                               {block.type === "text" && (
                                 <div>
@@ -2645,6 +2698,8 @@ export default function CaseStudy() {
                               )}
                             </div>
                           )}
+
+                          {isWrittenBlock(block) && <WrittenBlockView block={block} onOpen={openWrittenImage} />}
 
                           {/* Public View - Read-only */}
                           {!isAdminView && (
@@ -2786,7 +2841,7 @@ export default function CaseStudy() {
                       .map((block: any) => (
                         <div key={block.id}>
                           {/* Admin View - Editable */}
-                          {isAdminView && (
+                          {isAdminView && !isWrittenBlock(block) && (
                             <div className="group relative bg-muted/20 border border-border/50 rounded-xl p-6">
                               {block.type === "text" && (
                                 <div>
@@ -2853,6 +2908,8 @@ export default function CaseStudy() {
                               )}
                             </div>
                           )}
+
+                          {isWrittenBlock(block) && <WrittenBlockView block={block} onOpen={openWrittenImage} />}
 
                           {/* Public View - Read-only */}
                           {!isAdminView && (
@@ -2988,7 +3045,7 @@ export default function CaseStudy() {
                       .map((block: any) => (
                         <div key={block.id}>
                           {/* Admin View - Editable */}
-                          {isAdminView && (
+                          {isAdminView && !isWrittenBlock(block) && (
                             <div className="group relative bg-muted/20 border border-border/50 rounded-xl p-6">
                               {block.type === "text" && (
                                 <div>
@@ -3055,6 +3112,8 @@ export default function CaseStudy() {
                               )}
                             </div>
                           )}
+
+                          {isWrittenBlock(block) && <WrittenBlockView block={block} onOpen={openWrittenImage} />}
 
                           {/* Public View - Read-only */}
                           {!isAdminView && (
@@ -3191,7 +3250,7 @@ export default function CaseStudy() {
                       .map((block: any) => (
                         <div key={block.id}>
                           {/* Admin View - Editable */}
-                          {isAdminView && (
+                          {isAdminView && !isWrittenBlock(block) && (
                             <div className="group relative bg-muted/20 border border-border/50 rounded-xl p-6">
                               {block.type === "text" && (
                                 <div>
@@ -3258,6 +3317,8 @@ export default function CaseStudy() {
                               )}
                             </div>
                           )}
+
+                          {isWrittenBlock(block) && <WrittenBlockView block={block} onOpen={openWrittenImage} />}
 
                           {/* Public View - Read-only */}
                           {!isAdminView && (
@@ -3450,7 +3511,7 @@ export default function CaseStudy() {
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0.9, opacity: 0 }}
               transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-              className="relative w-full h-full overflow-y-auto overflow-x-hidden"
+              className={`relative w-full h-full overflow-y-auto ${fullscreenAlt ? "overflow-x-auto" : "overflow-x-hidden"}`}
               onClick={(e) => e.stopPropagation()}
               ref={fullscreenContainerRef}
             >
@@ -3548,6 +3609,11 @@ export default function CaseStudy() {
               </motion.div>
 
               {/* Image - Full Width, Scrollable Vertically */}
+              {fullscreenAlt ? (
+                <div className="p-4 md:p-8" style={{ width: `${zoomLevel * 100}%` }}>
+                  <img src={fullscreenImage} alt={fullscreenAlt} className="block w-full h-auto max-w-none" draggable={false} />
+                </div>
+              ) : (
               <div className="w-full min-h-full flex items-start justify-center p-4 md:p-8">
                 <img 
                   src={fullscreenImage} 
@@ -3561,6 +3627,7 @@ export default function CaseStudy() {
                   draggable={false}
                 />
               </div>
+              )}
             </motion.div>
           </motion.div>
         )}

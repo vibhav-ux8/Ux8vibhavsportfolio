@@ -3,3 +3,22 @@
 
 /* IBM Plex Mono for code and technical content */
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+/* Sanskrit letters that Google's copy of IBM Plex Sans leaves out, taken from
+   IBM's own newer release of the same typeface (v3.006). ṛ is not in it either.
+   Used only by case studies kept in writtenCaseStudies.ts. */
+@font-face {
+  font-family: 'IAST Sans';
+  font-weight: 300 400;
+  font-display: swap;
+  src: url('/fonts/iast-sans-300.woff2') format('woff2');
+  unicode-range: U+1E00-1EFF;
+}
+@font-face {
+  font-family: 'IAST Sans';
+  font-weight: 500 700;
+  font-display: swap;
+  src: url('/fonts/iast-sans-500.woff2') format('woff2');
+  unicode-range: U+1E00-1EFF;
+}
+.font-sans-iast { font-family: 'IBM Plex Sans', 'IAST Sans', sans-serif; }
