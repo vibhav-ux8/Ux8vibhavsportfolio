@@ -32,7 +32,7 @@ export const DEFAULT_HOME_PAGE = {
   },
   work: {
     heading: 'Selected Work & Research',
-    lead: 'Eight projects across the range of the practice, each introduced by the idea it pursues.',
+    lead: 'Seven projects across the range of the practice, each introduced by the idea it pursues.',
   },
   dimensions: {
     heading: 'Dimensions of Practice',
