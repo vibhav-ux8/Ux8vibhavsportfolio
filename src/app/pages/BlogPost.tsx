@@ -13,7 +13,7 @@ import { COVER_LINK, TEXT_LINK } from "../components/links";
 import { usePageTitle } from "../components/usePageTitle";
 import { PICTURE_HOVER, ProjectImage } from "../components/work/ProjectImage";
 import { AccentLine, Reveal } from "../components/work/Reveal";
-import { usePortfolio } from "../components/work/usePortfolio";
+import { useCaseStudies } from "../components/work/usePortfolio";
 import { useAdminView } from "../contexts/AdminViewContext";
 import { useCMS } from "../contexts/CMSContext";
 import { getBlogBySlug, type BlogPost as Post } from "../data/blog";
@@ -80,7 +80,7 @@ function useShareTags(post: Post) {
 function Article({ post, posts }: { post: Post; posts: Post[] }) {
   usePageTitle(post.title);
   useShareTags(post);
-  const projects = usePortfolio();
+  const projects = useCaseStudies();
   const location = useLocation();
   // Readers who came from a filtered list go back to that list.
   const from = (location.state as { from?: string } | null)?.from;

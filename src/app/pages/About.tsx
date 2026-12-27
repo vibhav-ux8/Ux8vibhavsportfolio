@@ -14,13 +14,14 @@ import { Method } from "../components/about/Method";
 import { Philosophy } from "../components/about/Philosophy";
 import { Research } from "../components/about/Research";
 import { usePageTitle } from "../components/usePageTitle";
-import { usePortfolio } from "../components/work/usePortfolio";
+import { useCaseStudies, usePortfolio } from "../components/work/usePortfolio";
 import { useCMS } from "../contexts/CMSContext";
 import { publishedEssays } from "../data/journal";
 
 export default function About() {
   const { store } = useCMS();
   const projects = usePortfolio();
+  const caseStudies = useCaseStudies();
   const essays = useMemo(() => publishedEssays(store), [store]);
   usePageTitle("About");
   return (
@@ -33,10 +34,10 @@ export default function About() {
             <Formation />
             <Evolution projects={projects} />
             <Leadership />
-            <Philosophy projects={projects} essays={essays} />
+            <Philosophy projects={caseStudies} essays={essays} />
             <Method />
             <Capabilities projects={projects} />
-            <Research projects={projects} />
+            <Research projects={caseStudies} />
             <Credentials />
             <Onward
               label="Continue"

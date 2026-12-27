@@ -1,7 +1,6 @@
 import { MotionConfig } from "motion/react";
 import { Navigation } from "../components/Navigation";
 import { Footer } from "../components/Footer";
-import { BeyondPractice } from "../components/home/BeyondPractice";
 import { Closing } from "../components/home/Closing";
 import { Essays } from "../components/home/Essays";
 import { Hero } from "../components/home/Hero";
@@ -28,7 +27,6 @@ export default function Home() {
           <SignatureWork projects={projects} />
           <PracticeDimensions projects={projects} />
           <HomeDomains projects={projects} />
-          <BeyondPractice projects={projects} />
           <Essays projects={projects} />
           <Record />
           <Closing />

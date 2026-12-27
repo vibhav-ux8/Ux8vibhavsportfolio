@@ -29,8 +29,8 @@ const PLATES: Record<DomainId, { rows: string; details: [ReactNode, ReactNode]; 
   },
   philosophy: {
     rows: "grid-rows-[46fr_54fr]",
-    details: [<WorkImage name="dharmic-design-pocketbook" sizes={SIZES} position="0% 50%" />, <WorkImage name="plate-traditions" sizes={SIZES} />],
-    caption: "Figures from the Pocketbook. Four traditions, Dharmic Futures.",
+    details: [<WorkImage name="dharmic-design-pocketbook" sizes={SIZES} position="0% 50%" />, <WorkImage name="plate-rajmandala" sizes={SIZES} />],
+    caption: "Figures from the Pocketbook. Rajmandala (generated image).",
   },
 };
 

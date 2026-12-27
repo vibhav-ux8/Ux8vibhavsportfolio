@@ -24,6 +24,7 @@ import {
   workPageDescription,
   workPageTitle,
 } from '../src/app/data/pageDefaults';
+import { isListed } from '../src/app/data/portfolio';
 import {
   SITE_NAME,
   absoluteUrl,
@@ -126,7 +127,7 @@ export async function metaFor(segments: string[], origin: string): Promise<PageM
       `${SITE_NAME} | ${heading}`,
       subtitle,
       { kind: 'home' },
-      homeHtml(store, publicPosts(store), publicProjects(built, store)),
+      homeHtml(store, publicPosts(store), publicProjects(built, store).filter((p) => isListed(p.id))),
     );
   }
 
@@ -167,7 +168,7 @@ export async function metaFor(segments: string[], origin: string): Promise<PageM
     case 'projects': {
       const title = workPageTitle(store);
       const description = workPageDescription(store);
-      const projects = publicProjects(built, store);
+      const projects = publicProjects(built, store).filter((p) => isListed(p.id));
       return site(suffixed(title), description, { kind: 'work', projects }, workIndexHtml(title, description, projects));
     }
     case 'blog': {
