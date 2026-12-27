@@ -1,6 +1,6 @@
 import { useEffect, useRef, type CSSProperties, type ReactNode } from "react";
 import type { PortfolioProject } from "../../data/portfolio";
-import { THUMBNAILS, type Shape, type Thumbnail } from "../../data/thumbnails";
+import { THUMBNAILS, type Shape } from "../../data/thumbnails";
 import "./thumbnails.css";
 
 const FILES: Record<Shape, [small: number, large: number]> = { wide: [720, 1440], tall: [480, 1000] };
@@ -20,8 +20,6 @@ interface ProjectThumbnailProps {
   /** The frame's shape below tablet width, if different. */
   phoneRatio?: string;
   sizes: string;
-  /** Another composition than the project's usual one. */
-  thumbnail?: Thumbnail;
   /** Shown in place of the picture, for a project with something live to show. */
   children?: ReactNode;
 }
@@ -32,7 +30,8 @@ interface ProjectThumbnailProps {
  * comes as it scrolls into view. It fills its parent, which sets
  * the shape and rounds the corners; the link belongs to the card.
  */
-export function ProjectThumbnail({ project, ratio, phoneRatio = ratio, sizes, thumbnail = THUMBNAILS[project.id], children }: ProjectThumbnailProps) {
+export function ProjectThumbnail({ project, ratio, phoneRatio = ratio, sizes, children }: ProjectThumbnailProps) {
+  const thumbnail = THUMBNAILS[project.id];
   const root = useRef<HTMLDivElement>(null);
 
   useEffect(() => {

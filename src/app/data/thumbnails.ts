@@ -21,23 +21,27 @@ export interface Thumbnail {
 export const THUMBNAILS: Record<string, Thumbnail> = {
   predict: {
     image: "predict",
-    alt: "The evidence vocabulary of Predict on a lit sheet: eight kinds of evidence, each in five levels of risk",
-    grey: [1.12, 1.02],
+    alt: "Generated image of two police officers studying a wall of screens, one pointing at the evidence",
+    grey: [1.14, 1.18],
+    note: "Generated image",
   },
   immune: {
     image: "immune",
-    alt: "The three overlapping fields at the centre of Immune, with one bright point where they meet",
-    grey: [1.3, 1.08],
+    alt: "Generated image of a team of analysts around a laptop, in a room lined with live data",
+    grey: [1.12, 1.16],
+    note: "Generated image",
   },
   kavach: {
     image: "kavach",
-    alt: "Translucent facets from the Kavach product vision, layered over a dark dotted field",
-    grey: [1.3, 1.25],
+    alt: "Generated image of three analysts watching for threats in a security operations room",
+    grey: [1.08, 1.08],
+    note: "Generated image",
   },
   manav: {
     image: "manav",
-    alt: "A row of people inside a viewfinder, one of them marked in red, from the Manav problem statement",
-    grey: [1.2, 0.98],
+    alt: "Generated image of people walking between glass office towers and trees",
+    grey: [1.12, 1.04],
+    note: "Generated image",
   },
   aranya: {
     image: "aranya",
@@ -53,8 +57,8 @@ export const THUMBNAILS: Record<string, Thumbnail> = {
   },
   kuteeram: {
     image: "kuteeram",
-    alt: "Concept visualisation of the laterite cottage at Kuteeram, with a deep tiled verandah under trees",
-    grey: [1.14, 1],
+    alt: "Concept visualisation of the hamlet and its fields at sunset, with tiled houses among trees",
+    grey: [1.14, 1.06],
     note: "Concept visualisation",
   },
   "a-robotic-orthopaedic-centre": {
@@ -84,8 +88,8 @@ export const THUMBNAILS: Record<string, Thumbnail> = {
   },
   "spiritual-light-arts": {
     image: "spiritual-light-arts",
-    alt: "Digital study of Sūrya on his chariot, cut in dark layers in front of a glowing panel",
-    grey: [1.1, 1.08],
+    alt: "Digital study of a pierced, backlit disc glowing in a dark room",
+    grey: [1.12, 1.15],
     note: "Digital study",
   },
   "bharat-fabric-atlas": {
@@ -101,8 +105,9 @@ export const THUMBNAILS: Record<string, Thumbnail> = {
   },
   rajmandala: {
     image: "rajmandala",
-    alt: "The Rajmandala emblem, six circles crossing around a shared centre, drawn large",
-    grey: [1.6, 0.78],
+    alt: "Generated image of five people leaning over a glowing map table",
+    grey: [1.12, 1.2],
+    note: "Generated image",
   },
   "dharmic-futures": {
     image: "dharmic-futures",
@@ -124,19 +129,5 @@ export const THUMBNAILS: Record<string, Thumbnail> = {
     alt: "Generated image of a stone colonnade, with sunlight falling between the pillars",
     grey: [1.14, 1.12],
     note: "Concept image",
-  },
-};
-
-/** Drawings the homepage shows for two projects in place of their Work page pictures. */
-export const HOME_THUMBNAILS: Record<string, Thumbnail> = {
-  kuteeram: {
-    image: "kuteeram-tower",
-    alt: "Elevation of a water tower: a steel frame on a laterite base, with a sky deck above the tank",
-    grey: [1.12, 1.12],
-  },
-  "svadharma-school-of-design": {
-    image: "svadharma-architecture",
-    alt: "Concentric diagram: four tracks, twelve clusters and thirty-eight disciplines in rings around a shared centre",
-    grey: [1.15, 1.15],
   },
 };
