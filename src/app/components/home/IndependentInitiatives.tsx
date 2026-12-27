@@ -9,7 +9,7 @@ import { LivingArt } from "./initiatives/LivingArt";
 // each drawing paints, so nothing flashes before it starts.
 const GROUND: Record<InitiativeId, string> = {
   dharmic: "bg-[#05060d]",
-  srujanalaya: "bg-[#4a120b]",
+  srujanalaya: "bg-[#2a080a]",
   svadharma: "bg-[#07251f]",
 };
 

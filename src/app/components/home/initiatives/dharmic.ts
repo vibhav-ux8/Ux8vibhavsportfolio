@@ -14,7 +14,6 @@ export const dharmic: World = {
   opening: 11,
   count: [300, 210],
   segments: 170,
-  blend: "light",
   common: `
 const float LIFE = 64.;
 /** Every so often the emission nearly stops, and the field is left almost empty. */

@@ -1,11 +1,11 @@
-// A small WebGL2 stage for drawings made of fine lines. Each world (dharmic.ts,
+// A small WebGL2 stage for drawings made of fine threads and lines. Each world (dharmic.ts,
 // srujanalaya.ts, svadharma.ts) brings its own mathematics as GLSL; the stage
 // only turns curves into smooth strokes, keeps the clock and saves power.
 
 /** One generative system. */
 export interface World {
   /** GLSL shared by every shader of the world. */
-  common: string;
+  common?: string;
   /** Colour of the ground: `vec3 ground(vec2 p, vec2 uv)`. p is in art units, uv runs 0 to 1 upwards. */
   ground: string;
   /**
@@ -13,17 +13,13 @@ export interface World {
    * `void ink(float id, float t, vec2 p, out vec4 colour, out float width)`
    * its colour (alpha is opacity) and width in CSS pixels.
    */
-  lines: string;
+  lines?: string;
   /** Optional dots: `void dot_(float id, out vec2 p, out vec4 colour, out float size)`. */
   dots?: string;
   dotCount?: number;
   /** Lines on a full-size and on a small tile. */
-  count: [number, number];
-  segments: number;
-  /** Light adds up on dark grounds; pigment covers. */
-  blend: "light" | "pigment";
-  /** Extra uniforms worked out per frame. */
-  uniforms?: (time: number) => Record<string, number | number[]>;
+  count?: [number, number];
+  segments?: number;
   /** Where the clock starts, in seconds. */
   from: number;
   /** Seconds the first unfolding takes. */
@@ -150,7 +146,7 @@ export function createStage(canvas: HTMLCanvasElement, world: World, lost: () =>
     const p = gl.createProgram()!;
     for (const [type, source] of [[gl.VERTEX_SHADER, vertex], [gl.FRAGMENT_SHADER, fragment]] as const) {
       const shader = gl.createShader(type)!;
-      gl.shaderSource(shader, HEAD + world.common + source);
+      gl.shaderSource(shader, HEAD + (world.common ?? "") + source);
       gl.compileShader(shader);
       gl.attachShader(p, shader);
       gl.deleteShader(shader);
@@ -168,15 +164,14 @@ export function createStage(canvas: HTMLCanvasElement, world: World, lost: () =>
           if (!places.has(name)) places.set(name, gl.getUniformLocation(p, name));
           const place = places.get(name)!;
           if (typeof value === "number") gl.uniform1f(place, value);
-          else if (value.length === 2) gl.uniform2fv(place, value);
-          else gl.uniform4fv(place, value);
+          else gl.uniform2fv(place, value);
         }
       },
     };
   };
 
   const ground = program(GROUND_VERTEX, world.ground + GROUND_FRAGMENT);
-  const lines = program(world.lines + LINE_VERTEX, LINE_FRAGMENT);
+  const lines = world.lines ? program(world.lines + LINE_VERTEX, LINE_FRAGMENT) : null;
   const dots = world.dots ? program(world.lines + world.dots + DOT_VERTEX, DOT_FRAGMENT) : null;
   // Every position comes from the shaders, so there are no buffers to fill.
   gl.bindVertexArray(gl.createVertexArray());
@@ -190,19 +185,22 @@ export function createStage(canvas: HTMLCanvasElement, world: World, lost: () =>
     if (!w || !h || gl.isContextLost()) return;
     // One art unit is half the width; tall, narrow tiles keep the same framing.
     const unit = Math.min(w, h * 0.8) / 2;
-    const count = w * h < 90000 ? world.count[1] : world.count[0];
+    const count = world.count?.[w * h < 90000 ? 1 : 0] ?? 0;
+    const segments = world.segments ?? 0;
     const shared: Uniforms = {
       uTime: time, uOpen: open, uEnergy: energy, uPointer: pointer, uSize: [w, h],
-      uCentre: [w / 2, h * 0.63], uUnit: unit, uRatio: ratio, uCount: count, uSegments: world.segments,
-      ...world.uniforms?.(time),
+      uCentre: [w / 2, h * 0.63], uUnit: unit, uRatio: ratio, uCount: count, uSegments: segments,
     };
     gl.viewport(0, 0, canvas.width, canvas.height);
     gl.blendFunc(gl.ONE, gl.ZERO);
     ground.use(shared);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
-    gl.blendFunc(gl.ONE, world.blend === "light" ? gl.ONE : gl.ONE_MINUS_SRC_ALPHA);
-    lines.use(shared);
-    gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 2 * (world.segments + 1), count);
+    // Light adds up.
+    gl.blendFunc(gl.ONE, gl.ONE);
+    if (lines) {
+      lines.use(shared);
+      gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 2 * (segments + 1), count);
+    }
     if (dots) {
       dots.use(shared);
       gl.drawArrays(gl.POINTS, 0, world.dotCount!);

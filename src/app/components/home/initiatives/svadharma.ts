@@ -14,7 +14,6 @@ export const svadharma: World = {
   opening: 9,
   count: [225, 160],
   segments: 110,
-  blend: "light",
   dotCount: 130,
   common: `
 /** How far the whole has found its form. It arrives and leaves on two unequal periods. */
