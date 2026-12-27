@@ -10,7 +10,7 @@ import { Text } from "./HomeContent";
  * The ten disciplines on one continuous thread, and below them every project
  * gathered by domain. Pointing at a discipline lights the projects it shaped.
  */
-export function PracticeDimensions({ projects }: { projects: PortfolioProject[] }) {
+export function PracticeDimensions({ projects, allWork }: { projects: PortfolioProject[]; allWork: PortfolioProject[] }) {
   const [active, setActive] = useState<DisciplineId | null>(null);
   const primary = DISCIPLINES.filter((d) => d.group === "discipline");
   const special = DISCIPLINES.filter((d) => d.group === "specialisation");
@@ -29,15 +29,15 @@ export function PracticeDimensions({ projects }: { projects: PortfolioProject[] 
         </Reveal>
 
         <ul className="mt-12 lg:mt-20 grid sm:grid-cols-2 lg:grid-cols-4">
-          {primary.map((d, i) => <Item key={d.id} order={i} discipline={d} projects={projects} active={active} onActive={setActive} large />)}
+          {primary.map((d, i) => <Item key={d.id} order={i} discipline={d} projects={allWork} active={active} onActive={setActive} large />)}
         </ul>
         <ul className="sm:mt-6 lg:mt-14 grid sm:grid-cols-2 lg:grid-cols-3">
-          {special.map((d, i) => <Item key={d.id} order={i % 3} discipline={d} projects={projects} active={active} onActive={setActive} />)}
+          {special.map((d, i) => <Item key={d.id} order={i % 3} discipline={d} projects={allWork} active={active} onActive={setActive} />)}
         </ul>
 
         <div className="mt-14 lg:mt-20 border-t border-foreground/20 pt-6">
           <p className="text-[16px] leading-[1.6] text-muted-foreground max-w-[60ch] min-h-[3.2em] sm:min-h-[1.6em]">
-            {name ? <>{name} at work, across the domains.</> : "The same disciplines, across four domains and every project in the portfolio."}
+            {name ? <>{name} at work, across the domains.</> : "The same disciplines, across four domains and their projects."}
           </p>
           <ul className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-8">
             {DOMAINS.map((domain) => {

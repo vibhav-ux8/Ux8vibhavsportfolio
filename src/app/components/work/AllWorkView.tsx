@@ -2,7 +2,7 @@ import type { PortfolioProject } from "../../data/portfolio";
 import { ProjectCard } from "./ProjectCard";
 
 // Columns out of 12, row by row. The seven-column places go to signature projects.
-const RHYTHM = [7, 5, 5, 7, 4, 4, 4, 7, 5, 5, 7, 4, 4, 4, 7, 5, 5, 7, 7, 5];
+const RHYTHM = [7, 5, 5, 7, 7, 5, 5, 7, 4, 4, 4, 7, 5, 5, 7, 7, 5, 5, 7];
 const RATIO: Record<number, string> = { 7: "7 / 5", 5: "1 / 1", 4: "4 / 3" };
 
 /**

@@ -14,7 +14,9 @@ import { SignatureWork } from "../components/home/SignatureWork";
 import { usePortfolio } from "../components/work/usePortfolio";
 
 export default function Home() {
-  const projects = usePortfolio();
+  const projects = usePortfolio("home");
+  // What a visitor finds on the Work page, for the counts that link there.
+  const allWork = usePortfolio("work");
   return (
     <MotionConfig reducedMotion="user">
     <HomeContentProvider>
@@ -24,9 +26,9 @@ export default function Home() {
           <Hero />
           <Introduction />
           <IndependentInitiatives />
-          <SignatureWork projects={projects} />
-          <PracticeDimensions projects={projects} />
-          <HomeDomains projects={projects} />
+          <SignatureWork projects={projects} total={allWork.length} />
+          <PracticeDimensions projects={projects} allWork={allWork} />
+          <HomeDomains projects={allWork} />
           <Essays projects={projects} />
           <Record />
           <Closing />

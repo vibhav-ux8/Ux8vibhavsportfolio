@@ -3,10 +3,10 @@ import { useCMS } from "../../contexts/CMSContext";
 import { getMergedProjects } from "../../data/projects";
 import { buildPortfolio, isListed } from "../../data/portfolio";
 
-/** The projects on the homepage and the Work page, in display order. */
-export function usePortfolio() {
+/** The projects a page lists, in display order. */
+export function usePortfolio(page: "home" | "work" = "work") {
   const projects = useCaseStudies();
-  return useMemo(() => projects.filter((p) => isListed(p.id)), [projects]);
+  return useMemo(() => projects.filter((p) => isListed(p.id, page)), [projects, page]);
 }
 
 /**
