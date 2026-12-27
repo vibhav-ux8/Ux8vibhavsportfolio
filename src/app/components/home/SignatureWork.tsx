@@ -43,7 +43,7 @@ const PLATES: Plate[] = [
     caption: "Elevation of the crossed legs" },
 ];
 
-export function SignatureWork({ projects }: { projects: PortfolioProject[] }) {
+export function SignatureWork({ projects, total }: { projects: PortfolioProject[]; total: number }) {
   return (
     <section aria-labelledby="signature-heading" className="pb-24 lg:pb-36">
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
@@ -63,7 +63,7 @@ export function SignatureWork({ projects }: { projects: PortfolioProject[] }) {
 
         <p className="mt-16 lg:mt-24">
           <Link to="/work?view=all" className="group inline-flex items-center gap-3 min-h-11 text-[22px] lg:text-[28px] font-medium tracking-[-0.02em] underline decoration-1 decoration-foreground/30 underline-offset-[8px] hover:decoration-foreground transition-colors duration-500">
-            All {projects.length} projects
+            All {total} projects
             <ArrowRight aria-hidden size={24} strokeWidth={1.5} className="shrink-0 transition-transform duration-500 group-hover:translate-x-1 motion-reduce:transition-none" />
           </Link>
         </p>

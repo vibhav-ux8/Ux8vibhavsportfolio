@@ -127,7 +127,7 @@ export async function metaFor(segments: string[], origin: string): Promise<PageM
       `${SITE_NAME} | ${heading}`,
       subtitle,
       { kind: 'home' },
-      homeHtml(store, publicPosts(store), publicProjects(built, store).filter((p) => isListed(p.id))),
+      homeHtml(store, publicPosts(store), publicProjects(built, store).filter((p) => isListed(p.id, 'home'))),
     );
   }
 
@@ -168,7 +168,7 @@ export async function metaFor(segments: string[], origin: string): Promise<PageM
     case 'projects': {
       const title = workPageTitle(store);
       const description = workPageDescription(store);
-      const projects = publicProjects(built, store).filter((p) => isListed(p.id));
+      const projects = publicProjects(built, store).filter((p) => isListed(p.id, 'work'));
       return site(suffixed(title), description, { kind: 'work', projects }, workIndexHtml(title, description, projects));
     }
     case 'blog': {

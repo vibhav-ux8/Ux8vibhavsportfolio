@@ -128,10 +128,11 @@ export interface PortfolioEntry {
   /** Only what the case study itself states. Leave out when it states nothing. */
   status?: string;
   /**
-   * Leaves the project out of the homepage and the Work page. Its case study
-   * keeps its address, and the essays and the About page can still link to it.
+   * Leaves the project out of the homepage's lists, or out of the Work page's
+   * as well. Its case study keeps its address, and the essays and the About
+   * page can still link to it.
    */
-  offList?: boolean;
+  offList?: 'home' | 'everywhere';
   /** Signature projects lead their domain. */
   featured?: boolean;
   /** For projects on the homepage: what kind of work it is, and the question it pursues. */
@@ -358,28 +359,14 @@ export const PROJECTS: PortfolioEntry[] = [
     span: 8,
     ratio: '8 / 5',
   },
-  {
-    id: 'srijanalaya',
-    offList: true,
-    title: 'Srujanalaya',
-    description: 'A digital house for a community of makers.',
-    year: '2026',
-    domain: 'culture',
-    disciplines: ['ui-ux', 'visual-design', 'strategic-design'],
-    status: 'Website designed',
-    image: 'srijanalaya',
-    alt: 'The Viśvakarmā emblem: a lotus inside an arch, surrounded by the maker’s five tools',
-    span: 3,
-    ratio: '4 / 5',
-  },
 
   // 04 Design Philosophy, Education & Futures
   // Dharmic Futures, Srujanalaya and the Svadharma Design Programme have their
-  // own tiles on the homepage (independentInitiatives.ts), so they are off the
-  // project lists.
+  // own tiles on the homepage (independentInitiatives.ts), so the homepage does
+  // not list them again as projects. The Work page does.
   {
     id: 'dharmic-futures',
-    offList: true,
+    offList: 'home',
     title: 'Dharmic Futures',
     description: 'An inquiry into design from our own philosophical ground.',
     year: '2026',
@@ -396,7 +383,7 @@ export const PROJECTS: PortfolioEntry[] = [
   },
   {
     id: 'svadharma-school-of-design',
-    offList: true,
+    offList: 'home',
     title: 'Svadharma Design Programme',
     titleWins: true,
     description: 'A proposal for how designers could be formed.',
@@ -422,8 +409,22 @@ export const PROJECTS: PortfolioEntry[] = [
     featured: true,
     image: 'rajmandala',
     alt: 'Three overlapping circles: strategic philosophy, data and visualisation, and geopolitical intelligence',
-    span: 7,
-    ratio: '4 / 3',
+    span: 5,
+    ratio: '1 / 1',
+  },
+  {
+    id: 'srijanalaya',
+    offList: 'home',
+    title: 'Srujanalaya',
+    description: 'A digital house for a community of makers.',
+    year: '2026',
+    domain: 'philosophy',
+    disciplines: ['ui-ux', 'visual-design', 'strategic-design'],
+    status: 'Website designed',
+    image: 'srijanalaya',
+    alt: 'The Viśvakarmā emblem: a lotus inside an arch, surrounded by the maker’s five tools',
+    span: 5,
+    ratio: '4 / 5',
   },
   {
     id: 'dharmic-design-pocketbook',
@@ -437,12 +438,12 @@ export const PROJECTS: PortfolioEntry[] = [
     inquiry: 'Design books explain. Few accompany.',
     image: 'dharmic-design-pocketbook',
     alt: 'The book’s hundred line figures laid out in rows',
-    span: 5,
-    ratio: '4 / 5',
+    span: 7,
+    ratio: '4 / 3',
   },
   {
     id: 'ideas-power-and-policy',
-    offList: true,
+    offList: 'everywhere',
     title: 'Ideas, Power, and Policy',
     description: 'A video course on how ideas become the rules we live by.',
     year: 'In development',
@@ -526,8 +527,11 @@ export function buildPortfolio(cms: CmsProject[] | null): PortfolioProject[] {
   return [...listed, ...unlisted].filter((p) => !saved.get(p.id)?.archived);
 }
 
-/** The projects shown on the homepage and the Work page. */
-export const isListed = (id: string) => !PROJECTS.find((e) => e.id === id)?.offList;
+/** Whether the homepage, or the Work page, lists a project. */
+export function isListed(id: string, page: 'home' | 'work'): boolean {
+  const offList = PROJECTS.find((e) => e.id === id)?.offList;
+  return !offList || (page === 'work' && offList === 'home');
+}
 
 export const domainById = (id?: string | null) => DOMAINS.find((d) => d.id === id);
 export const disciplineById = (id?: string | null) => DISCIPLINES.find((d) => d.id === id);

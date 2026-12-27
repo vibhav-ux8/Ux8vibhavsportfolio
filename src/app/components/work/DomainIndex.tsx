@@ -68,9 +68,9 @@ const PLATES: Record<DomainId, { wide: ReactNode; narrow: ReactNode; flip?: bool
     caption: "Details from Bharat Fabric Atlas and The Vyāsa Table",
   },
   philosophy: {
-    wide: <WorkImage name="plate-rajmandala" sizes="(min-width: 768px) 32vw, 64vw" />,
-    narrow: <WorkImage name="dharmic-design-pocketbook" sizes="(min-width: 768px) 18vw, 36vw" position="0% 50%" />,
-    caption: "Details from Rajmandala (generated image) and the Dharmic Design Pocketbook",
+    wide: <WorkImage name="dharmic-futures" sizes="(min-width: 768px) 32vw, 64vw" />,
+    narrow: <WorkImage name="svadharma-school-of-design" sizes="(min-width: 768px) 18vw, 36vw" position="48% 50%" />,
+    caption: "Details from Dharmic Futures and Svadharma Design Programme (generated image)",
   },
 };
 
