@@ -1,5 +1,5 @@
 import { Link, useNavigate } from "react-router";
-import { Linkedin, Mail, Github, ChevronDown, KeyRound, Eye } from "lucide-react";
+import { Linkedin, Mail, ChevronDown, KeyRound, Eye } from "lucide-react";
 import { useState, useEffect, useRef } from "react";
 import { supabase } from "../lib/supabase";
 import { useAdminView } from "../contexts/AdminViewContext";
@@ -62,7 +62,7 @@ export function Footer() {
             <div>
               <h3 className="font-medium mb-3">Vibhav Kamat</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Principal Product Designer specializing in AI, enterprise systems, and public-sector digital infrastructure.
+                UX8 is the design practice of Vibhav Kamat, across technology, society, culture and education.
               </p>
             </div>
 
@@ -85,15 +85,6 @@ export function Footer() {
                   aria-label="Email"
                 >
                   <Mail size={20} />
-                </a>
-                <a
-                  href="https://github.com/jordanchen"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-muted-foreground hover:text-foreground transition-colors"
-                  aria-label="GitHub"
-                >
-                  <Github size={20} />
                 </a>
               </div>
             </div>

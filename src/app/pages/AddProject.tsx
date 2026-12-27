@@ -432,13 +432,6 @@ export default function AddProject() {
         .replace(/[^a-z0-9]+/g, "-")
         .replace(/(^-|-$)/g, "");
 
-      // Extract content from sections - use first text block in each section
-      const contextSection = sections.find((s) => s.id === "context");
-      const visionSection = sections.find((s) => s.id === "product-vision");
-      const directionSection = sections.find((s) => s.id === "design-direction");
-      const methodsSection = sections.find((s) => s.id === "methods-processes");
-      const impactSection = sections.find((s) => s.id === "analysis-impact");
-
       const newProject = {
         id: slug,
         title: basicInfo.title,
@@ -452,11 +445,13 @@ export default function AddProject() {
         logoOverlay: sections.find((s) => s.id === "cover")?.content.find(c => c.id === "cover-logo")?.content || "",
         coverImage: sections.find((s) => s.id === "cover")?.content.find(c => c.id === "cover-hero")?.content || "",
         icon: "Layers",
-        context: contextSection?.content.find(c => c.type === "text")?.content || "",
-        research: visionSection?.content.find(c => c.type === "text")?.content || "",
-        designSystem: directionSection?.content.find(c => c.type === "text")?.content || "",
-        prototyping: methodsSection?.content.find(c => c.type === "text")?.content || "",
-        outcome: impactSection?.content.find(c => c.type === "text")?.content || "",
+        // The case study page shows every section block, so copying section text
+        // into these fields as well would print it twice.
+        context: "",
+        research: "",
+        designSystem: "",
+        prototyping: "",
+        outcome: "",
         sectionsData: sections,
         images: projectImages,
       };
