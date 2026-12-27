@@ -2,7 +2,6 @@ import type { CSSProperties } from "react";
 import { Link } from "react-router";
 import { ArrowRight } from "lucide-react";
 import { domainById, type PortfolioProject } from "../../data/portfolio";
-import { HOME_THUMBNAILS } from "../../data/thumbnails";
 import { ProjectThumbnail } from "../thumbnails/ProjectThumbnail";
 import { Reveal } from "../work/Reveal";
 import { Text } from "./HomeContent";
@@ -30,7 +29,7 @@ interface Plate {
 // data/portfolio.ts and the CMS.
 const PLATES: Plate[] = [
   { id: "predict", place: "md:col-span-12", ratio: "16 / 9.4", sizes: "(min-width: 768px) 66vw, 100vw", beside: true, large: true, whole: true,
-    caption: "The building blocks of an investigation: kinds of evidence, in five levels of risk" },
+    caption: "Generated image" },
   { id: "aranya", place: "md:col-span-5", ratio: "4 / 5", sizes: "(min-width: 768px) 42vw, 100vw",
     caption: "Generated image" },
   { id: "parv-darshini", place: "md:col-span-7 md:mt-28 lg:mt-44", ratio: "3 / 2", sizes: "(min-width: 768px) 58vw, 100vw", large: true, whole: true,
@@ -38,9 +37,9 @@ const PLATES: Plate[] = [
   { id: "dharmic-futures", place: "md:col-span-12", ratio: "2 / 1", sizes: "100vw", large: true, below: true, live: true,
     caption: "Interactive study, drawn in code" },
   { id: "kuteeram", place: "md:col-span-7", ratio: "6 / 5", sizes: "(min-width: 768px) 58vw, 100vw", large: true, whole: true,
-    caption: "Water tower and sky deck, concept elevation" },
+    caption: "Concept visualisation" },
   { id: "svadharma-school-of-design", place: "md:col-span-5 md:mt-28 lg:mt-40", ratio: "1 / 1", sizes: "(min-width: 768px) 42vw, 100vw",
-    caption: "Proposed academic structure" },
+    caption: "Concept image" },
 ];
 
 export function SignatureWork({ projects }: { projects: PortfolioProject[] }) {
@@ -77,7 +76,7 @@ function SignatureProject({ project, plate }: { project: PortfolioProject; plate
     <Reveal as="article" className={`group relative ${plate.place} ${plate.beside ? "md:grid md:grid-cols-12 md:gap-x-8 md:items-end" : ""}`}>
       <figure className={plate.beside ? "md:col-span-8" : ""}>
         <div style={{ "--ratio": plate.ratio, "--small": plate.whole ? plate.ratio : undefined } as CSSProperties} className="isolate overflow-hidden rounded-lg bg-muted [aspect-ratio:var(--small,4/3)] md:[aspect-ratio:var(--ratio)] transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-safe:group-hover:-translate-y-1.5 motion-reduce:transition-none">
-          <ProjectThumbnail project={project} thumbnail={HOME_THUMBNAILS[project.id]} ratio={plate.ratio} phoneRatio={plate.whole ? plate.ratio : "4 / 3"} sizes={plate.sizes}>
+          <ProjectThumbnail project={project} ratio={plate.ratio} phoneRatio={plate.whole ? plate.ratio : "4 / 3"} sizes={plate.sizes}>
             {plate.live && <PotterPlate alt={project.alt} sizes={plate.sizes} />}
           </ProjectThumbnail>
         </div>
