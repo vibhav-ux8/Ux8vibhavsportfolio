@@ -5,7 +5,6 @@ import { domainById, type PortfolioProject } from "../../data/portfolio";
 import { ProjectThumbnail } from "../thumbnails/ProjectThumbnail";
 import { Reveal } from "../work/Reveal";
 import { Text } from "./HomeContent";
-import { PotterPlate } from "./PotterPlate";
 
 interface Plate {
   id: string;
@@ -21,8 +20,6 @@ interface Plate {
   below?: boolean;
   caption?: string;
   large?: boolean;
-  /** Draws the Dharmic Futures animation in place of a picture. */
-  live?: boolean;
 }
 
 // The composition of the section. What each project says comes from
@@ -34,12 +31,16 @@ const PLATES: Plate[] = [
     caption: "Generated image" },
   { id: "parv-darshini", place: "md:col-span-7 md:mt-28 lg:mt-44", ratio: "3 / 2", sizes: "(min-width: 768px) 58vw, 100vw", large: true, whole: true,
     caption: "The month of Chaitra" },
-  { id: "dharmic-futures", place: "md:col-span-12", ratio: "2 / 1", sizes: "100vw", large: true, below: true, live: true,
-    caption: "Interactive study, drawn in code" },
+  { id: "kashi", place: "md:col-span-12", ratio: "2 / 1", sizes: "100vw", large: true, below: true,
+    caption: "The city at night, from the game’s visual language" },
   { id: "kuteeram", place: "md:col-span-7", ratio: "6 / 5", sizes: "(min-width: 768px) 58vw, 100vw", large: true, whole: true,
     caption: "Concept visualisation" },
-  { id: "svadharma-school-of-design", place: "md:col-span-5 md:mt-28 lg:mt-40", ratio: "1 / 1", sizes: "(min-width: 768px) 42vw, 100vw",
-    caption: "Concept image" },
+  { id: "immune", place: "md:col-span-5 md:mt-28 lg:mt-40", ratio: "1 / 1", sizes: "(min-width: 768px) 42vw, 100vw",
+    caption: "Generated image" },
+  { id: "dharmic-design-pocketbook", place: "md:col-span-5", ratio: "4 / 5", sizes: "(min-width: 768px) 42vw, 100vw",
+    caption: "Figures from the book" },
+  { id: "the-vyasa-table", place: "md:col-span-7 md:mt-28 lg:mt-44", ratio: "3 / 2", sizes: "(min-width: 768px) 58vw, 100vw", large: true, whole: true,
+    caption: "Elevation of the crossed legs" },
 ];
 
 export function SignatureWork({ projects }: { projects: PortfolioProject[] }) {
@@ -76,9 +77,7 @@ function SignatureProject({ project, plate }: { project: PortfolioProject; plate
     <Reveal as="article" className={`group relative ${plate.place} ${plate.beside ? "md:grid md:grid-cols-12 md:gap-x-8 md:items-end" : ""}`}>
       <figure className={plate.beside ? "md:col-span-8" : ""}>
         <div style={{ "--ratio": plate.ratio, "--small": plate.whole ? plate.ratio : undefined } as CSSProperties} className="isolate overflow-hidden rounded-lg bg-muted [aspect-ratio:var(--small,4/3)] md:[aspect-ratio:var(--ratio)] transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-safe:group-hover:-translate-y-1.5 motion-reduce:transition-none">
-          <ProjectThumbnail project={project} ratio={plate.ratio} phoneRatio={plate.whole ? plate.ratio : "4 / 3"} sizes={plate.sizes}>
-            {plate.live && <PotterPlate alt={project.alt} sizes={plate.sizes} />}
-          </ProjectThumbnail>
+          <ProjectThumbnail project={project} ratio={plate.ratio} phoneRatio={plate.whole ? plate.ratio : "4 / 3"} sizes={plate.sizes} />
         </div>
         {plate.caption && <figcaption className="mt-2 text-[13px] leading-[1.5] text-muted-foreground">{plate.caption}</figcaption>}
       </figure>

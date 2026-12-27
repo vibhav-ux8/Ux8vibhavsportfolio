@@ -8,7 +8,7 @@ import { LeadEssay, Selection } from "../components/journal/FeaturedEssays";
 import { SeriesFeature } from "../components/journal/SeriesFeature";
 import { usePageTitle } from "../components/usePageTitle";
 import { AccentLine, Reveal } from "../components/work/Reveal";
-import { usePortfolio } from "../components/work/usePortfolio";
+import { useCaseStudies } from "../components/work/usePortfolio";
 import { useAdminView } from "../contexts/AdminViewContext";
 import { useCMS } from "../contexts/CMSContext";
 import { featuredEssays, publishedEssays, seriesById } from "../data/journal";
@@ -30,7 +30,7 @@ export default function Blog() {
 
 function Journal() {
   const { store } = useCMS();
-  const projects = usePortfolio();
+  const projects = useCaseStudies();
   const reduceMotion = useReducedMotion();
   const posts = useMemo(() => publishedEssays(store), [store]);
   const title = blogPageTitle(store);

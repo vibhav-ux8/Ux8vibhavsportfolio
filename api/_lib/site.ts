@@ -239,7 +239,7 @@ export function isPlaceholder(title: unknown): boolean {
 /** Essays a visitor can read, newest first: the same list the site shows. */
 export const publicPosts = (store: Store): BlogPost[] => publishedEssays(store);
 
-/** Case studies shown on the Work page, without archived or test entries. */
+/** Every public case study, without archived or test entries. isListed() narrows them to the Work page's. */
 export function publicProjects(built: ShareProject[], store: Store): ShareProject[] {
   const ids = [
     ...built.map((p) => p.id),
