@@ -20,10 +20,19 @@ export interface World {
   /** Lines on a full-size and on a small tile. */
   count?: [number, number];
   segments?: number;
+  /** For a world that has to be thought out before it is drawn. The shaders get it as `uMap`, `uTrail` and `uWalker`. */
+  mind?: () => Mind;
   /** Where the clock starts, in seconds. */
   from: number;
   /** Seconds the first unfolding takes. */
   opening: number;
+}
+
+export interface Mind {
+  /** Columns and rows of the map. */
+  size: [number, number];
+  /** RGBA bytes for the map, x and y pairs for the trail, and one place. */
+  at(time: number): { map: Uint8Array; trail: Float32Array; walker: [number, number] };
 }
 
 const HEAD = `#version 300 es
@@ -158,6 +167,10 @@ export function createStage(canvas: HTMLCanvasElement, world: World, lost: () =>
     }
     const places = new Map<string, WebGLUniformLocation | null>();
     return {
+      sample(units: Record<string, number>) {
+        gl.useProgram(p);
+        for (const [name, unit] of Object.entries(units)) gl.uniform1i(gl.getUniformLocation(p, name), unit);
+      },
       use(values: Uniforms) {
         gl.useProgram(p);
         for (const [name, value] of Object.entries(values)) {
@@ -177,6 +190,19 @@ export function createStage(canvas: HTMLCanvasElement, world: World, lost: () =>
   gl.bindVertexArray(gl.createVertexArray());
   gl.enable(gl.BLEND);
 
+  const mind = world.mind?.();
+  const texture = (unit: number) => {
+    gl.activeTexture(gl.TEXTURE0 + unit);
+    gl.bindTexture(gl.TEXTURE_2D, gl.createTexture());
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+  };
+  if (mind) {
+    texture(0);
+    texture(1);
+    for (const each of [ground, lines, dots]) each?.sample({ uMap: 0, uTrail: 1 });
+  }
+
   let w = 0, h = 0, ratio = 1, sharpness = 2;
   let time = world.from, open = 0, energy = 0, aim = 0;
   let pointer = [0, 0.1], target = [0, 0.1];
@@ -191,6 +217,14 @@ export function createStage(canvas: HTMLCanvasElement, world: World, lost: () =>
       uTime: time, uOpen: open, uEnergy: energy, uPointer: pointer, uSize: [w, h],
       uCentre: [w / 2, h * 0.63], uUnit: unit, uRatio: ratio, uCount: count, uSegments: segments,
     };
+    if (mind) {
+      const { map, trail, walker } = mind.at(time);
+      gl.activeTexture(gl.TEXTURE0);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, ...mind.size, 0, gl.RGBA, gl.UNSIGNED_BYTE, map);
+      gl.activeTexture(gl.TEXTURE1);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RG32F, trail.length / 2, 1, 0, gl.RG, gl.FLOAT, trail);
+      shared.uWalker = walker;
+    }
     gl.viewport(0, 0, canvas.width, canvas.height);
     gl.blendFunc(gl.ONE, gl.ZERO);
     ground.use(shared);

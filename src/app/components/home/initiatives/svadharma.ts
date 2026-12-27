@@ -1,103 +1,120 @@
 import type { World } from "./stage";
+import { CELL, CHAMBER, RINGS, TRAIL, WIDEST, createMaze } from "./maze";
 
-// Svadharma Design Programme. Many people, each finding a way.
+// Svadharma Design Programme. One point finds its own way through a vast maze.
 //
-// Every line is one trajectory. It comes from its own direction, passes near a
-// shared open space, turns there, and goes on along a way of its own; a point
-// travels it at its own pace. While the many keep different distances and turns,
-// they are a field of separate lives. When their distances agree, the edge of the
-// open space appears, clear and whole, though no line has drawn it: it exists only
-// between them. Then they loosen, and each goes on.
+// maze.ts builds the maze and walks it. Here it becomes light: the point carries a
+// lamp whose light runs along the passages and stops at the walls, the passages it
+// has known keep a little warmth, and a fine thread shows the way it came.
 
 export const svadharma: World = {
-  from: 56,
-  opening: 9,
-  count: [225, 160],
-  segments: 110,
-  dotCount: 130,
+  from: 70,
+  opening: 6,
+  count: [1, 1],
+  segments: TRAIL - 1,
+  dotCount: 1,
+  mind: () => ({ size: [WIDEST, RINGS], at: createMaze() }),
   common: `
-/** How far the whole has found its form. It arrives and leaves on two unequal periods. */
-float accord(float time) {
-  float x = .5 + .34 * sin(time * TAU / 53.) + .22 * sin(time * TAU / 34. + 1.2);
-  return .22 + .78 * smoothstep(.24, .74, x);
+uniform highp sampler2D uMap;   // one texel for each cell
+uniform highp sampler2D uTrail; // the way walked
+uniform vec2 uWalker;           // in cells
+const float CELL = ${CELL}, CHAMBER = ${CHAMBER}.;
+/** The whole maze turns a very little, one way and back. */
+mat2 sway() { return turn(.035 * sin(uTime * .05)); }
+/** How far the first unfolding has reached a place. It starts from the walker. */
+float shown(vec2 m, float chance) {
+  return smoothstep(0., 1., uOpen * 5.2 - length(m - uWalker) * .085 - chance * 1.1);
 }
 `,
   ground: `
+float cells(float ring) { return 12. * exp2(max(0., ceil(log2(TAU * (ring + .5) / 18.)))); }
+vec4 cell(float ring, float at) {
+  if (ring < CHAMBER) return texelFetch(uMap, ivec2(0), 0);
+  float n = cells(ring);
+  return texelFetch(uMap, ivec2(mod(at + n, n), ring), 0);
+}
 vec3 ground(vec2 p, vec2 uv) {
-  vec3 c = mix(vec3(.016, .088, .080), vec3(.040, .190, .162), smoothstep(-.05, 1.05, uv.y));
-  vec2 q = p - vec2(.06, .14);
-  c += vec3(.045, .085, .058) * exp(-dot(q, q) * 1.3);
-  // The open space brightens as the many agree.
-  c += vec3(.085, .090, .045) * exp(-dot(q, q) * 4.5) * accord(uTime - 4.) * smoothstep(.4, 1., uOpen);
-  c += vec3(.010, .022, .018) * (noise(p * 1.6 + uTime * .02) - .5);
+  vec3 c = mix(vec3(.012, .078, .068), vec3(.030, .160, .134), smoothstep(-.05, 1.05, uv.y));
+
+  c += vec3(.012, .050, .040) * exp(-dot(p, p) * 1.8);
+
+  vec2 m = p * sway() / CELL;
+  float r = length(m), ring = r < CHAMBER ? CHAMBER - 1. : floor(r);
+  float turnOf = fract(atan(m.y, m.x) / TAU);
+  float n = cells(ring), a = turnOf * n, at = floor(a), fa = a - at, wide = TAU * r / n;
+  float further = cells(ring + 1.), outAt = floor(turnOf * further);
+
+  // This cell, the four around it, and whether the way to each is open.
+  vec4 own = cell(ring, at), before = cell(ring, at - 1.), after = cell(ring, at + 1.);
+  vec4 inner = cell(ring - 1., floor(turnOf * cells(ring - 1.))), outer = cell(ring + 1., outAt);
+  float openIn = own.r, openBefore = own.g, openAfter = after.g, openOut = outer.r;
+  float fr = r - ring;
+  float toIn = fr, toBefore = fa * wide, toAfter = (1. - fa) * wide, toOut = 1. - fr;
+
+  // Light and warmth run on through openings and stop at walls.
+  vec2 lit = own.ba;
+  float wall = 1e3;
+  if (r < CHAMBER) {
+    toOut = CHAMBER - r;
+    lit += (outer.ba - own.ba) * openOut * smoothstep(1., 0., toOut) * .5;
+    wall = mix(toOut, 1e3, openOut);
+  } else {
+    lit += (inner.ba - own.ba) * openIn * max(0., .5 - fr) + (outer.ba - own.ba) * openOut * max(0., fr - .5);
+    lit += (before.ba - own.ba) * openBefore * max(0., .5 - fa) + (after.ba - own.ba) * openAfter * max(0., fa - .5);
+    wall = min(min(toIn + openIn * 1e3, toOut + openOut * 1e3), min(toBefore + openBefore * 1e3, toAfter + openAfter * 1e3));
+    // Every corner of a perfect maze carries at least one wall.
+    float side = min(toBefore, toAfter);
+    wall = min(wall, length(vec2(side, min(toIn, toOut))));
+    if (further > n) wall = min(wall, length(vec2(abs(fa - .5) * wide, toOut)));
+  }
+
+  float px = CELL * uUnit;              // CSS pixels in a cell
+  vec2 to = (m - uWalker) * CELL;
+  float away = length(to);
+  float calm = mix(.14, 1., smoothstep(.12, .52, uv.y));
+  vec2 foot = uv * uSize;
+  float corner = length(foot - uSize + .07 * uSize.x + 14.);
+  calm *= mix(.45, 1., smoothstep(14., 70., corner));
+  float grown = shown(m, hash2(vec2(ring, at) + .5));
+  vec2 hand = p - uPointer;
+  float touch = uEnergy * exp(-dot(hand, hand) * 7.);
+
+  float light = lit.x * smoothstep(0., .3, uOpen);
+  // The chamber is wide, so there the light thins out across the floor.
+  if (r < CHAMBER) light *= .22 + .45 * exp(-away * away * 60.);
+  float warm = lit.y * grown;
+  // Floors: dark, warm where the walker has been, bright where its lamp reaches.
+  float floorShade = 1. - .5 * exp(-wall * wall * 12.);
+  vec3 lamp = vec3(1., .74, .36);
+  c += calm * floorShade * (lamp * light * .50 + vec3(.200, .175, .055) * warm + vec3(.03, .10, .08) * touch);
+  // Walls.
+  float thick = 1.15 + .35 * light + .2 * warm;
+  float line = clamp((thick * .5 - wall * px) * uRatio + .5, 0., 1.) * min(1., thick * uRatio);
+  float field = .42 + .26 * noise(m * .11 + uTime * .03) + .26 * exp(-away * 1.6);
+  vec3 stone = vec3(.40, .66, .54) * (field + .6 * touch);
+  stone += vec3(.62, .52, .26) * warm * .65 + lamp * light * 1.1;
+  c = mix(c, c + stone * calm, line * grown);
+  // A little of the lamp hangs in the air above the walls.
+  c += calm * vec3(1., .78, .42) * (.22 * exp(-away * away * 160.) + .11 * exp(-away * away * 11.)) * smoothstep(0., .2, uOpen);
   return c;
 }`,
   lines: `
-vec3 path(float id, float t) {
-  float s = id / uCount;
-  float a1 = hash(id + .1) - .5, a2 = hash(id + .2) - .5, a3 = hash(id + .3) - .5, a4 = hash(id + .4);
-  float u = mix(-1.15, 1.95, t);
-  float own = accord(uTime - a4 * 7. - 3. * sin(s * TAU));
-  float loose = 1. - own * (1. - .35 * uEnergy);
-  float alone = step(.45, a4);
-
-  // Where it comes from, how near it passes, how it turns.
-  float from = s * TAU + uTime * .021 + loose * (a1 * .24 + .42 * sin(s * TAU * 3. + uTime * .05)) + alone * a3 * 2.;
-  float form = 1. + .20 * cos(2. * from + uTime * .037) + .11 * cos(3. * from - uTime * .029);
-  float near = .44 * form * (1. + loose * (a2 * .80 + .50 * sin(s * TAU * 5. - uTime * .06)));
-  float turning = .62 + .34 * sin(uTime * .031) + loose * (a3 * .42 + .42 * sin(s * TAU * 2. + uTime * .04));
-  float past = sqrt(u * u + .12);
-  vec2 q = turn(from + turning * past) * vec2(u, near);
-
-  // What was learnt goes on in one's own rhythm, further out and more so.
-  float after = smoothstep(-.1, 1.7, u);
-  float w = uTime * (.07 + .06 * a4);
-  float reach = after * (.10 + .17 * loose + .25 * alone);
-  q += reach * vec2(sin(u * (1.5 + 1.2 * a4) + w + a1 * TAU), cos(u * (1.2 + a2) - w * .8 + a3 * TAU));
-
-  float lift = .42 * u * sin(from * 2. + uTime * .03) + .25 * a2 * loose;
-  return vec3(q, lift);
-}
-vec2 view(vec3 v) {
-  v.yz = turn(.62 + .20 * sin(uTime * .033)) * v.yz;
-  v.xy = turn(.42 + .22 * sin(uTime * .023)) * v.xy;
-  return v.xy / (1. - .24 * v.z) * .96 + vec2(.06, .14);
-}
+vec2 stood(float i) { return texelFetch(uTrail, ivec2(int(i), 0), 0).xy; }
 vec2 curve(float id, float t) {
-  vec2 p = view(path(id, t));
-  vec2 to = p - uPointer;
-  return p + to * uEnergy * .16 * exp(-dot(to, to) * 5.);
-}
-float head(float id) {
-  float pace = .018 + .030 * hash(id + .9);
-  return fract(hash(id + .6) + uTime * pace) * 1.3 - .1;
+  float s = clamp(t, 0., 1.) * ${TRAIL - 1}., i = min(floor(s), ${TRAIL - 2}.);
+  return sway() * mix(stood(i), stood(i + 1.), s - i) * CELL;
 }
 void ink(float id, float t, vec2 p, out vec4 colour, out float width) {
-  float tone = hash(id + .8);
-  vec3 ivory = vec3(.92, .90, .80), sage = vec3(.50, .64, .50), gold = vec3(.88, .69, .36);
-  vec3 c = tone < .42 ? sage : tone < .74 ? ivory : gold;
-  float z = path(id, t).z;
-  float near = smoothstep(-.9, .9, z);
-  // What has been walked shows clearly and fades with time; what lies ahead is faint.
-  float behind = head(id) - t;
-  float walked = behind > 0. ? exp(-behind * 3.2) : exp(behind * 60.);
-  float ends = smoothstep(0., .22, t) * smoothstep(1., .70, t);
-  float a = (.05 + .10 * near + .40 * walked) * ends;
-  float began = smoothstep(0., .12, uOpen * 1.5 - hash(id + .55) * .5 - t * .85);
-  vec2 to = p - uPointer;
-  a *= began * mix(.16, 1., hush(p)) * (1. + uEnergy * (.2 + .9 * exp(-dot(to, to) * 5.)));
-  colour = vec4(c, a);
-  width = .7 + .35 * walked + .5 * step(.94, tone);
+  float fresh = exp((t - 1.) * 9.);
+  float a = smoothstep(0., .35, t) * (.22 + .45 * fresh) * mix(.2, 1., hush(p));
+  a *= shown(p * sway() / CELL, .5);
+  colour = vec4(mix(vec3(.86, .70, .36), vec3(1., .90, .66), fresh), a);
+  width = 1. + .5 * fresh;
 }`,
   dots: `
 void dot_(float id, out vec2 p, out vec4 colour, out float size) {
-  float t = head(id);
-  p = curve(id, clamp(t, 0., 1.));
-  float began = smoothstep(0., .12, uOpen * 1.5 - hash(id + .55) * .5 - t * .85);
-  float a = smoothstep(.02, .14, t) * smoothstep(.98, .86, t) * mix(.1, 1., hush(p));
-  // Before the way is found there is only the point itself.
-  a *= max(began, 0.);
-  colour = vec4(mix(vec3(.95, .96, .90), vec3(1., .88, .58), step(.8, hash(id + .8))), a * .95);
-  size = 1.7 + 1.7 * pow(hash(id + .35), 3.);
+  p = sway() * uWalker * CELL;
+  colour = vec4(1., .99, .95, smoothstep(0., .08, uOpen));
+  size = max(7., .048 * uUnit) * (.5 + .5 * smoothstep(0., .12, uOpen));
 }`,
 };
