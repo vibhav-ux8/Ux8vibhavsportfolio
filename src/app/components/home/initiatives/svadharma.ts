@@ -19,8 +19,8 @@ uniform highp sampler2D uMap;   // one texel for each cell
 uniform highp sampler2D uTrail; // the way walked
 uniform vec2 uWalker;           // in cells
 const float CELL = ${CELL}, CHAMBER = ${CHAMBER}.;
-/** The whole maze turns, once in about three and a half minutes. */
-mat2 spin() { return turn(uTime * .030); }
+/** The whole maze turns clockwise, once in about three and a half minutes. */
+mat2 spin() { return turn(-uTime * .030); }
 /**
  * How the maze gives way to the cursor: it swells beneath it, ripples run outwards
  * as over water, and the whole leans a little the same way.
