@@ -5,6 +5,717 @@ import type { BlogPost } from './blog';
 
 export const canonPosts: BlogPost[] = [
   {
+    "id": "canon-008",
+    "title": "Rasa: The Design of Evoked Experience",
+    "excerpt": "On the Nāṭyaśāstra’s philosophy of composed feeling, and why design must aspire beyond delight.",
+    "date": "December 29, 2026",
+    "readTime": "17 min read",
+    "tags": [
+      "Indian Knowledge Systems",
+      "Design Philosophy",
+      "Design Education"
+    ],
+    "category": "DPI & Governance",
+    "slug": "rasa-the-design-of-evoked-experience",
+    "image": "/blog/rasa-the-design-of-evoked-experience/cover.jpg",
+    "content": [
+      {
+        "id": "rde-001",
+        "type": "heading",
+        "content": "I. A First Encounter with Rasa",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rde-002",
+        "type": "text",
+        "content": "My earliest encounters with the world of performed experience go back to my school days in Ponda, Goa, where I attended summer theatre workshops conducted by Hams Theatre. As a child, I was encountering a form of making in which meaning was not confined to an object. Theatre depended on what happened between the people performing, the space, the passage of time and the people receiving the performance."
+      },
+      {
+        "id": "rde-003",
+        "type": "text",
+        "content": "I now see those workshops as an important beginning to a designer’s education. The stage is a place where a gesture can matter as much as a sentence, where silence has a purpose, where light can change the meaning of what is already there. The tradition of Indian theatre asks us to take such relationships seriously."
+      },
+      {
+        "id": "rde-004",
+        "type": "image",
+        "content": "/blog/rasa-the-design-of-evoked-experience/fig-01.webp",
+        "metadata": {
+          "alt": "Diagram: theatre (gesture and performance) leads to cultural life (ritual and relationship), then to design practice (composed encounters)",
+          "caption": "The author’s remembered formative experiences and their contemporary interpretation; not a reconstruction of a specific workshop."
+        }
+      },
+      {
+        "id": "rde-005",
+        "type": "text",
+        "content": "My attraction to rasa has also grown through sacred places, festivals, classical music and dance. I find it everywhere in Indian cultural life, not only in formal works of art. A home, a pilgrimage, a meal shared with others, a moment of worship or a performance can carry an aesthetic and emotional richness that exceeds their obvious function."
+      },
+      {
+        "id": "rde-006",
+        "type": "text",
+        "content": "In my present work, whether a digital experience, a game, an illustration or a landscape, I am interested in a more demanding question than whether the result looks good. What may arise in the person who encounters it? What can the designer knowingly contribute, and what must remain beyond the designer’s control?"
+      },
+      {
+        "id": "rde-007",
+        "type": "text",
+        "content": "*An experience is not simply made; it is encountered.*"
+      },
+      {
+        "id": "rde-008",
+        "type": "heading",
+        "content": "II. Beyond the Poverty of Delight",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rde-009",
+        "type": "text",
+        "content": "Design discourse has a tendency to reward the attractive, efficient and immediately satisfying. Delight can be a valuable quality, but I do not think it gives us a sufficiently rich vocabulary for the experiences worth designing. A person may be moved by beauty, troubled by injustice, strengthened by courage or quietened by a view of the natural world. None of these needs to be entertaining."
+      },
+      {
+        "id": "rde-010",
+        "type": "text",
+        "content": "Don Norman’s emotional design framework provides a serious contemporary counterpoint. It distinguishes visceral, behavioural and reflective aspects of our relationships with designed things [1]. The importance of usability and meaning is not lost there. My argument is not that his account is inadequate on its own terms; it is that Bharatiya aesthetics opens a complementary inquiry into the arrangement of conditions through which a particular aesthetic experience may emerge."
+      },
+      {
+        "id": "rde-011",
+        "type": "image",
+        "content": "/blog/rasa-the-design-of-evoked-experience/fig-02.webp",
+        "metadata": {
+          "alt": "Diagram: Don Norman (visceral, behavioural, reflective) alongside rasa theory (composition and aesthetic relish)",
+          "caption": "Complementary lenses: modern emotional design addresses layers of response, while this article adapts rasa as a compositional inquiry."
+        }
+      },
+      {
+        "id": "rde-012",
+        "type": "text",
+        "content": "Convenience is essential in many contexts, and a public service that wastes the citizen’s time is not made better by elaborate visual treatment. But convenience alone cannot describe the human meaning of a memorial, a temple, a festival, a home or a work of art. Likewise, in a serious public service the relevant ambition may be reliability or dignity rather than surprise."
+      },
+      {
+        "id": "rde-013",
+        "type": "text",
+        "content": "The problem is also cultural. When every experience is treated as a transaction, we risk neglecting the sacred, the contemplative and the relationships that give ordinary life meaning. The philosophical grounding for this concern is developed in [Article 004, Designing from Our Own Ground](/blog/designing-from-our-own-ground)."
+      },
+      {
+        "id": "rde-014",
+        "type": "text",
+        "content": "*Delight is one possibility, not the measure of all experience.*"
+      },
+      {
+        "id": "rde-015",
+        "type": "heading",
+        "content": "III. The Grammar of Savoured Experience",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rde-016",
+        "type": "text",
+        "content": "The word rasa evokes taste or essence. In the context of classical Indian dramaturgy it refers to a particular kind of aesthetic relishing, rather than merely an everyday mood. The Nāṭyaśāstra attributed to Bharata offers a sophisticated account of how this arises in performance. Its rasa-sūtra brings together vibhāva, anubhāva and vyabhicāri-bhāva [2–3]."
+      },
+      {
+        "id": "rde-017",
+        "type": "image",
+        "content": "/blog/rasa-the-design-of-evoked-experience/fig-03.webp",
+        "metadata": {
+          "alt": "Diagram: vibhāva (determinants and conditions), anubhāva (manifested expression) and vyabhicāri-bhāva (transient states) lead to rasa, aesthetic relish, in relation to the sthāyi-bhāva, or enduring emotion",
+          "caption": "Simplified classical concepts: the diagram represents a relationship among compositional elements, not a deterministic psychological equation."
+        }
+      },
+      {
+        "id": "rde-018",
+        "type": "text",
+        "content": "Vibhāva refers to determinants or circumstances; ālambana is the principal object or support, and uddīpana comprises conditions that intensify it. Anubhāva refers to the manifested or enacted expression of a state, not simply any system response. Vyabhicāri-bhāvas are transient states that enrich the enduring emotion, or sthāyi-bhāva. Later theorists differ in their accounts of how aesthetic relish arises, including the relation between actor, character and spectator [4]."
+      },
+      {
+        "id": "rde-019",
+        "type": "text",
+        "content": "This is important for designers because the tradition does not confuse the stimulus, the emotion represented and the aesthetic experience received. A representation of sadness is not the same as causing everyday sadness. A performance can make sorrow aesthetically meaningful without making the spectator wish to suffer."
+      },
+      {
+        "id": "rde-020",
+        "type": "text",
+        "content": "I borrow the compositional insight, not a literal psychological formula. In contemporary design, the object, surroundings, rhythm, expressions and circumstances can be studied together. The resulting experience remains contingent upon the person, their cultural comprehension, memories and situation."
+      },
+      {
+        "id": "rde-021",
+        "type": "text",
+        "content": "*Rasa is more than an emotion; it is an aesthetic mode of experiencing.*"
+      },
+      {
+        "id": "rde-022",
+        "type": "heading",
+        "content": "IV. The Nine Rasas: A Vocabulary of Range",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rde-023",
+        "type": "text",
+        "content": "The classical tradition describes eight rasas in Bharata’s account; śānta, or peaceful stillness, is developed and defended in later aesthetic debate, notably in Abhinavagupta’s commentary [5]. The familiar ninefold vocabulary provides an extraordinary range through which to study composed experiences."
+      },
+      {
+        "id": "rde-024",
+        "type": "text",
+        "content": "Contemporary designers must resist reducing these categories to colour palettes or pictograms. No colour universally produces one rasa. Gesture, narrative, context, rhythm and interpretation operate together. Nor is a fearful event automatically bhayānaka in the aesthetic sense: an actual public service must not produce fear in the name of emotional richness."
+      },
+      {
+        "id": "rde-025",
+        "type": "text",
+        "content": "The following table offers possible design questions, rather than rules for reproducing nine emotions. They are invitations to observe and compose with sensitivity, with the wider purpose of the encounter always in view."
+      },
+      {
+        "id": "rde-026",
+        "type": "text",
+        "content": "*Interpretive design prompts, not a normative colour code or a claim that public services should induce these states.*\n**Śṛṅgāra, love / beauty.** Invite tenderness\n**Hāsya, comic delight.** Play with incongruity\n**Karuṇa, pathos.** Make room for care\n**Raudra, fury.** Confront indignation\n**Vīra, heroic courage.** Explore resolve\n**Bhayānaka, fear.** Explore tension in art\n**Bībhatsa, aversion.** Question repulsion\n**Adbhuta, wonder.** Invite discovery\n**Śānta, peace.** Give room for stillness"
+      },
+      {
+        "id": "rde-027",
+        "type": "text",
+        "content": "*A rich vocabulary makes room for experiences that delight alone cannot describe.*"
+      },
+      {
+        "id": "rde-028",
+        "type": "heading",
+        "content": "V. Sacredness and the Everyday",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rde-029",
+        "type": "text",
+        "content": "What concerns me about contemporary experience design is the tendency to secularise experience in the sense of stripping it of sacred significance, as if the only things worthy of design were the measurable, consumable or immediately useful. This is my philosophical concern, not an argument against religious neutrality in public institutions."
+      },
+      {
+        "id": "rde-030",
+        "type": "text",
+        "content": "Indian cultural life often brings the sacred into ordinary existence. Festivals, family traditions, worship, pilgrimage, music, food, craft and the rhythms of seasonal change offer different ways of recognising life as more than individual consumption. Rasa is not confined to a stage or a gallery, although its classical meaning is specifically aesthetic."
+      },
+      {
+        "id": "rde-031",
+        "type": "text",
+        "content": "*A proposed distinction between practical, relational and sacred dimensions of everyday life.*\n**Practical.** What supports everyday activity?\n**Relational.** What strengthens connection and care?\n**Sacred.** What invites reverence and meaning, without imposing belief?"
+      },
+      {
+        "id": "rde-032",
+        "type": "text",
+        "content": "Sacredness, for the purposes of design, invites questions about reverence, attention and the scale of our own concerns. A sacred experience cannot be guaranteed by an icon, a Sanskrit word or a dramatic visual effect. It may emerge through meaning, belief, practice and relationships accumulated over a lifetime. Those meanings also differ between people and traditions."
+      },
+      {
+        "id": "rde-033",
+        "type": "text",
+        "content": "A public institution must serve people of every belief and none equally. Recognising the richness of sacred life does not require imposing belief. It requires sufficient cultural intelligence to understand what matters to different people and to protect freedom of conscience."
+      },
+      {
+        "id": "rde-034",
+        "type": "text",
+        "content": "*Sacredness cannot be manufactured through ornament.*"
+      },
+      {
+        "id": "rde-035",
+        "type": "heading",
+        "content": "VI. Darśana: Experience Beyond the Screen",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rde-036",
+        "type": "text",
+        "content": "Diana Eck’s study of darśana explores seeing the divine image in the Hindu tradition, including the interrelationships of image, temple and pilgrimage [6]. I find this a powerful way to think about a composed encounter, provided that the devotional act itself is not reduced to a design technique."
+      },
+      {
+        "id": "rde-037",
+        "type": "image",
+        "content": "/blog/rasa-the-design-of-evoked-experience/fig-04.webp",
+        "metadata": {
+          "alt": "A temple threshold in laterite and dark stone, with oil lamps, opening on to a lit inner shrine",
+          "caption": "Conceptual temple threshold illustration; AI-generated, not a depiction of a particular shrine."
+        }
+      },
+      {
+        "id": "rde-038",
+        "type": "text",
+        "content": "Consider a temple visit. An approach, a threshold, changing scale, sound, light, a ritual and the presence of others can frame the encounter with a sacred image. These are not universally identical across temples. The diagrammatic reading of approach and revelation is my interpretation of an experiential possibility, rather than a claim that all temple architecture follows the same sequence."
+      },
+      {
+        "id": "rde-039",
+        "type": "text",
+        "content": "Contemporary digital design can learn from the relationship between pacing, anticipation and revelation. It can also learn from the restraint of a space that does not demand immediate engagement. Every interaction need not compete for attention, and every transition need not become a spectacle."
+      },
+      {
+        "id": "rde-040",
+        "type": "text",
+        "content": "What cannot be transferred mechanically is the meaning of darśana to a devotee. The visual experience is embedded in faith, practice, memory and community. The designer must be able to distinguish what can be composed from what deserves to remain unappropriated."
+      },
+      {
+        "id": "rde-041",
+        "type": "text",
+        "content": "*A threshold can change the quality of attention.*"
+      },
+      {
+        "id": "rde-042",
+        "type": "heading",
+        "content": "VII. Wonder Beyond Expectation",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rde-043",
+        "type": "text",
+        "content": "I find an experience especially profound when it takes me beyond my expectations. At its best, wonder can arise through a surprising relationship, a previously unseen detail, a vastness that exceeds our ordinary scale of attention or a new understanding of what was already familiar."
+      },
+      {
+        "id": "rde-044",
+        "type": "text",
+        "content": "In Dharmic Futures, my creative interest includes the relationship between mystery, future, refinement and celestial imagination. In Srujanalaya, I am working with refined visual backgrounds, subtle movements and the way a digital encounter unfolds. Such intentions cannot be taken as proof that visitors will experience adbhuta; that needs to be explored through their own responses."
+      },
+      {
+        "id": "rde-045",
+        "type": "image",
+        "content": "/blog/rasa-the-design-of-evoked-experience/fig-05.webp",
+        "metadata": {
+          "alt": "Diagram: anticipation (invite attention), encounter (reveal a relationship), afterglow (allow reflection)",
+          "caption": "Proposed experiential sequence; no claim that wonder follows a fixed timeline or can be guaranteed."
+        }
+      },
+      {
+        "id": "rde-046",
+        "type": "text",
+        "content": "My sacred-site illustrations likewise bring composition, proportion, atmosphere and revelation together. What matters is not simply visual complexity, but what a relationship between elements might allow someone to notice or contemplate. Kashi, Parv Darshini and other cultural projects create opportunities to explore rasa through play, narrative and time. The learning dimension of play is examined further in Article 023, Play as a Teacher."
+      },
+      {
+        "id": "rde-047",
+        "type": "text",
+        "content": "I distinguish wonder from shock. A sudden distraction can capture attention without giving the experience any enduring meaning. The designer can compose the conditions for discovery and leave room for the imagination, while resisting the temptation to demand admiration."
+      },
+      {
+        "id": "rde-048",
+        "type": "text",
+        "content": "*Wonder is an invitation to see beyond what was expected.*"
+      },
+      {
+        "id": "rde-049",
+        "type": "heading",
+        "content": "VIII. Kuteeram and the Experience of Place",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rde-050",
+        "type": "text",
+        "content": "Kuteeram has given me a different medium in which to explore experience. At the scale of a home and its surroundings, design decisions embrace natural materials, trees, water, views, light, conversation and the passage of the day. The environment is not a screen that ends when a task is complete. It participates in everyday life."
+      },
+      {
+        "id": "rde-051",
+        "type": "text",
+        "content": "The laterite cottage, shaded areas, a study, the veranda, the outdoor seating beneath trees and the places for shared meals are part of the project vocabulary. I see them as opportunities to understand how ordinary routines, friendship and the changing natural world can shape an encounter with place. This is an account of design intentions and possibilities, not a claim that a completed environment has been evaluated."
+      },
+      {
+        "id": "rde-052",
+        "type": "image",
+        "content": "/blog/rasa-the-design-of-evoked-experience/fig-06.webp",
+        "metadata": {
+          "alt": "Diagram: cottage (shelter and ordinary work), veranda (shade and conversation) and landscape (trees, water and seasons) lead to everyday life as the encounter, where lived patterns change across hours, people and seasons",
+          "caption": "Conceptual diagram drawn from Kuteeram’s design vocabulary; not a survey or construction plan."
+        }
+      },
+      {
+        "id": "rde-053",
+        "type": "text",
+        "content": "Architecture makes the limitations of designing experience especially clear. Weather, seasons, plants, the habits of people and their relationships continue to alter the atmosphere long after a designer has made a decision. A home that invites contemplation must also serve the ordinary practical demands of living."
+      },
+      {
+        "id": "rde-054",
+        "type": "text",
+        "content": "Rasa is thus a possible lens for examining place through light, material, scale, movement and relationships. The same concern extends into my thinking about creation in Article 021, The Home of Creation."
+      },
+      {
+        "id": "rde-055",
+        "type": "text",
+        "content": "*A place is experienced through life, not merely through its appearance.*"
+      },
+      {
+        "id": "rde-056",
+        "type": "heading",
+        "content": "IX. The Grave Rasas and Public Responsibility",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rde-057",
+        "type": "text",
+        "content": "Maya Lin’s Vietnam Veterans Memorial offers a compelling cross-cultural example of a composed encounter with grief and remembrance. Its polished dark granite walls, embedded in the landscape and bearing names, reflect the visitors alongside the inscriptions [7]. The work allows a relationship between person, place and memory without prescribing a single response."
+      },
+      {
+        "id": "rde-058",
+        "type": "text",
+        "content": "I understand this through the lens of karuṇa, while recognising that the memorial belongs to its own historical and cultural context and was not designed according to Indian rasa theory. Its power also illustrates why not every valuable experience can be assessed through positive satisfaction or delight."
+      },
+      {
+        "id": "rde-059",
+        "type": "image",
+        "content": "/blog/rasa-the-design-of-evoked-experience/fig-07.webp",
+        "metadata": {
+          "alt": "Diagram: person arrives (an existing concern), service encounter (clear, respectful action), person leaves (informed and able to act)",
+          "caption": "The desired public-service experience is grounded in what the institution actually delivers."
+        }
+      },
+      {
+        "id": "rde-060",
+        "type": "text",
+        "content": "A public service has a different intention from a memorial or a performance. A person seeking healthcare, filing a report or obtaining a necessary document is not primarily an audience for art. They deserve clear information, reliability, agency, respectful treatment and a path through difficulty. It is ethically inappropriate to treat their anxiety as a creative material for dramatic effect."
+      },
+      {
+        "id": "rde-061",
+        "type": "text",
+        "content": "The designer’s role in a consequential system is to convey dependable competence through both the interface and the institution behind it. The responsibilities of such designers are considered in [Article 006, The Operator’s Console](/blog/the-operators-console) and [Article 005, The Underserved Citizen](/blog/the-underserved-citizen)."
+      },
+      {
+        "id": "rde-062",
+        "type": "text",
+        "content": "*Reliability is not a visual style. It is an earned experiential quality.*"
+      },
+      {
+        "id": "rde-063",
+        "type": "heading",
+        "content": "X. Case Study: Passport Seva Kendras",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rde-064",
+        "type": "text",
+        "content": "India’s Passport Seva Project illustrates how public-service experiences can change through the coordination of administrative processes, digital systems, physical environments and personnel. The Ministry of External Affairs reported that all 77 planned Passport Seva Kendras were operational by June 2012, working with Tata Consultancy Services [8]."
+      },
+      {
+        "id": "rde-065",
+        "type": "text",
+        "content": "A contemporary Business Standard report describes an applicant’s contrast between an earlier prolonged queue and the more streamlined renewal experience at a Mumbai Kendra, while also noting remaining problems [9]. These accounts are evidence of reported changes in service organisation; they are not a comprehensive measurement of feelings or proof that all applicants shared the experience."
+      },
+      {
+        "id": "rde-066",
+        "type": "image",
+        "content": "/blog/rasa-the-design-of-evoked-experience/fig-08.webp",
+        "metadata": {
+          "alt": "Diagram: before visit (clear requirements and access), at the centre (order, assistance and dignity), after the visit (credible status and recourse)",
+          "caption": "Interpretive service journey; not the exact operational workflow of a Passport Seva Kendra."
+        }
+      },
+      {
+        "id": "rde-067",
+        "type": "text",
+        "content": "The useful lesson is that the emotional quality of a public service emerges from the entire encounter: finding the service, understanding requirements, reaching the premises, knowing where to go, receiving assistance and seeing an appropriate next step. Digital convenience cannot compensate for uncertainty or indignity elsewhere in the process."
+      },
+      {
+        "id": "rde-068",
+        "type": "text",
+        "content": "For me, the ambition here is not to impose a rasa vocabulary on an institution. It is to recognise that respect, confidence and a sense of being taken seriously can emerge from consistent service delivery. At national scale, as argued in [Article 007, At the Scale of a Billion](/blog/at-the-scale-of-a-billion), quality depends on the maturity of institutions as much as the digital infrastructure."
+      },
+      {
+        "id": "rde-069",
+        "type": "text",
+        "content": "*A dignified service must be organised to deliver dignity.*"
+      },
+      {
+        "id": "rde-070",
+        "type": "heading",
+        "content": "XI. A Method of Evocation, Not Control",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rde-071",
+        "type": "text",
+        "content": "I propose a contemporary design approach informed by rasa: begin with the situation of a person, not with a desired emotional outcome detached from their reality. Ask what the context calls for, which parts of the experience can be deliberately composed, and what should remain open to personal interpretation."
+      },
+      {
+        "id": "rde-072",
+        "type": "text",
+        "content": "*A proposed design method inspired by rasa; feedback informs subsequent composition, not the manipulation of people.*\n**Understand.** Person, setting, purpose and existing state\n**Compose.** Form, rhythm, material, language and service\n**Encounter.** Leave room for personal interpretation\n**Evaluate & revise.** Listen to unexpected responses and observe consequences"
+      },
+      {
+        "id": "rde-073",
+        "type": "text",
+        "content": "Identify the ingredients available to the designer: objects, visual hierarchy, spatial organisation, rhythm, movement, material, sound, silence, language, narrative and human interaction. In a public service, add staffing, accessibility, clarity, evidence, recovery and the real ability to fulfil a promise. Then compose and test the encounter."
+      },
+      {
+        "id": "rde-074",
+        "type": "text",
+        "content": "Evaluation should invite the person’s own account rather than simply ask whether the designer succeeded in producing a named rasa. Observe actions, listen to descriptions, identify unexpected interpretations, distinguish preference from actual outcomes and pay attention to those who experience the design differently. Ask what ought to be changed, not how to compel the desired answer."
+      },
+      {
+        "id": "rde-075",
+        "type": "text",
+        "content": "This is a proposed method, not an experimentally validated adaptation of the Nāṭyaśāstra. Its central conviction is that the designer can make certain conditions more or less favourable, but the experience belongs to the experiencer."
+      },
+      {
+        "id": "rde-076",
+        "type": "text",
+        "content": "*Prepare the conditions. Do not claim ownership of the feeling.*"
+      },
+      {
+        "id": "rde-077",
+        "type": "heading",
+        "content": "XII. The Ethics and Limits of Design",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rde-078",
+        "type": "text",
+        "content": "As designers we are tempted to believe that a sufficiently clever system will resolve the complexity of human life. We must recognise the limits of our systems and ideas. Nothing we make is an ultimate answer. The universe does not arrange itself around the intentions of the designer."
+      },
+      {
+        "id": "rde-079",
+        "type": "text",
+        "content": "That conviction shapes my approach to the ethics of experience design. Never manufacture false trust. Do not conceal information, exploit fear, manipulate vulnerable people or compromise freedom of judgement. An attractive interface must never lend unwarranted authority to an unreliable institution, and a persuasive experience must not become a mechanism for coercion."
+      },
+      {
+        "id": "rde-080",
+        "type": "image",
+        "content": "/blog/rasa-the-design-of-evoked-experience/fig-09.webp",
+        "metadata": {
+          "alt": "Diagram: within our influence (choices, truthful expression, access and consequences) alongside beyond our control (personal interpretation, nature, time and uncertainty)",
+          "caption": "The designer’s responsibility concerns choices and consequences, while the person’s experience remains their own."
+        }
+      },
+      {
+        "id": "rde-081",
+        "type": "text",
+        "content": "Respect for cultural sensitivity is equally important. The fact that an image, gesture or ritual has meaning for one person does not entitle us to assume it has the same meaning for everyone. In commercial contexts, a designed experience should not sacrifice people’s wellbeing for compulsive engagement."
+      },
+      {
+        "id": "rde-082",
+        "type": "text",
+        "content": "The ambition of design may be considerable, but it must proceed with humility. We work within systems of people, institutions, nature, time and uncertainty that exceed our control. A person is not an input into our aesthetic equation. They have the freedom to experience what we make differently from the way we intended."
+      },
+      {
+        "id": "rde-083",
+        "type": "text",
+        "content": "*Recognise the limits of what design can know, promise and control.*"
+      },
+      {
+        "id": "rde-084",
+        "type": "heading",
+        "content": "XIII. Teaching Rasa as a Design Practice",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rde-085",
+        "type": "text",
+        "content": "Rasa belongs in a contemporary design education only if the student engages with it as more than heritage terminology. Theatre, music, dance, literature, art, architecture and observed cultural life can be studied as distinct practices of composition, each with its own domain knowledge and history."
+      },
+      {
+        "id": "rde-086",
+        "type": "text",
+        "content": "The student needs to experience how narrative, gesture, timing, space and material change the quality of attention. They should also understand how to listen to the responses of different participants without treating one interpretation as definitive. A study of aesthetics must make room for both cultural literacy and intellectual rigour."
+      },
+      {
+        "id": "rde-087",
+        "type": "image",
+        "content": "/blog/rasa-the-design-of-evoked-experience/fig-10.webp",
+        "metadata": {
+          "alt": "Diagram: encounter (study a lived experience), compose (create a considered alternative), reflect (observe, critique and revise)",
+          "caption": "A proposed studio learning cycle, not a claim about the current curriculum."
+        }
+      },
+      {
+        "id": "rde-088",
+        "type": "text",
+        "content": "The Svadharma Design Programme could make such inquiry an interdisciplinary studio. A student might compare a performance, a public space and a digital experience, identify their compositional structures, and deliberately create an alternative. They should explain what they intended, observe the responses, identify unanticipated effects and revise."
+      },
+      {
+        "id": "rde-089",
+        "type": "text",
+        "content": "Practitioners who can bring the realities of their craft into the school are central to this ambition, an argument elaborated in [Article 003, The First Teachers](/blog/the-first-teachers). The aim is not a graduate who knows nine Sanskrit names, but a designer capable of careful composition, cultural understanding, ethical judgement and openness to the experiences of others."
+      },
+      {
+        "id": "rde-090",
+        "type": "text",
+        "content": "*Teach aesthetic judgement through making, witnessing and reflection.*"
+      },
+      {
+        "id": "rde-091",
+        "type": "heading",
+        "content": "XIV. Studio Brief: A Patient Who Is Expected",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rde-092",
+        "type": "text",
+        "content": "Proposed six-week studio, inspired by Goa Medical College’s outpatient appointment system. The Government of Goa announced an initial online-booking trial starting 4 February 2026 across five departments [10]. Subsequent reporting recorded both phased expansion and difficulties involving queues and registration [11–12]. These are time-specific observations, not a current assessment of the hospital."
+      },
+      {
+        "id": "rde-093",
+        "type": "text",
+        "content": "Consider a fictional older patient from Ponda arriving with a booking, unsure whether further registration is required. The aim is to design an end-to-end experience in which requirements, timing, direction, accessible assistance and communication are understandable. Clinical urgency and staff workflows must be respected; no prototype should promise a clinical outcome or an exact waiting time without evidence."
+      },
+      {
+        "id": "rde-094",
+        "type": "image",
+        "content": "/blog/rasa-the-design-of-evoked-experience/fig-11.webp",
+        "metadata": {
+          "alt": "Diagram: weeks 1–2, study journey and feeling; weeks 3–4, compose a service concept; weeks 5–6, evaluate and revise",
+          "caption": "Fictional teaching scenario; no medical or operational intervention is proposed without institutional approval."
+        }
+      },
+      {
+        "id": "rde-095",
+        "type": "text",
+        "content": "**Weeks 1–2:** With appropriate permissions, observe service journeys and interview patients and staff who consent. Map the practical journey and self-reported feelings; use no identifiable medical records. **Weeks 3–4:** Design and compare accessible booking confirmations, arrival signage, waiting communication and help pathways."
+      },
+      {
+        "id": "rde-096",
+        "type": "text",
+        "content": "**Weeks 5–6:** Test synthetic scenarios with willing participants, including people with limited digital experience. Assess clarity, accuracy of expectations, staff burden, accessibility, perceived respect and the ability to act. Present a service blueprint, prototype and evaluation report alongside unresolved operational questions."
+      },
+      {
+        "id": "rde-097",
+        "type": "text",
+        "content": "*A patient deserves a service that earns confidence, not a message that merely claims it.*"
+      },
+      {
+        "id": "rde-098",
+        "type": "heading",
+        "content": "XV. The Savoured State",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rde-099",
+        "type": "text",
+        "content": "The first lesson I take from rasa is that the vocabulary of experience is much richer than delight. The second is that the elements of composition deserve deliberate attention. The third, perhaps the most important, is that an experience cannot be wholly possessed by its maker."
+      },
+      {
+        "id": "rde-100",
+        "type": "text",
+        "content": "My childhood encounters with theatre in Ponda, my attraction to the sacred and my work across digital experiences, cultural projects, illustrations, games and physical environments are different paths into the same question. What can we make that gives a person the possibility of encountering something more meaningful than they initially expected?"
+      },
+      {
+        "id": "rde-101",
+        "type": "image",
+        "content": "/blog/rasa-the-design-of-evoked-experience/fig-12.webp",
+        "metadata": {
+          "alt": "Diagram: compose (attention, form and meaning), care (truth, context and responsibility), release (freedom and openness)",
+          "caption": "A synthesis of the essay’s proposed commitments: composition, openness and responsibility."
+        }
+      },
+      {
+        "id": "rde-102",
+        "type": "text",
+        "content": "In some contexts this may be adbhuta or śānta in the aesthetic sense. In others it may be a reliable public service, clarity, confidence or a relationship strengthened through the everyday. The design objective must be appropriate to the situation, without confusing ordinary functional or ethical outcomes with classical aesthetic relish."
+      },
+      {
+        "id": "rde-103",
+        "type": "text",
+        "content": "There is great creative possibility in studying the Bharatiya tradition seriously, rather than copying its outward forms. There is equal importance in recognising our smallness before the complexity of the world. Compose with care. Leave room for what cannot be predicted. Let the experience belong to the person."
+      },
+      {
+        "id": "rde-104",
+        "type": "text",
+        "content": "*The designer prepares the conditions; the experience belongs to the person.*"
+      },
+      {
+        "id": "rde-105",
+        "type": "heading",
+        "content": "References",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rde-106",
+        "type": "text",
+        "content": "[1] Norman, D. A. *Emotional Design: People and Things*. Author’s account of visceral, behavioural and reflective levels. [jnd.org](https://jnd.org/emotional-design-people-and-things/)"
+      },
+      {
+        "id": "rde-107",
+        "type": "text",
+        "content": "[2] INFLIBNET e-PG Pathshala. The Rasa Theory of Bharata, Indian Aesthetics and Fine Arts. [ebooks.inflibnet.ac.in](https://ebooks.inflibnet.ac.in/icp04/chapter/the-rasa-theory-of-bharata/)"
+      },
+      {
+        "id": "rde-108",
+        "type": "text",
+        "content": "[3] INFLIBNET e-PG Pathshala. Nāṭyaśāstra, Vedic, Epic and Puranic Culture of India. [ebooks.inflibnet.ac.in](https://ebooks.inflibnet.ac.in/icp05/chapter/na%E1%B9%ADyasastra/)"
+      },
+      {
+        "id": "rde-109",
+        "type": "text",
+        "content": "[4] INFLIBNET e-PG Pathshala. Rasa, Indian Literary Criticism and Theory (schools of interpretation). [ebooks.inflibnet.ac.in](https://ebooks.inflibnet.ac.in/engp11/chapter/rasa/)"
+      },
+      {
+        "id": "rde-110",
+        "type": "text",
+        "content": "[5] INFLIBNET e-PG Pathshala. Abhinavagupta: Abhinavabharati (śānta and aesthetic interpretation). [ebooks.inflibnet.ac.in](https://ebooks.inflibnet.ac.in/engp11/chapter/abhinavagupta-abhinavabharati/)"
+      },
+      {
+        "id": "rde-111",
+        "type": "text",
+        "content": "[6] Eck, D. L. (1998). *Darsan: Seeing the Divine Image in India*, 3rd ed. Columbia University Press. [cup.columbia.edu](https://cup.columbia.edu/book/darsan/9780231112659/)"
+      },
+      {
+        "id": "rde-112",
+        "type": "text",
+        "content": "[7] U.S. National Park Service. Vietnam Veterans Memorial (design and interpretive overview). [home.nps.gov](https://home.nps.gov/places/000/vietnam-veterans-memorial.htm)"
+      },
+      {
+        "id": "rde-113",
+        "type": "text",
+        "content": "[8] Ministry of External Affairs. India Foreign Relations 2012, section on Passport Seva Kendras. [mea.gov.in](https://www.mea.gov.in/images/pdf/india-foreign-relation-2012.pdf#page=206)"
+      },
+      {
+        "id": "rde-114",
+        "type": "text",
+        "content": "[9] Shinde, S. Passport centres show the way. *Business Standard*, updated 20 January 2013. [business-standard.com](https://www.business-standard.com/amp/article/beyond-business/passport-centres-show-the-way-112093000040_1.html)"
+      },
+      {
+        "id": "rde-115",
+        "type": "text",
+        "content": "[10] Government of Goa, Department of Information and Publicity (30 January 2026). Online booking of slots for GMC OPD services from Feb 4. [dip.goa.gov.in](https://dip.goa.gov.in/online-booking-of-slots-for-gmc-opd-services-from-feb-4/)"
+      },
+      {
+        "id": "rde-116",
+        "type": "text",
+        "content": "[11] The Goan (9 May 2026). GMC adds 7 more depts for online OPD appointments. [thegoan.net](https://www.thegoan.net/goa-news/%EF%BB%BFgmc-adds-7-more-depts-for-online-opd-appointments/147887.html)"
+      },
+      {
+        "id": "rde-117",
+        "type": "text",
+        "content": "[12] Times of India (2026). Queues continue at GMC as online slots find few takers. [timesofindia.indiatimes.com](https://timesofindia.indiatimes.com/city/goa/queues-continue-at-gmc-as-online-slots-find-few-takers/articleshow/130341351.cms)"
+      },
+      {
+        "id": "rde-118",
+        "type": "heading",
+        "content": "Research and authorship note",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "rde-119",
+        "type": "text",
+        "content": "Personal accounts and project interests are drawn from the author’s interview responses. No outcomes are attributed to projects without evidence. The classical concepts are scholarly summaries, and the proposed methods, design interpretations and studio are contemporary authorial proposals, not established clinical or psychological models. The cover and the temple threshold are conceptual illustrations, AI-generated; the cover is not a photograph of the author’s childhood workshop. Sources checked 29 December 2026. Articles 021 and 023, mentioned in the text, are not yet published on this site."
+      }
+    ]
+  },
+  {
     "id": "canon-007",
     "title": "At the Scale of a Billion",
     "excerpt": "On designing digital public infrastructure for everyone at once, and holding the billion and the one in mind together.",
