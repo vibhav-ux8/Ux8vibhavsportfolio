@@ -1750,7 +1750,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "pat-005",
         "type": "text",
-        "content": "The game is an evolving concept. I will distinguish proposed mechanics from validated rules and observed playtest outcomes. A thoughtful intention does not ensure that a game actually teaches what its maker intends; the relationship between a rule and a player’s experience has to be tested."
+        "content": "The game’s research and rules are complete. I distinguish the rules from observed playtest outcomes. A thoughtful intention does not ensure that a game actually teaches what its maker intends; the relationship between a rule and a player’s experience has to be tested."
       },
       {
         "id": "pat-006",
@@ -1850,7 +1850,7 @@ export const canonPosts: BlogPost[] = [
         "content": "/blog/play-as-a-teacher/fig-04.webp",
         "metadata": {
           "alt": "Diagram: meaningful choice (competing objectives) leads to resources (limited means), relationships (cooperation and conflict) and time (consequences and change)",
-          "caption": "Proposed mechanics relationships; exact rules remain to be tested."
+          "caption": "Relationships between the game’s mechanics; not the full rules."
         }
       },
       {
@@ -1861,7 +1861,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "pat-023",
         "type": "text",
-        "content": "These are prospective design directions, not final game instructions. The ideal is to design a system where players can explore trade-offs and experience the limitations of an apparently attractive strategy, while retaining the freedom to reflect on the lesson differently."
+        "content": "These are design intentions, not the game’s full instructions. The ideal is to design a system where players can explore trade-offs and experience the limitations of an apparently attractive strategy, while retaining the freedom to reflect on the lesson differently."
       },
       {
         "id": "pat-024",
@@ -2094,7 +2094,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "toir-005",
         "type": "text",
-        "content": "I have explored farmhouse dining-table arrangements, including six- and eight-person concepts with benches. These are design studies, not claims of proven durability or completed manufacturing. Their larger value is the invitation to understand dimensions, materials, fabrication, and the relationship between designed form and the everyday life it serves."
+        "content": "I have explored farmhouse dining-table arrangements, including six- and eight-person concepts with benches. One of my tables, the six-seat Vyāsa Table, is in production. The others are design studies, not claims of proven durability or completed manufacturing. Their larger value is the invitation to understand dimensions, materials, fabrication, and the relationship between designed form and the everyday life it serves."
       },
       {
         "id": "toir-006",
