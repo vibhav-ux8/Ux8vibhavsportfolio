@@ -26,9 +26,9 @@ export function FeaturedPicker() {
   return (
     <section aria-labelledby="featured-heading" className="mb-16 border-t border-foreground pt-5">
       <h2 id="featured-heading" className="text-[22px] font-medium tracking-[-0.02em]">Featured on the Writing page</h2>
-      <div className="mt-5 grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+      <div className="mt-5 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
         {essays("Main essay", value.lead, (lead) => change({ lead }), false)}
-        {[0, 1, 2].map((n) =>
+        {[0, 1].map((n) =>
           essays(`Selection ${n + 1}`, value.selection[n] ?? "", (slug) => {
             const selection = [...value.selection];
             selection[n] = slug;

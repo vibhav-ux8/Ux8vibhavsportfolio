@@ -256,3 +256,10 @@ body:has([data-home-page]),
 body:has([data-sticky-page]) {
   overflow-x: clip;
 }
+
+/* The Writing page's section links move the page at once when motion is reduced. */
+@media (prefers-reduced-motion: reduce) {
+  html:has([data-writing-page]) {
+    scroll-behavior: auto;
+  }
+}
