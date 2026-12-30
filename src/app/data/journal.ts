@@ -57,6 +57,42 @@ export const SERIES: Record<string, { title: string; introduction: string }> = {
 };
 
 export const ESSAYS: Record<string, EssayEntry> = {
+  'ashram-making': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['education', 'philosophy', 'leadership'],
+    projects: ['svadharma-school-of-design', 'kuteeram'],
+  },
+  'the-long-clock-of-the-land': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['material', 'philosophy', 'education'],
+    projects: ['kuteeram'],
+  },
+  'the-village-as-a-system': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['public', 'material', 'education'],
+    projects: ['kuteeram'],
+  },
+  'designing-a-place-not-a-screen': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['material', 'philosophy', 'education'],
+    projects: ['kuteeram', 'svadharma-school-of-design'],
+  },
+  'designing-from-goa': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['philosophy', 'material', 'education'],
+    projects: ['svadharma-school-of-design', 'kuteeram'],
+  },
+  'adhikara-bheda-inclusion-done-honestly': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['public', 'philosophy', 'education'],
+    projects: ['svadharma-school-of-design', 'kuteeram'],
+  },
   'rasa-the-design-of-evoked-experience': {
     conceptualImages: true,
     type: 'Essay',
