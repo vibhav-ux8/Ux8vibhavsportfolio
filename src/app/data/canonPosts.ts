@@ -759,8 +759,7 @@ export const canonPosts: BlogPost[] = [
         "type": "image",
         "content": "/blog/the-festival-city/fig-02.webp",
         "metadata": {
-          "alt": "Two panels: existing precedent (Goa’s established film-festival culture) and proposed inquiry (a distinct festival of games and public learning)",
-          "caption": "The precedent and the concept must remain separate."
+          "alt": "Two panels: existing precedent (Goa’s established film-festival culture) and proposed inquiry (a distinct festival of games and public learning)"
         }
       },
       {
