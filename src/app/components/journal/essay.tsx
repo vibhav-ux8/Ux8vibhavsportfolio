@@ -6,8 +6,8 @@ import { TEXT_LINK } from "../links";
 
 export const minutes = (post: BlogPost) => post.readTime?.replace(/ read$/, "").replace(/\bmin\b/, "minutes");
 
-/** Theme, date and reading time. */
-export function EssayMeta({ post, theme = true, className = "" }: { post: BlogPost; theme?: boolean; className?: string }) {
+/** Theme, date and reading time. Inline puts the last two on one line. */
+export function EssayMeta({ post, theme = true, inline = false, className = "" }: { post: BlogPost; theme?: boolean; inline?: boolean; className?: string }) {
   const primary = themeById(essayEntry(post).themes[0]);
   return (
     <p className={`text-[15px] leading-[1.6] text-muted-foreground ${className}`}>
@@ -17,7 +17,7 @@ export function EssayMeta({ post, theme = true, className = "" }: { post: BlogPo
         </span>
       )}
       <time dateTime={isoDate(post.date)}>{britishDate(post.date)}</time>
-      {post.readTime && <span className="block">{minutes(post)}</span>}
+      {post.readTime && (inline ? <span>, {minutes(post)}</span> : <span className="block">{minutes(post)}</span>)}
     </p>
   );
 }
