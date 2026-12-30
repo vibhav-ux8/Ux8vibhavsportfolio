@@ -57,6 +57,42 @@ export const SERIES: Record<string, { title: string; introduction: string }> = {
 };
 
 export const ESSAYS: Record<string, EssayEntry> = {
+  'redesigning-time': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['philosophy', 'material', 'education'],
+    projects: ['parv-darshini', 'kuteeram'],
+  },
+  'authority-in-the-age-of-generated-content': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['judgement', 'leadership', 'education'],
+    projects: ['kuteeram', 'svadharma-school-of-design'],
+  },
+  'indic-aesthetics-in-the-feed': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['material', 'philosophy', 'education'],
+    projects: ['dharmic-futures', 'srijanalaya', 'parv-darshini', 'kashi'],
+  },
+  'designing-trust-in-health': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['leadership', 'public', 'education'],
+    projects: ['a-robotic-orthopaedic-centre'],
+  },
+  'the-answer-not-the-link': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['judgement', 'philosophy', 'education'],
+    projects: [],
+  },
+  'being-found': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['judgement', 'public', 'leadership'],
+    projects: ['parv-darshini', 'predict', 'immune'],
+  },
   'ashram-making': {
     conceptualImages: true,
     type: 'Essay',
