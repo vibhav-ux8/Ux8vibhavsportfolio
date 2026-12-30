@@ -67,7 +67,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "asm-008",
         "type": "text",
-        "content": "I have identified Isha Yoga and Sanatan Siddhashrama as institutions worth researching. Isha’s published descriptions of its Coimbatore Yoga Center and residential volunteering describe practices of yoga, participation, service and community life [1–2]. The Sanatan organisation describes its ashram in Bandivade, Ponda, Goa, as a setting for spiritual practice and service [3]. The exact identification of the institution I have referred to as Sanatan Siddhashrama with that documented ashram remains to be confirmed."
+        "content": "I have identified Isha Yoga and Sanatan Siddhashrama as institutions worth researching. Isha’s published descriptions of its Coimbatore Yoga Center and residential volunteering describe practices of yoga, participation, service and community life [1–2]. The Sanatan organisation describes its ashram in Bandivade, Ponda, Goa, as a setting for spiritual practice and service [3]."
       },
       {
         "id": "asm-009",
@@ -1123,7 +1123,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "dpns-014",
         "type": "text",
-        "content": "At Kuteeram the cottage is a modest dwelling of about 500 square feet. Exposed laterite walls, Tandur flooring and clay roof tiles form the material character described in my interview. The veranda, openings and relationship between indoor and outdoor spaces matter as much as these materials themselves."
+        "content": "At Kuteeram the cottage is a modest dwelling of about 500 square feet. Exposed laterite walls, Tandur flooring and clay roof tiles form its material character. The veranda, openings and relationship between indoor and outdoor spaces matter as much as these materials themselves."
       },
       {
         "id": "dpns-015",
