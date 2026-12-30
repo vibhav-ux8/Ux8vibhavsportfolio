@@ -5,6 +5,1375 @@ import type { BlogPost } from './blog';
 
 export const canonPosts: BlogPost[] = [
   {
+    "id": "canon-024",
+    "title": "The Transdisciplinary Designer",
+    "excerpt": "On the capacity to move responsibly between disciplines, cultivate judgement and connect otherwise fragmented knowledge.",
+    "date": "December 30, 2026",
+    "readTime": "6 min read",
+    "tags": [
+      "Design Philosophy",
+      "Leadership",
+      "Design Education"
+    ],
+    "category": "DPI & Governance",
+    "slug": "the-transdisciplinary-designer",
+    "image": "/blog/the-transdisciplinary-designer/cover.jpg",
+    "content": [
+      {
+        "id": "ttd-001",
+        "type": "heading",
+        "content": "I. The Thread Across Rooms",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "ttd-002",
+        "type": "text",
+        "content": "The domains in which I have practised or explored design include investigative intelligence, cybersecurity, healthcare communication, architecture, rural development, games, aesthetics, information design and education. I do not claim equivalent expertise across them. What connects my work is a way of asking questions about human wellbeing, responsibility and the systems within which people live."
+      },
+      {
+        "id": "ttd-003",
+        "type": "image",
+        "content": "/blog/the-transdisciplinary-designer/fig-01.webp",
+        "metadata": {
+          "alt": "Diagram: design inquiry (human wellbeing and responsibility) leads to digital (information and interaction), physical (material and place) and institutional (people and governance)",
+          "caption": "A conceptual map of domains in the author’s practice."
+        }
+      },
+      {
+        "id": "ttd-004",
+        "type": "text",
+        "content": "A design problem frequently crosses the boundaries of existing disciplines. A public-service interaction depends on administrative processes; a building depends on material and institutional realities; a game depends on the relationship between rules and human behaviour. To understand only the visible artefact is often to misunderstand the problem."
+      },
+      {
+        "id": "ttd-005",
+        "type": "text",
+        "content": "The transdisciplinary designer must be capable of approaching unfamiliar worlds with humility. The ambition is not to replace specialist knowledge but to undertake the integrative work that enables different kinds of knowledge to contribute to a coherent outcome."
+      },
+      {
+        "id": "ttd-006",
+        "type": "text",
+        "content": "*A way of thinking can enter many rooms.*"
+      },
+      {
+        "id": "ttd-007",
+        "type": "heading",
+        "content": "II. Design Beyond the Object",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "ttd-008",
+        "type": "text",
+        "content": "Herbert Simon’s The Sciences of the Artificial investigates artificial systems in relation to human purpose and choice [1]. I find this important because it allows design to be considered beyond the production of particular kinds of artefacts. It is an inquiry into changing conditions toward a preferred state."
+      },
+      {
+        "id": "ttd-009",
+        "type": "image",
+        "content": "/blog/the-transdisciplinary-designer/fig-02.webp",
+        "metadata": {
+          "alt": "Concentric rings, from the centre outwards: person (purpose and experience), artefact (interaction and form), system (institutional relationships), world (long-term consequences)",
+          "caption": "Proposed levels of inquiry informed by Simon and Fuller [1–2]."
+        }
+      },
+      {
+        "id": "ttd-010",
+        "type": "text",
+        "content": "Buckminster Fuller’s comprehensive anticipatory design science similarly encourages looking at wider systems and the relationships between scales [2]. These approaches do not mean that one practitioner can know everything. Their usefulness is in recognising when the scope of a problem extends beyond a narrow professional category."
+      },
+      {
+        "id": "ttd-011",
+        "type": "text",
+        "content": "In my understanding, design also requires the examination of who regards a state as preferable and whose experience may be excluded. A system that is easier for an institution can become more difficult for a citizen. A transdisciplinary practitioner needs to ask not only what can be designed, but what outcomes are worth pursuing and how they can be examined."
+      },
+      {
+        "id": "ttd-012",
+        "type": "text",
+        "content": "*Change conditions with an understanding of whom they affect.*"
+      },
+      {
+        "id": "ttd-013",
+        "type": "heading",
+        "content": "III. Entering an Unfamiliar Domain",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "ttd-014",
+        "type": "text",
+        "content": "When I entered the world of investigative intelligence, domain understanding was essential. The work involved complex information, operational terminology, diverse user capabilities and consequential decisions. I discuss the specifics of my design-leadership reflections in [Article 006, The Operator’s Console](/blog/the-operators-console). Similar humility was required in the work of building Kuteeram."
+      },
+      {
+        "id": "ttd-015",
+        "type": "text",
+        "content": "A designer entering a new domain should learn its language, observe its practices where permitted, study existing work and seek the assistance of experienced people. The design process has to distinguish what is observed, what can be inferred, and what is not yet understood. It is a mistake to treat an unfamiliar institution as an empty canvas."
+      },
+      {
+        "id": "ttd-016",
+        "type": "image",
+        "content": "/blog/the-transdisciplinary-designer/fig-03.webp",
+        "metadata": {
+          "alt": "Diagram: listen (learn domain language), then immerse (observe authorised contexts), then collaborate (seek specialist judgement), then reflect (revise assumptions)",
+          "caption": "Proposed domain-entry discipline."
+        }
+      },
+      {
+        "id": "ttd-017",
+        "type": "text",
+        "content": "Recognising limitations is a professional capability. The specialist’s understanding of technical or clinical decisions is indispensable; the designer can contribute to the intelligibility and coherence of the system while respecting that expertise. The capacity to enter many domains comes with an obligation not to pretend to command them."
+      },
+      {
+        "id": "ttd-018",
+        "type": "text",
+        "content": "*Humility makes transfer of knowledge possible.*"
+      },
+      {
+        "id": "ttd-019",
+        "type": "heading",
+        "content": "IV. What Actually Transfers",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "ttd-020",
+        "type": "text",
+        "content": "Information architecture, hierarchy, pattern recognition, problem framing and research synthesis are useful in multiple domains. For example, the relationships between entities in an investigative interface and the relationships between spaces in a material environment both require attention to legibility, context and use."
+      },
+      {
+        "id": "ttd-021",
+        "type": "text",
+        "content": "*Proposed transferable capabilities; application differs across domains.*\n**Architecture.** Organise meaningful relationships\n**Research.** Understand context and evidence\n**Prototyping.** Test bounded hypotheses\n**Judgement.** Recognise limits and consequences"
+      },
+      {
+        "id": "ttd-022",
+        "type": "text",
+        "content": "But these capabilities must be translated. A familiar interface convention, appropriate in one setting, may be inadequate or misleading in another. Physical design introduces material and bodily limitations; healthcare communication introduces clinical expertise and the patient’s autonomy. Transdisciplinary practice requires the willingness to relearn one’s instruments."
+      },
+      {
+        "id": "ttd-023",
+        "type": "text",
+        "content": "The transfer that I value most is the ability to ask increasingly precise questions and examine the consequences of a decision. Technical tools change, but intellectual curiosity, ethical judgement and the capacity to listen remain useful. This is a foundation for the kind of professional education I wish to develop."
+      },
+      {
+        "id": "ttd-024",
+        "type": "text",
+        "content": "*Transfer the inquiry, not a ready-made answer.*"
+      },
+      {
+        "id": "ttd-025",
+        "type": "heading",
+        "content": "V. The Danger of Fragmentation",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "ttd-026",
+        "type": "text",
+        "content": "Specialisation has made possible extraordinary forms of knowledge and technical achievement. Yet a system can become difficult to govern when specialists cannot see the relationships between their own contributions and the experience of the people affected by them."
+      },
+      {
+        "id": "ttd-027",
+        "type": "text",
+        "content": "A government service may involve technology, policy, banking, language, administration and citizen assistance. Optimising one component can move the burden elsewhere. The same is true of a building, a public festival or a clinic. Design integration requires the ability to understand relationships, explain trade-offs and develop a shared picture of the problem."
+      },
+      {
+        "id": "ttd-028",
+        "type": "image",
+        "content": "/blog/the-transdisciplinary-designer/fig-04.webp",
+        "metadata": {
+          "alt": "Two panels: fragmented expertise (strong components without shared context) and integrated expertise (specialists working with a coherent system view)",
+          "caption": "Conceptual comparison; expertise remains essential in both."
+        }
+      },
+      {
+        "id": "ttd-029",
+        "type": "text",
+        "content": "The 1958 India Report by Charles and Ray Eames provides an important historical reflection on design education in India [3]. Its context and assumptions deserve study rather than uncritical repetition. For me, an Indian design school should connect diverse practical domains while allowing students to develop substantial expertise in their own fields."
+      },
+      {
+        "id": "ttd-030",
+        "type": "text",
+        "content": "*Integration is a discipline, not the absence of specialisation.*"
+      },
+      {
+        "id": "ttd-031",
+        "type": "heading",
+        "content": "VI. Education Across the World",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "ttd-032",
+        "type": "text",
+        "content": "I envision the Svadharma Design Programme providing rigorous common foundations, followed by meaningful specialisation and opportunities to work across domains. A student should not be expected to pursue every possible discipline. Their disposition and interests should guide increasingly demanding practice."
+      },
+      {
+        "id": "ttd-033",
+        "type": "image",
+        "content": "/blog/the-transdisciplinary-designer/fig-05.webp",
+        "metadata": {
+          "alt": "Diagram: common foundations (research, form and judgement) leads to domain depth (sustained specialisation), field studios (real contexts) and integration (collaborative practice)",
+          "caption": "Proposed Svadharma learning architecture."
+        }
+      },
+      {
+        "id": "ttd-034",
+        "type": "text",
+        "content": "Field immersion, collaboration with experts and interdisciplinary studios would enable students to discover the wider consequences of the work in which they specialise. The teacher’s role is to create meaningful access to reality, guide inquiry and evaluate the quality of judgement rather than simply assess the polish of a final artefact."
+      },
+      {
+        "id": "ttd-035",
+        "type": "text",
+        "content": "This intention relates to the residential learning environment in [Article 014, Ashram-Making](/blog/ashram-making) and the differentiated educational approach in [Article 009, Adhikāra-Bheda: Inclusion, Done Honestly](/blog/adhikara-bheda-inclusion-done-honestly). The aim is neither the superficial generalist nor the isolated specialist, but a grounded practitioner with the intellectual generosity to learn from other fields."
+      },
+      {
+        "id": "ttd-036",
+        "type": "text",
+        "content": "*Develop depth without losing the wider world.*"
+      },
+      {
+        "id": "ttd-037",
+        "type": "heading",
+        "content": "VII. Studio: One System, Many Experts",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "ttd-038",
+        "type": "text",
+        "content": "A supervised studio could study a bounded public-service experience involving physical space, informational touchpoints and human assistance. Students would work in teams with distinct responsibilities while developing a common understanding of the service’s purpose."
+      },
+      {
+        "id": "ttd-039",
+        "type": "text",
+        "content": "They would observe approved contexts, agree on ethical research practices and use fictional records wherever necessary. Each team would develop a proposal within its area, then explain dependencies and unresolved questions to the other teams. Testing would examine how the parts relate, rather than simply whether each individual output is attractive."
+      },
+      {
+        "id": "ttd-040",
+        "type": "image",
+        "content": "/blog/the-transdisciplinary-designer/fig-06.webp",
+        "metadata": {
+          "alt": "Diagram: understand (map approved service context), then specialise (develop bounded contributions), then connect (review dependencies), then evaluate (test a coherent experience)",
+          "caption": "Hypothetical educational studio, not an institutional deployment."
+        }
+      },
+      {
+        "id": "ttd-041",
+        "type": "text",
+        "content": "The assessment would reward research, collaboration, understanding of constraints, appropriate specialist consultation and the capacity to articulate consequences. The proposal should clearly identify what cannot be implemented or validated by students alone. This is a way to learn both the power and the limits of integrative practice."
+      },
+      {
+        "id": "ttd-042",
+        "type": "text",
+        "content": "*Design the relationships between contributions.*"
+      },
+      {
+        "id": "ttd-043",
+        "type": "heading",
+        "content": "VIII. A Disposition Towards Reality",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "ttd-044",
+        "type": "text",
+        "content": "What I wish to cultivate through transdisciplinary practice is an openness to the complexity of the world combined with the discipline to work responsibly within it. A designer should be curious about the relationships between technology, culture, material and human institutions."
+      },
+      {
+        "id": "ttd-045",
+        "type": "image",
+        "content": "/blog/the-transdisciplinary-designer/fig-07.webp",
+        "metadata": {
+          "alt": "Concentric rings, from the centre outwards: curiosity (enter new questions), depth (learn rigorously), integration (connect knowledge), service (accept responsibility)",
+          "caption": "A proposed professional disposition."
+        }
+      },
+      {
+        "id": "ttd-046",
+        "type": "text",
+        "content": "The ability to draw from multiple bodies of knowledge is valuable only when it enhances the quality of the work and the lives of those affected. It must be accompanied by respect for evidence, the knowledge of specialists and the limits of one’s own judgement."
+      },
+      {
+        "id": "ttd-047",
+        "type": "text",
+        "content": "This is the thread connecting my ventures and educational ambitions. I want the designer to become a practitioner capable of learning from reality, contributing with seriousness, and recognising their work as part of a larger civilisational and human inheritance. The world-making consequences of that disposition are considered in Article 025, Design as World-Making."
+      },
+      {
+        "id": "ttd-048",
+        "type": "text",
+        "content": "*Many rooms, one responsibility to understand.*"
+      },
+      {
+        "id": "ttd-049",
+        "type": "heading",
+        "content": "References",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "ttd-050",
+        "type": "text",
+        "content": "[1] Herbert Simon. The Sciences of the Artificial. MIT Press. [mitpress.mit.edu](https://mitpress.mit.edu/9780262190510/the-sciences-of-the-artificial/)"
+      },
+      {
+        "id": "ttd-051",
+        "type": "text",
+        "content": "[2] Buckminster Fuller Institute. Design Science. [bfi.org](https://www.bfi.org/about-fuller/big-ideas/design-science/)"
+      },
+      {
+        "id": "ttd-052",
+        "type": "text",
+        "content": "[3] Charles and Ray Eames. The India Report, 1958. NID. [nid.edu](https://www.nid.edu/Userfiles/Eames_India_Report_NID.pdf)"
+      },
+      {
+        "id": "ttd-053",
+        "type": "heading",
+        "content": "Research and authorship note",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "ttd-054",
+        "type": "text",
+        "content": "Personal accounts and project interests derive from the author interview. The diagrams, pull quotes and studio briefs are editorially developed conceptual proposals. No project performance or institutional partnership is asserted without evidence. The cover is an AI-generated conceptual illustration. Research sources checked 30 December 2026. Article 025, mentioned in the text, is not yet published on this site."
+      }
+    ]
+  },
+  {
+    "id": "canon-023",
+    "title": "Play as a Teacher",
+    "excerpt": "On Kashi, the puruṣārthas and the capacity of rules to make philosophical questions experiential.",
+    "date": "December 30, 2026",
+    "readTime": "6 min read",
+    "tags": [
+      "Indian Knowledge Systems",
+      "Design Philosophy",
+      "Design Education"
+    ],
+    "category": "DPI & Governance",
+    "slug": "play-as-a-teacher",
+    "image": "/blog/play-as-a-teacher/cover.jpg",
+    "content": [
+      {
+        "id": "pat-001",
+        "type": "heading",
+        "content": "I. The Board That Teaches",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "pat-002",
+        "type": "text",
+        "content": "Kashi — Game of Varnashrama is a board-game concept through which I want to explore the classical aims of human life in an experiential form. I am interested in the possibility that people of different generations can encounter philosophical questions together through play rather than through instruction alone."
+      },
+      {
+        "id": "pat-003",
+        "type": "text",
+        "content": "The project is also an exploration of original Indian intellectual property. Its design ambition is to give players a meaningful set of choices, not merely to place an Indian theme on a familiar game format. The experience should enable discussion about the consequences of decisions and the different aspirations people may have."
+      },
+      {
+        "id": "pat-004",
+        "type": "image",
+        "content": "/blog/play-as-a-teacher/fig-01.webp",
+        "metadata": {
+          "alt": "Diagram: idea (a philosophical question), then rule (a designed constraint), then action (a player chooses), then discussion (reflect on consequences)",
+          "caption": "Proposed learning loop; not a playable rule set."
+        }
+      },
+      {
+        "id": "pat-005",
+        "type": "text",
+        "content": "The game is an evolving concept. I will distinguish proposed mechanics from validated rules and observed playtest outcomes. A thoughtful intention does not ensure that a game actually teaches what its maker intends; the relationship between a rule and a player’s experience has to be tested."
+      },
+      {
+        "id": "pat-006",
+        "type": "text",
+        "content": "*The mechanic is part of the lesson.*"
+      },
+      {
+        "id": "pat-007",
+        "type": "heading",
+        "content": "II. An Inheritance of Play",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "pat-008",
+        "type": "text",
+        "content": "Indian traditions have used games to explore relationships between action, consequence and aspiration. A late eighteenth-century gyan chaupar design catalogued by the British Library illustrates the combination of game-board structure and moral or spiritual concepts [1]. The significance lies in the way a material artefact carries ideas through interaction."
+      },
+      {
+        "id": "pat-009",
+        "type": "text",
+        "content": "I would not treat the historical board as a template to be reproduced without context. Different examples may reflect distinct religious traditions and understandings of a good life. A contemporary game requires decisions about which ideas are being explored and how these ideas can be encountered by people with different backgrounds."
+      },
+      {
+        "id": "pat-010",
+        "type": "image",
+        "content": "/blog/play-as-a-teacher/fig-02.webp",
+        "metadata": {
+          "alt": "Two panels: historical reference (study the relationship between rules and meaning) and contemporary creation (make original mechanics and test interpretation)",
+          "caption": "Historical inspiration, not a reproduction of a specific board."
+        }
+      },
+      {
+        "id": "pat-011",
+        "type": "text",
+        "content": "This relates to the grammar of culture explored in [Article 018, Indic Aesthetics in the Feed](/blog/indic-aesthetics-in-the-feed). Reviving a tradition is not merely the reproduction of its surface. A designer can learn from the intelligence of historical examples while creating an original system of play appropriate to the questions and people of the present."
+      },
+      {
+        "id": "pat-012",
+        "type": "text",
+        "content": "*Learn from the grammar of play.*"
+      },
+      {
+        "id": "pat-013",
+        "type": "heading",
+        "content": "III. The Four Aims as Questions",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "pat-014",
+        "type": "text",
+        "content": "The puruṣārthas are often described as dharma, artha, kāma and mokṣa. The philosophical traditions which interpret these concepts are diverse; for the game I want to explore responsibility, material wellbeing, the meaningful pleasures and aspirations of life, and questions of liberation. These are working interpretations rather than comprehensive definitions."
+      },
+      {
+        "id": "pat-015",
+        "type": "image",
+        "content": "/blog/play-as-a-teacher/fig-03.webp",
+        "metadata": {
+          "alt": "Four aims at the centre of four numbered circles: 1 dharma (responsibility), 2 artha (material wellbeing), 3 kāma (desire and fulfilment), 4 mokṣa (liberation and reflection)",
+          "caption": "Contemporary simplified prompts; these are not exhaustive philosophical definitions."
+        }
+      },
+      {
+        "id": "pat-016",
+        "type": "text",
+        "content": "The intention is not to translate every spiritual aspiration into a score or a resource. A game can make tensions between objectives visible without claiming that they exhaust the meaning of a life. I want players to encounter the possibility that what is valuable in one circumstance may be inadequate in another."
+      },
+      {
+        "id": "pat-017",
+        "type": "text",
+        "content": "Svadharma and the consequences of action also matter to the concept. Different pathways to meaningful achievement should not become fixed categories imposed on people. The inclusive interpretation of differentiated capability in [Article 009, Adhikāra-Bheda: Inclusion, Done Honestly](/blog/adhikara-bheda-inclusion-done-honestly) is especially relevant here."
+      },
+      {
+        "id": "pat-018",
+        "type": "text",
+        "content": "*Let the aims open questions rather than close them.*"
+      },
+      {
+        "id": "pat-019",
+        "type": "heading",
+        "content": "IV. The Rule Is an Argument",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "pat-020",
+        "type": "text",
+        "content": "The mechanics I am interested in include resource management, strategic choices, uncertainty, cooperation, long-term consequences and life-stage progression. A resource may be useful in one set of circumstances; the ability to cooperate or change one’s approach may matter more in another."
+      },
+      {
+        "id": "pat-021",
+        "type": "image",
+        "content": "/blog/play-as-a-teacher/fig-04.webp",
+        "metadata": {
+          "alt": "Diagram: meaningful choice (competing objectives) leads to resources (limited means), relationships (cooperation and conflict) and time (consequences and change)",
+          "caption": "Proposed mechanics relationships; exact rules remain to be tested."
+        }
+      },
+      {
+        "id": "pat-022",
+        "type": "text",
+        "content": "The way a game defines progress expresses its values. If it rewards accumulation without considering the consequences, that would undermine the ambition of exploring a broader understanding of life. If it makes obedience the only successful strategy, it may suppress independent judgement. I would therefore examine the incentives within alternative rule sets before asserting that they convey the intended values."
+      },
+      {
+        "id": "pat-023",
+        "type": "text",
+        "content": "These are prospective design directions, not final game instructions. The ideal is to design a system where players can explore trade-offs and experience the limitations of an apparently attractive strategy, while retaining the freedom to reflect on the lesson differently."
+      },
+      {
+        "id": "pat-024",
+        "type": "text",
+        "content": "*A game teaches through what it rewards.*"
+      },
+      {
+        "id": "pat-025",
+        "type": "heading",
+        "content": "V. Joy, Learning and Evidence",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "pat-026",
+        "type": "text",
+        "content": "Research on serious games suggests that game-based learning can support knowledge and retention under particular conditions. A meta-analysis by Wouters and colleagues reported modest learning and retention advantages over conventional instruction, while finding no statistically significant motivational advantage across the studies [2]. The effects varied with factors such as supplementary instruction and repeated sessions."
+      },
+      {
+        "id": "pat-027",
+        "type": "text",
+        "content": "This does not prove that Kashi will teach philosophical concepts effectively. That would require a specific evaluation of how people understand and discuss its ideas. Enjoyment, replayability, emotional resonance and accessibility across generations should be considered alongside what participants actually learn."
+      },
+      {
+        "id": "pat-028",
+        "type": "image",
+        "content": "/blog/play-as-a-teacher/fig-05.webp",
+        "metadata": {
+          "alt": "Bar chart: learning effect (d×100), 29; retention effect (d×100), 36",
+          "caption": "Standardised effect estimates from Wouters et al. [2], expressed as d × 100; not percentages or Kashi results."
+        }
+      },
+      {
+        "id": "pat-029",
+        "type": "text",
+        "content": "I would include conversation and reflection after play rather than assume that the experience’s lesson is self-evident. A game can generate curiosity, but an educational context can help players articulate what they encountered and where the simulation differs from the complexity of life."
+      },
+      {
+        "id": "pat-030",
+        "type": "text",
+        "content": "*Learning through play requires evidence, not enthusiasm alone.*"
+      },
+      {
+        "id": "pat-031",
+        "type": "heading",
+        "content": "VI. The Freedom to Play Differently",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "pat-032",
+        "type": "text",
+        "content": "A philosophical game should not equate inherited classifications with fixed human potential. Varṇāśrama is historically complex and has been understood in diverse ways; its representation requires care concerning historical injustices and equality of dignity. My contemporary interest is in the relationship between dispositions, responsibilities and stages of life."
+      },
+      {
+        "id": "pat-033",
+        "type": "text",
+        "content": "The game should avoid wealth as the sole measure of success, exploitation as an ideal strategy, rigid inherited categories and the suggestion that every person must pursue the same life path. It should also avoid manipulative mechanisms that compromise a player’s freedom to stop."
+      },
+      {
+        "id": "pat-034",
+        "type": "image",
+        "content": "/blog/play-as-a-teacher/fig-06.webp",
+        "metadata": {
+          "alt": "Two panels: prescribed outcome (one path and fixed judgement) and plural play (different strategies and reflection)",
+          "caption": "Normative design direction, not a demonstrated feature."
+        }
+      },
+      {
+        "id": "pat-035",
+        "type": "text",
+        "content": "I would want the rules to accommodate unexpected strategies and interpretations. A player should be able to encounter the idea that other players may value different outcomes. This is not an exemption from rigorous balance or coherent rules; it is part of what the design needs to investigate."
+      },
+      {
+        "id": "pat-036",
+        "type": "text",
+        "content": "*A game can teach without demanding obedience.*"
+      },
+      {
+        "id": "pat-037",
+        "type": "heading",
+        "content": "VII. Studio: Design a Meaningful Rule",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "pat-038",
+        "type": "text",
+        "content": "Svadharma students could choose a bounded issue from community life or another approved domain, investigate its relationships, and develop an original tabletop simulation with simple, comprehensible rules. The exercise would require them to explain what the game models, what it leaves out and how its incentives relate to the real-world problem."
+      },
+      {
+        "id": "pat-039",
+        "type": "text",
+        "content": "Students would test their prototype with willing participants, record different interpretations, and revise rules when the apparent lesson conflicts with the intended one. They must not use a simulation as a substitute for qualified decision-making in a high-stakes domain."
+      },
+      {
+        "id": "pat-040",
+        "type": "image",
+        "content": "/blog/play-as-a-teacher/fig-07.webp",
+        "metadata": {
+          "alt": "Diagram: research (understand the domain), then model (create a bounded system), then playtest (observe interpretations), then revise (reconsider the incentives)",
+          "caption": "Proposed educational studio; synthetic scenarios only where appropriate."
+        }
+      },
+      {
+        "id": "pat-041",
+        "type": "text",
+        "content": "Assessment would examine the clarity of the underlying model, accessibility of play, quality of research and critical reflection. The most valuable test would be whether the students can explain the limits of their simplified system and articulate what playing it helped people explore."
+      },
+      {
+        "id": "pat-042",
+        "type": "text",
+        "content": "*Learn to recognise the argument hidden in a rule.*"
+      },
+      {
+        "id": "pat-043",
+        "type": "heading",
+        "content": "VIII. The Possibility of Shared Play",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "pat-044",
+        "type": "text",
+        "content": "My aspiration for Kashi is to create an original experience in which Indian philosophical ideas can become subjects of joyful, intergenerational inquiry. People should be able to play together without the game becoming an examination of their beliefs."
+      },
+      {
+        "id": "pat-045",
+        "type": "image",
+        "content": "/blog/play-as-a-teacher/fig-08.webp",
+        "metadata": {
+          "alt": "Concentric rings, from the centre outwards: rules (original mechanics), play (voluntary experience), reflection (questions and meaning), learning (continuing inquiry)",
+          "caption": "Proposed relation of game and learning."
+        }
+      },
+      {
+        "id": "pat-046",
+        "type": "text",
+        "content": "A game is a designed environment, and the experience changes with the disposition of those who enter it. The designer can compose opportunities, constraints and rhythms; they cannot control the precise insight a person discovers. This is related to the limits of evoked experience discussed in [Article 008, Rasa: The Design of Evoked Experience](/blog/rasa-the-design-of-evoked-experience)."
+      },
+      {
+        "id": "pat-047",
+        "type": "text",
+        "content": "I would judge the project by the quality of the experience and the kinds of meaningful questions it opens. The larger purpose is not to prescribe a single good life but to create an encounter with the complex relationships through which people learn to live together."
+      },
+      {
+        "id": "pat-048",
+        "type": "text",
+        "content": "*Joy can open a door that instruction alone cannot.*"
+      },
+      {
+        "id": "pat-049",
+        "type": "heading",
+        "content": "References",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "pat-050",
+        "type": "text",
+        "content": "[1] British Library. Johnson 5,8: design for gyan chaupar, c.1780–82. [searcharchives.bl.uk](https://searcharchives.bl.uk/catalog/041-003286546)"
+      },
+      {
+        "id": "pat-051",
+        "type": "text",
+        "content": "[2] Wouters et al. A meta-analysis of the cognitive and motivational effects of serious games, 2013. [research-portal.uu.nl](https://research-portal.uu.nl/en/publications/a-meta-analysis-of-the-cognitive-and-motivational-effects-of-seri/)"
+      },
+      {
+        "id": "pat-052",
+        "type": "heading",
+        "content": "Research and authorship note",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "pat-053",
+        "type": "text",
+        "content": "Personal accounts and project interests derive from the author interview. The diagrams, pull quotes and studio briefs are editorially developed conceptual proposals. No project performance or institutional partnership is asserted without evidence. The cover is an AI-generated conceptual illustration. Research sources checked 30 December 2026."
+      }
+    ]
+  },
+  {
+    "id": "canon-022",
+    "title": "The Object in the Room",
+    "excerpt": "On the domestic object as a material and intergenerational design responsibility.",
+    "date": "December 30, 2026",
+    "readTime": "6 min read",
+    "tags": [
+      "Design Philosophy",
+      "Human Factors",
+      "Design Education"
+    ],
+    "category": "DPI & Governance",
+    "slug": "the-object-in-the-room",
+    "image": "/blog/the-object-in-the-room/cover.jpg",
+    "content": [
+      {
+        "id": "toir-001",
+        "type": "heading",
+        "content": "I. The Table We Live With",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "toir-002",
+        "type": "text",
+        "content": "My interest in furniture grew from household requirements, craftsmanship and the desire to explore the intelligence of physical materials. A dining table is a particularly meaningful object because it participates in the everyday life of a family. Meal times, conversations and work can all occur around the same surface."
+      },
+      {
+        "id": "toir-003",
+        "type": "image",
+        "content": "/blog/the-object-in-the-room/fig-01.webp",
+        "metadata": {
+          "alt": "Plan of a table with eight seats around it, beside a list: people (seating and reach), surface (shared activity), structure (verified stability), care (maintenance across years)",
+          "caption": "Conceptual furniture study; not a dimensioned engineering drawing."
+        }
+      },
+      {
+        "id": "toir-004",
+        "type": "text",
+        "content": "The scale of the brief is different from that of an interface used for a few minutes. Comfort, structure, maintenance and the way people gather around an object matter repeatedly. The appearance of a table in a rendering says little about whether it is suitable for years of ordinary use."
+      },
+      {
+        "id": "toir-005",
+        "type": "text",
+        "content": "I have explored farmhouse dining-table arrangements, including six- and eight-person concepts with benches. These are design studies, not claims of proven durability or completed manufacturing. Their larger value is the invitation to understand dimensions, materials, fabrication, and the relationship between designed form and the everyday life it serves."
+      },
+      {
+        "id": "toir-006",
+        "type": "text",
+        "content": "*Design for the life around the table.*"
+      },
+      {
+        "id": "toir-007",
+        "type": "heading",
+        "content": "II. The Screen and the Material",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "toir-008",
+        "type": "text",
+        "content": "In digital design, certain decisions can be revised without replacing a physical object. That flexibility is valuable, but it should not encourage superficial investigation. A material object brings different constraints: stock availability, tolerances, fabrication, transport, wear and the costs of a decision that cannot easily be reversed."
+      },
+      {
+        "id": "toir-009",
+        "type": "text",
+        "content": "Exploring woodworking, CNC fabrication, metalwork, stone and assembly has made me interested in the relationship between the drawing and the conditions of making. I do not claim mastery of all these trades. I want to work with the expertise of people who know the materials and tools through practice."
+      },
+      {
+        "id": "toir-010",
+        "type": "image",
+        "content": "/blog/the-object-in-the-room/fig-02.webp",
+        "metadata": {
+          "alt": "Two panels: digital artefact (revisions may be comparatively reversible) and physical object (material, fabrication and bodily consequences)",
+          "caption": "Different constraints; both forms can have irreversible consequences."
+        }
+      },
+      {
+        "id": "toir-011",
+        "type": "text",
+        "content": "The lessons relate to the construction experience at [Article 011, Designing a Place, Not a Screen](/blog/designing-a-place-not-a-screen). A designer should understand when a representation is enough to communicate an intention, when a prototype is necessary, and when qualified technical judgement is indispensable. An attractive shape does not establish its structural safety."
+      },
+      {
+        "id": "toir-012",
+        "type": "text",
+        "content": "*The cost of a wrong decision changes the discipline of making.*"
+      },
+      {
+        "id": "toir-013",
+        "type": "heading",
+        "content": "III. Learning Through Manufacturing",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "toir-014",
+        "type": "text",
+        "content": "Human proportions, the relationship between a seat and a surface, structural stability, joinery, cost and logistics cannot be treated as isolated design tasks. Manufacturing connects them. An assembly that looks intuitive in a drawing might be difficult to produce or transport, and a desirable material may be unsuitable for a particular application."
+      },
+      {
+        "id": "toir-015",
+        "type": "text",
+        "content": "The history of Michael Thonet’s bentwood furniture is instructive: the Victoria and Albert Museum describes the importance of manufacturing innovation in enabling a new form and large-scale production [1]. The example illustrates that the process itself can generate a design language."
+      },
+      {
+        "id": "toir-016",
+        "type": "image",
+        "content": "/blog/the-object-in-the-room/fig-03.webp",
+        "metadata": {
+          "alt": "Diagram: form (sketch proportions), then material (understand behaviour), then prototype (review with makers), then manufacture (verify practical feasibility)",
+          "caption": "Conceptual development sequence; not fabrication instructions."
+        }
+      },
+      {
+        "id": "toir-017",
+        "type": "text",
+        "content": "For my own practice, the challenge is to explore a product through discussions with makers, verification of dimensions and materials, prototyping, and review of the actual conditions of use. The designer should understand the implications of details while leaving technical safety decisions to qualified people. The work is a negotiation with reality, not merely an object created in a visual environment."
+      },
+      {
+        "id": "toir-018",
+        "type": "text",
+        "content": "*Manufacturing is part of the design argument.*"
+      },
+      {
+        "id": "toir-019",
+        "type": "heading",
+        "content": "IV. Durability as a Form of Beauty",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "toir-020",
+        "type": "text",
+        "content": "Dieter Rams’ design principles include an emphasis on longevity [2]. I find this especially meaningful in domestic objects. A table can be beautiful because its materials and proportions remain satisfying in ordinary use, not just because a dramatic new form attracts attention."
+      },
+      {
+        "id": "toir-021",
+        "type": "text",
+        "content": "*Proposed whole-life evaluation criteria.*\n**Comfort.** Appropriate to bodily use\n**Durability.** Verified material and construction\n**Repair.** Maintainable components\n**Continuity.** Value across changing households"
+      },
+      {
+        "id": "toir-022",
+        "type": "text",
+        "content": "Durability is more than an assertion about the strength of a material. Maintenance, repairability, environmental conditions, quality of fabrication and the availability of replacement components all contribute to the life of an object. An object intended to outlive its maker needs an appropriate system of care."
+      },
+      {
+        "id": "toir-023",
+        "type": "text",
+        "content": "An intergenerational object should also remain adaptable to the lives of different people. What a family needs today may be different from what it needs later. The ambition is to develop objects that remain valuable without demanding unnecessary replacement. The design of long-lived places in [Article 013, The Long Clock of the Land](/blog/the-long-clock-of-the-land) extends the same consideration to land and buildings."
+      },
+      {
+        "id": "toir-024",
+        "type": "text",
+        "content": "*A lasting object is a continuing relationship.*"
+      },
+      {
+        "id": "toir-025",
+        "type": "heading",
+        "content": "V. Economy Without Cheapness",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "toir-026",
+        "type": "text",
+        "content": "The affordability of furniture depends on several decisions: choice of material, fabrication method, transport, assembly and maintenance. A designer who works only with an ideal image cannot understand what those decisions mean for the person who will use the object or the craftsperson who will make it."
+      },
+      {
+        "id": "toir-027",
+        "type": "text",
+        "content": "I would distinguish material honesty from unnecessary excess. A modest object can be made with considerable refinement, and a costly object may be poorly conceived. Economy becomes meaningful when it enables quality, usefulness and fair working arrangements rather than simply transferring costs to a maker or future owner."
+      },
+      {
+        "id": "toir-028",
+        "type": "image",
+        "content": "/blog/the-object-in-the-room/fig-04.webp",
+        "metadata": {
+          "alt": "Two panels: initial impression (appearance and purchase cost) and lifecycle value (use, maintenance, maker effort and replacement)",
+          "caption": "Proposed evaluative distinction; no product cost estimate."
+        }
+      },
+      {
+        "id": "toir-029",
+        "type": "text",
+        "content": "This aligns with my aspirations for Srujanalaya in [Article 021, The Home of Creation](/blog/the-home-of-creation). The development of original products requires a practical enterprise discipline as well as artistic imagination. A prototype should be evaluated in relation to real costs and production conditions. Only then can an institution responsibly consider whether it should make more of the object."
+      },
+      {
+        "id": "toir-030",
+        "type": "text",
+        "content": "*Economy is a design intelligence.*"
+      },
+      {
+        "id": "toir-031",
+        "type": "heading",
+        "content": "VI. The Family as a Functional Unit",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "toir-032",
+        "type": "text",
+        "content": "I am interested in the household not merely as a collection of individual consumers but as a setting in which relationships are cultivated. Domestic objects participate in that setting. A table can support shared meals, conversation and practical work without being designed to command continuous attention."
+      },
+      {
+        "id": "toir-033",
+        "type": "image",
+        "content": "/blog/the-object-in-the-room/fig-05.webp",
+        "metadata": {
+          "alt": "Concentric rings, from the centre outwards: object (material and function), routine (repeated activity), relationship (shared time), home (continuity and belonging)",
+          "caption": "Conceptual relationship between furniture and everyday life."
+        }
+      },
+      {
+        "id": "toir-034",
+        "type": "text",
+        "content": "This does not mean one furniture arrangement suits every household. Family structures, personal preferences, accessibility, space, climate and financial circumstances differ. A designer ought to learn the practices of the people who may use an object rather than project a single ideal of family life onto them."
+      },
+      {
+        "id": "toir-035",
+        "type": "text",
+        "content": "The quality of domestic design lies partly in its capacity to become ordinary. An object that quietly serves meaningful activities over a long period may accomplish more than an object that remains a permanent spectacle. My broader interest in the way designed environments shape behaviour is developed in Article 025, Design as World-Making."
+      },
+      {
+        "id": "toir-036",
+        "type": "text",
+        "content": "*A good object can disappear into a good ritual.*"
+      },
+      {
+        "id": "toir-037",
+        "type": "heading",
+        "content": "VII. Studio: Make an Enduring Object",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "toir-038",
+        "type": "text",
+        "content": "Students could undertake a small domestic-object brief, beginning with observation of use and a discussion with a willing local craftsperson. They should establish what is necessary, study material alternatives and consider maintenance and accessibility before proposing a form."
+      },
+      {
+        "id": "toir-039",
+        "type": "text",
+        "content": "The studio would require sketches, dimensional representations, prototypes and review with appropriate manufacturing expertise. Any actual object must be assessed by competent people for relevant safety and structural requirements. Students should document material use, costs, limitations and opportunities for repair rather than assume an attractive prototype has established them."
+      },
+      {
+        "id": "toir-040",
+        "type": "image",
+        "content": "/blog/the-object-in-the-room/fig-06.webp",
+        "metadata": {
+          "alt": "Diagram: observe (learn existing routines), then model (understand proportions), then make (review safe prototype), then reflect (assess use and stewardship)",
+          "caption": "Proposed studio; construction requires specialist validation."
+        }
+      },
+      {
+        "id": "toir-041",
+        "type": "text",
+        "content": "The assessment would consider quality of research, skill in communicating with makers, feasibility, usability and a reasoned whole-life approach. It should include reflection on decisions that had to be changed in response to the realities of production. This is the educational value I see in asking designers of digital systems to engage with material work."
+      },
+      {
+        "id": "toir-042",
+        "type": "text",
+        "content": "*A real object is an honest critic.*"
+      },
+      {
+        "id": "toir-043",
+        "type": "heading",
+        "content": "VIII. The Object Remembers",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "toir-044",
+        "type": "text",
+        "content": "My aspiration is to develop furniture that strengthens family life, supports craftsmanship, and remains useful without unnecessary consumption. The object should express its material qualities and practical intelligence, whether it is part of a modest rural home or another setting."
+      },
+      {
+        "id": "toir-045",
+        "type": "image",
+        "content": "/blog/the-object-in-the-room/fig-07.webp",
+        "metadata": {
+          "alt": "Concentric rings, from the centre outwards: make (responsible choices), live (daily experience), maintain (care and repair), pass on (future use)",
+          "caption": "Conceptual lifetime of a designed object."
+        }
+      },
+      {
+        "id": "toir-046",
+        "type": "text",
+        "content": "Physical making reminds me that decisions continue to exist after the designer’s immediate involvement ends. The material, people responsible for care and changing needs of the household together determine whether a design endures. No designer can predict all of that life."
+      },
+      {
+        "id": "toir-047",
+        "type": "text",
+        "content": "What we can do is establish the quality of the work, make its requirements intelligible, and provide reasonable opportunities for maintenance and adaptation. This is a discipline worth carrying back into digital practice. Our artefacts should remain answerable to the world that receives them."
+      },
+      {
+        "id": "toir-048",
+        "type": "text",
+        "content": "*The object is not finished when the drawing is finished.*"
+      },
+      {
+        "id": "toir-049",
+        "type": "heading",
+        "content": "References",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "toir-050",
+        "type": "text",
+        "content": "[1] Victoria and Albert Museum. Thonet and the invention of bentwood furniture. [vam.ac.uk](https://www.vam.ac.uk/articles/thonet-and-the-invention-of-bentwood-furniture)"
+      },
+      {
+        "id": "toir-051",
+        "type": "text",
+        "content": "[2] Design Museum. Dieter Rams’ Ten Principles. [beta.designmuseum.org](https://beta.designmuseum.org/discover-design/all-stories/what-is-good-design-a-quick-look-at-dieter-rams-ten-principles)"
+      },
+      {
+        "id": "toir-052",
+        "type": "heading",
+        "content": "Research and authorship note",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "toir-053",
+        "type": "text",
+        "content": "Personal accounts and project interests derive from the author interview. The diagrams, pull quotes and studio briefs are editorially developed conceptual proposals. No project performance or institutional partnership is asserted without evidence. The cover is an AI-generated conceptual illustration. Research sources checked 30 December 2026. Article 025, mentioned in the text, is not yet published on this site."
+      }
+    ]
+  },
+  {
+    "id": "canon-021",
+    "title": "The Home of Creation",
+    "excerpt": "On building a living creative enterprise rooted in Indian aesthetics, craftsmanship and civilisational continuity.",
+    "date": "December 30, 2026",
+    "readTime": "6 min read",
+    "tags": [
+      "Design Philosophy",
+      "Indian Knowledge Systems",
+      "Leadership"
+    ],
+    "category": "DPI & Governance",
+    "slug": "the-home-of-creation",
+    "image": "/blog/the-home-of-creation/cover.jpg",
+    "content": [
+      {
+        "id": "thc-001",
+        "type": "heading",
+        "content": "I. A Home for Making",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "thc-002",
+        "type": "text",
+        "content": "Srujanalaya is a creative venture through which I want to explore contemporary expressions of Indian aesthetics, original products and spiritual and artistic inquiry. Its name is an invitation to creation, not a claim that the work can already represent the breadth of a civilisation."
+      },
+      {
+        "id": "thc-003",
+        "type": "image",
+        "content": "/blog/the-home-of-creation/fig-01.webp",
+        "metadata": {
+          "alt": "Concentric rings, from the centre outwards: creation (original work), knowledge (cultural and material depth), enterprise (sustainable production), continuity (a living creative institution)",
+          "caption": "The venture’s proposed relationships; not a performance assessment."
+        }
+      },
+      {
+        "id": "thc-004",
+        "type": "text",
+        "content": "The ambition includes sacred illustrations, physical objects, furniture, architecture, digital experiences and storytelling. These are different media through which a shared set of questions can be asked: what makes something beautiful, what makes it worth living with, and what knowledge must a maker develop before giving a new form to a cultural inheritance?"
+      },
+      {
+        "id": "thc-005",
+        "type": "text",
+        "content": "The venture must be economically sustainable if it is to become an institution rather than a succession of projects. Its creative practice and enterprise model therefore have to grow together. I would rather develop a smaller body of meaningful work than a catalogue that substitutes an Indian-looking surface for the intelligence of its making."
+      },
+      {
+        "id": "thc-006",
+        "type": "text",
+        "content": "*Create from the tradition, not merely about it.*"
+      },
+      {
+        "id": "thc-007",
+        "type": "heading",
+        "content": "II. Tradition as a Living Capacity",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "thc-008",
+        "type": "text",
+        "content": "An aesthetic tradition survives partly through preservation, but also through people giving it new forms. The Museum of Art and Photography’s account of Raja Ravi Varma demonstrates how new reproduction technologies helped circulate a visual vocabulary of Indian mythological subjects [1]. The encounter between different artistic techniques and a new audience is particularly interesting."
+      },
+      {
+        "id": "thc-009",
+        "type": "text",
+        "content": "This does not make every innovation meaningful or every act of reproduction benign. A designer should understand which aspects of an inherited form carry cultural or ritual significance and which can be transformed. An artwork, a usable household object and an explanatory digital experience require different judgements."
+      },
+      {
+        "id": "thc-010",
+        "type": "image",
+        "content": "/blog/the-home-of-creation/fig-02.webp",
+        "metadata": {
+          "alt": "Diagram: study (learn the inherited grammar), then interpret (understand context), then make (create a contemporary form), then review (test meaning and quality)",
+          "caption": "An editorial model of living transmission."
+        }
+      },
+      {
+        "id": "thc-011",
+        "type": "text",
+        "content": "In [Article 018, Indic Aesthetics in the Feed](/blog/indic-aesthetics-in-the-feed) I describe the danger of treating Indic aesthetics as decorative garnish. Srujanalaya provides a practical environment in which to investigate alternatives: learning from cultural practitioners, studying material processes and exploring contemporary composition without assuming that either imitation or novelty is sufficient."
+      },
+      {
+        "id": "thc-012",
+        "type": "text",
+        "content": "*Tradition deserves new work with understanding.*"
+      },
+      {
+        "id": "thc-013",
+        "type": "heading",
+        "content": "III. What Premium Should Mean",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "thc-014",
+        "type": "text",
+        "content": "Premium Indic design, for me, is a combination of exceptional craftsmanship, philosophical depth, material authenticity and aesthetic refinement. A high price or a conspicuous ornament does not establish those qualities. Nor do I want foreign luxury conventions to become the automatic standard against which Indian work is valued."
+      },
+      {
+        "id": "thc-015",
+        "type": "text",
+        "content": "*Proposed criteria for evaluating premium design.*\n**Material.** Authenticity and suitability\n**Craft.** Skill, precision and finish\n**Aesthetic.** Proportion, restraint and coherence\n**Ethics.** Fair value and enduring use"
+      },
+      {
+        "id": "thc-016",
+        "type": "text",
+        "content": "The important discipline is the relationship between the object and the intelligence invested in it. Material choices should be honest, details carefully resolved, and the overall composition appropriate to its function. Durability and care should be considered alongside beauty."
+      },
+      {
+        "id": "thc-017",
+        "type": "text",
+        "content": "There is also an ethical tension: an exceptionally crafted product may require significant labour and therefore be expensive, but a creative institution should not confuse exclusivity with excellence. It can develop different forms, scales and accessible expressions while maintaining care in production. Premium should refer to the integrity of the work, not the status of its purchaser."
+      },
+      {
+        "id": "thc-018",
+        "type": "text",
+        "content": "*Excellence cannot be reduced to ornament or price.*"
+      },
+      {
+        "id": "thc-019",
+        "type": "heading",
+        "content": "IV. Artisans as Creative Partners",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "thc-020",
+        "type": "text",
+        "content": "The people who work with materials possess forms of knowledge that a designer cannot acquire by observing images alone. I have learnt to value this relationship through physical construction at Kuteeram, discussed in [Article 011, Designing a Place, Not a Screen](/blog/designing-a-place-not-a-screen). A craft practitioner should be recognised as a participant in the development of the work, not merely as someone hired to execute a drawing."
+      },
+      {
+        "id": "thc-021",
+        "type": "text",
+        "content": "Contemporary technology can support experimentation, documentation and access to markets. Its use should preserve meaningful attribution, transparent working arrangements and the artisan’s ability to make choices. Shared development may involve learning in both directions, with contemporary design informing a new product and accumulated material knowledge transforming the original idea."
+      },
+      {
+        "id": "thc-022",
+        "type": "image",
+        "content": "/blog/the-home-of-creation/fig-03.webp",
+        "metadata": {
+          "alt": "Two panels: execution-only model (designer specifies; maker follows) and collaborative model (maker and designer contribute knowledge and judgement)",
+          "caption": "Proposed comparison; collaboration terms need to be negotiated."
+        }
+      },
+      {
+        "id": "thc-023",
+        "type": "text",
+        "content": "India’s PM Vishwakarma programme recognises several traditional trades and describes support including training and marketing [2]. Such programmes present possible institutional contexts for design research; they do not establish that Srujanalaya has received support or that the same arrangements suit every craft."
+      },
+      {
+        "id": "thc-024",
+        "type": "text",
+        "content": "*Recognise the maker as a source of intelligence.*"
+      },
+      {
+        "id": "thc-025",
+        "type": "heading",
+        "content": "V. From Concept to Enterprise",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "thc-026",
+        "type": "text",
+        "content": "The difficulties of developing original products are not limited to finding an attractive concept. Production feasibility, consistent quality, collaborator availability, costing, pricing, customer understanding, and protecting originality all influence whether an enterprise can continue."
+      },
+      {
+        "id": "thc-027",
+        "type": "text",
+        "content": "I want to learn how to hold these constraints together without letting commercial pressure erase the values of the institution. A prototype may show a promising form; a production system must establish whether the form can be made reliably, repaired, delivered and supported. An enterprise also needs to understand how it communicates the work and how a potential customer can distinguish substantive quality from presentation alone."
+      },
+      {
+        "id": "thc-028",
+        "type": "image",
+        "content": "/blog/the-home-of-creation/fig-04.webp",
+        "metadata": {
+          "alt": "Diagram: concept (meaning and purpose), then prototype (material and feasibility), then production (repeatable quality), then enterprise (fair value and support)",
+          "caption": "Proposed venture development pathway."
+        }
+      },
+      {
+        "id": "thc-029",
+        "type": "text",
+        "content": "The discoverability question in [Article 015, Being Found](/blog/being-found) is therefore connected to the production question. Honest communication is not a substitute for an excellent object, but neither should an excellent object be left without an intelligible path to its intended audience."
+      },
+      {
+        "id": "thc-030",
+        "type": "text",
+        "content": "*Sustain the making, not just the image of making.*"
+      },
+      {
+        "id": "thc-031",
+        "type": "heading",
+        "content": "VI. One Disposition, Many Media",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "thc-032",
+        "type": "text",
+        "content": "Sacred illustrations, furniture, designed objects and digital experiences can share a creative disposition without sharing a visual template. The context should determine the appropriate expression: a piece of furniture needs structural and material resolution, while the representation of a sacred place requires knowledge of its specific tradition."
+      },
+      {
+        "id": "thc-033",
+        "type": "image",
+        "content": "/blog/the-home-of-creation/fig-05.webp",
+        "metadata": {
+          "alt": "Diagram: creative disposition (culturally rooted inquiry) leads to objects (material and craft), spaces (place and living) and media (story and experience)",
+          "caption": "Srujanalaya’s proposed domains; not a list of completed products."
+        }
+      },
+      {
+        "id": "thc-034",
+        "type": "text",
+        "content": "A coherent institution can develop a common discipline of research, composition, technical review and documentation. Each medium then requires particular capabilities. The role of a creative director is to connect those capabilities and make the differences between them productive, rather than insist that every object looks like it comes from one decorative catalogue."
+      },
+      {
+        "id": "thc-035",
+        "type": "text",
+        "content": "This is closely related to my transdisciplinary view in [Article 024, The Transdisciplinary Designer](/blog/the-transdisciplinary-designer). The institution’s coherence should emerge from its values and quality of practice. A digital artwork can be a meaningful expression of traditional knowledge, and a domestic object can be an expression of contemporary Indian design without requiring a literal religious motif."
+      },
+      {
+        "id": "thc-036",
+        "type": "text",
+        "content": "*A shared disposition need not become a single style.*"
+      },
+      {
+        "id": "thc-037",
+        "type": "heading",
+        "content": "VII. Studio: A Product with a Maker",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "thc-038",
+        "type": "text",
+        "content": "I would organise a studio around collaboration with a willing craft practitioner or small enterprise. Students would study an existing process, discuss the maker’s aspirations, and jointly identify an opportunity for a product. They would document responsibilities, permission to use knowledge and appropriate credit."
+      },
+      {
+        "id": "thc-039",
+        "type": "text",
+        "content": "A prototype would be developed in consultation with relevant technical expertise. Students would examine costs, production limitations, quality, transport and communication. The purpose is not to prescribe a business model or extract a traditional motif but to discover where two bodies of knowledge can contribute to the same work."
+      },
+      {
+        "id": "thc-040",
+        "type": "image",
+        "content": "/blog/the-home-of-creation/fig-06.webp",
+        "metadata": {
+          "alt": "Diagram: meet (listen and agree terms), then learn (understand the craft), then develop (co-create and test), then evaluate (quality and fair collaboration)",
+          "caption": "Proposed educational studio; partnerships require consent."
+        }
+      },
+      {
+        "id": "thc-041",
+        "type": "text",
+        "content": "Evaluation would consider the maker’s perspective, feasibility, product usefulness, cultural understanding and the fairness of the collaboration. The studio could also investigate an applicable public artisan-support programme with verified information and professional assistance. It remains an educational proposal, not an established relationship with a specific cluster."
+      },
+      {
+        "id": "thc-042",
+        "type": "text",
+        "content": "*Make something with people, not merely for them.*"
+      },
+      {
+        "id": "thc-043",
+        "type": "heading",
+        "content": "VIII. An Institution Across Generations",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "thc-044",
+        "type": "text",
+        "content": "My twenty-year aspiration for Srujanalaya is a respected Indian design institution, a sustainable creative enterprise and a platform for practitioners working across disciplines. Its longevity will depend on the quality of its people, the depth of its knowledge and its ability to evolve with integrity."
+      },
+      {
+        "id": "thc-045",
+        "type": "image",
+        "content": "/blog/the-home-of-creation/fig-07.webp",
+        "metadata": {
+          "alt": "Concentric rings, from the centre outwards: people (creative capabilities), work (original artefacts), enterprise (sustainable practice), institution (long-term continuity)",
+          "caption": "Twenty-year aspiration; no claim of realised scale."
+        }
+      },
+      {
+        "id": "thc-046",
+        "type": "text",
+        "content": "The institution should develop original products and support the conditions in which contemporary craftsmanship can flourish. It should be able to learn from the world without losing confidence in its own intellectual ground. This requires a culture of critique, a commitment to documenting decisions and transparent relationships with collaborators."
+      },
+      {
+        "id": "thc-047",
+        "type": "text",
+        "content": "I do not regard global recognition as an alternative to cultural rootedness. I would like the work to be recognised because of the quality and particularity of what it contributes. The ambition is that each generation finds a living institution in which it can create, rather than a finished inheritance it is obliged to repeat."
+      },
+      {
+        "id": "thc-048",
+        "type": "text",
+        "content": "*A home of creation should remain capable of creating.*"
+      },
+      {
+        "id": "thc-049",
+        "type": "heading",
+        "content": "References",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "thc-050",
+        "type": "text",
+        "content": "[1] Museum of Art and Photography. When the Gods Came Home. [artsandculture.google.com](https://artsandculture.google.com/story/mAVxcZVst3JgLw?hl=en)"
+      },
+      {
+        "id": "thc-051",
+        "type": "text",
+        "content": "[2] Ministry of MSME. Scheme booklet, 2025; PM Vishwakarma. [my.msme.gov.in](https://my.msme.gov.in/files/assets/pdf/v2.0%20-2025-%20Scheme%20booklet%20Eng-14.02.2025.pdf#page=37)"
+      },
+      {
+        "id": "thc-052",
+        "type": "heading",
+        "content": "Research and authorship note",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "thc-053",
+        "type": "text",
+        "content": "Personal accounts and project interests derive from the author interview. The diagrams, pull quotes and studio briefs are editorially developed conceptual proposals. No project performance or institutional partnership is asserted without evidence. The cover is an AI-generated conceptual illustration. Research sources checked 30 December 2026."
+      }
+    ]
+  },
+  {
     "id": "canon-020",
     "title": "Redesigning Time",
     "excerpt": "On Parv Darshini, the pañcāṅga and making the intelligence of Indian time-reckoning accessible without flattening its structure.",
@@ -4574,7 +5943,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "rde-046",
         "type": "text",
-        "content": "My sacred-site illustrations likewise bring composition, proportion, atmosphere and revelation together. What matters is not simply visual complexity, but what a relationship between elements might allow someone to notice or contemplate. Kashi, Parv Darshini and other cultural projects create opportunities to explore rasa through play, narrative and time. The learning dimension of play is examined further in Article 023, Play as a Teacher."
+        "content": "My sacred-site illustrations likewise bring composition, proportion, atmosphere and revelation together. What matters is not simply visual complexity, but what a relationship between elements might allow someone to notice or contemplate. Kashi, Parv Darshini and other cultural projects create opportunities to explore rasa through play, narrative and time. The learning dimension of play is examined further in [Article 023, Play as a Teacher](/blog/play-as-a-teacher)."
       },
       {
         "id": "rde-047",
@@ -4621,7 +5990,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "rde-054",
         "type": "text",
-        "content": "Rasa is thus a possible lens for examining place through light, material, scale, movement and relationships. The same concern extends into my thinking about creation in Article 021, The Home of Creation."
+        "content": "Rasa is thus a possible lens for examining place through light, material, scale, movement and relationships. The same concern extends into my thinking about creation in [Article 021, The Home of Creation](/blog/the-home-of-creation)."
       },
       {
         "id": "rde-055",
@@ -4997,7 +6366,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "rde-119",
         "type": "text",
-        "content": "Personal accounts and project interests are drawn from the author’s interview responses. No outcomes are attributed to projects without evidence. The classical concepts are scholarly summaries, and the proposed methods, design interpretations and studio are contemporary authorial proposals, not established clinical or psychological models. The cover and the temple threshold are conceptual illustrations, AI-generated; the cover is not a photograph of the author’s childhood workshop. Sources checked 29 December 2026. Articles 021 and 023, mentioned in the text, are not yet published on this site."
+        "content": "Personal accounts and project interests are drawn from the author’s interview responses. No outcomes are attributed to projects without evidence. The classical concepts are scholarly summaries, and the proposed methods, design interpretations and studio are contemporary authorial proposals, not established clinical or psychological models. The cover and the temple threshold are conceptual illustrations, AI-generated; the cover is not a photograph of the author’s childhood workshop. Sources checked 29 December 2026."
       }
     ]
   },
@@ -5215,7 +6584,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "asb-034",
         "type": "text",
-        "content": "The designer must collaborate with engineers, domain experts, policy specialists and frontline workers before the constraints have become irreversible. The same system thinking extends from physical infrastructure to digital systems. The ability to move across disciplines is explored in Article 024, The Transdisciplinary Designer."
+        "content": "The designer must collaborate with engineers, domain experts, policy specialists and frontline workers before the constraints have become irreversible. The same system thinking extends from physical infrastructure to digital systems. The ability to move across disciplines is explored in [Article 024, The Transdisciplinary Designer](/blog/the-transdisciplinary-designer)."
       },
       {
         "id": "asb-035",
@@ -5686,7 +7055,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "asb-116",
         "type": "text",
-        "content": "Rural Karnataka and Goa observations are the author’s reported experiences; they are not representative studies. No claim is made that the author designed UPI, Aadhaar, CoWIN or the cited digital infrastructure. The illustrations, numerical scenarios, dimensions, teaching proposals and evaluation matrix are conceptual; the cover is AI-generated. The studio is fictional and requires qualified review. Sources checked 27 December 2026. Philosophical concepts are contemporary interpretations, not prescriptive religious or legal claims. Article 024, mentioned in the text, is not yet published on this site."
+        "content": "Rural Karnataka and Goa observations are the author’s reported experiences; they are not representative studies. No claim is made that the author designed UPI, Aadhaar, CoWIN or the cited digital infrastructure. The illustrations, numerical scenarios, dimensions, teaching proposals and evaluation matrix are conceptual; the cover is AI-generated. The studio is fictional and requires qualified review. Sources checked 27 December 2026. Philosophical concepts are contemporary interpretations, not prescriptive religious or legal claims."
       }
     ]
   },
