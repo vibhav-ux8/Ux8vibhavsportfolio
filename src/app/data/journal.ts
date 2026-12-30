@@ -57,6 +57,30 @@ export const SERIES: Record<string, { title: string; introduction: string }> = {
 };
 
 export const ESSAYS: Record<string, EssayEntry> = {
+  'the-horse-headed-god-of-trafalgar-square': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['philosophy', 'education', 'material'],
+    projects: ['svadharma-school-of-design'],
+  },
+  'the-oldest-story-the-newest-instrument': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['judgement', 'material', 'education'],
+    projects: ['dharmic-futures', 'svadharma-school-of-design'],
+  },
+  'the-festival-city': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['material', 'public', 'leadership'],
+    projects: ['kashi', 'srijanalaya'],
+  },
+  'design-as-world-making': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['philosophy', 'public', 'education'],
+    projects: ['kuteeram', 'kashi', 'the-vyasa-table'],
+  },
   'the-transdisciplinary-designer': {
     conceptualImages: true,
     type: 'Essay',

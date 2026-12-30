@@ -5,6 +5,1362 @@ import type { BlogPost } from './blog';
 
 export const canonPosts: BlogPost[] = [
   {
+    "id": "canon-028",
+    "title": "The Horse-Headed God of Trafalgar Square",
+    "excerpt": "On intellectual independence, Goa’s living cultural inheritance and the ability to learn without automatic deference.",
+    "date": "December 30, 2026",
+    "readTime": "5 min read",
+    "tags": [
+      "Indian Knowledge Systems",
+      "Design Philosophy",
+      "Design Education"
+    ],
+    "category": "DPI & Governance",
+    "slug": "the-horse-headed-god-of-trafalgar-square",
+    "image": "/blog/the-horse-headed-god-of-trafalgar-square/cover.jpg",
+    "content": [
+      {
+        "id": "thh-001",
+        "type": "heading",
+        "content": "I. A Question of Authority",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "thh-002",
+        "type": "text",
+        "content": "Viswanatha Satyanarayana’s Telugu satire Ha Ha Hu Hu, available in English translation by Velcheru Narayana Rao, offers an unusual literary point of departure. The publisher describes its central premise as an encounter between an extraordinary visitor and London society [1]."
+      },
+      {
+        "id": "thh-003",
+        "type": "text",
+        "content": "I use that encounter as an invitation to ask who has the authority to interpret whom. An unfamiliar experience can reveal more about the observer’s inherited categories than about the object of observation itself."
+      },
+      {
+        "id": "thh-004",
+        "type": "image",
+        "content": "/blog/the-horse-headed-god-of-trafalgar-square/fig-01.webp",
+        "metadata": {
+          "alt": "Two panels: automatic authority (accept a framework because of its origin) and independent judgement (test a framework against evidence and context)",
+          "caption": "An intellectual distinction inspired by the literary inquiry, not a synopsis."
+        }
+      },
+      {
+        "id": "thh-005",
+        "type": "text",
+        "content": "For an Indian designer, this question has particular relevance. We have inherited academic institutions, professional vocabularies and standards originating in different cultural contexts. The question is not whether these should be rejected, but whether we are able to examine them independently and relate them to the realities of the people we serve."
+      },
+      {
+        "id": "thh-006",
+        "type": "text",
+        "content": "*The authority of an idea must be earned.*"
+      },
+      {
+        "id": "thh-007",
+        "type": "heading",
+        "content": "II. Two Worlds Within Goa",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "thh-008",
+        "type": "text",
+        "content": "Growing up in Ponda and having roots in Madkai has shaped my understanding of Goa. I encountered an inherited cultural world of family and village deities, festivals, temple institutions, Konkani language and relationships with land. Coastal and interior parts of Goa also offered markedly different experiences of architecture, histories and public culture."
+      },
+      {
+        "id": "thh-009",
+        "type": "image",
+        "content": "/blog/the-horse-headed-god-of-trafalgar-square/fig-02.webp",
+        "metadata": {
+          "alt": "Concentric rings, from the centre outwards: family (inherited practices), village (living relationships), region (distinct historical context), exchange (an open intellectual world)",
+          "caption": "Contexts of cultural belonging; not fixed population groups."
+        }
+      },
+      {
+        "id": "thh-010",
+        "type": "text",
+        "content": "Goa’s official portal identifies Ponda among the later Portuguese acquisitions, or New Conquests [2]. The historical distinction provides a useful context for understanding regional differences, but cannot describe every family or settlement or explain all present-day variations."
+      },
+      {
+        "id": "thh-011",
+        "type": "text",
+        "content": "The more detailed personal account in [Article 010, Designing from Goa](/blog/designing-from-goa) explores how this experience influences my design practice. I regard my cultural belonging as an additional responsibility to learn, not as a claim to speak for everybody."
+      },
+      {
+        "id": "thh-012",
+        "type": "text",
+        "content": "*Belonging is a responsibility to understand.*"
+      },
+      {
+        "id": "thh-013",
+        "type": "heading",
+        "content": "III. Continuity in Everyday Life",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "thh-014",
+        "type": "text",
+        "content": "The kuladevata, grāmadevatā, family purush and shaligram traditions familiar to me are meaningful not merely as examples of religious imagery. They are embedded in rhythms of family life, care, community relations, journeys and memory."
+      },
+      {
+        "id": "thh-015",
+        "type": "text",
+        "content": "*Examples of cultural continuity in lived experience.*\n**Practice.** Everyday ritual and care\n**Place.** Sacred and shared spaces\n**Memory.** Family and oral histories\n**Transmission.** Learning across generations"
+      },
+      {
+        "id": "thh-016",
+        "type": "text",
+        "content": "A designer seeking to understand these practices has to pay attention to the lived context, including differences between households and regional traditions. Extracting a decorative motif without understanding the relationship it represents can transform something meaningful into an empty visual convention."
+      },
+      {
+        "id": "thh-017",
+        "type": "text",
+        "content": "This is why cultural continuity is not just a question of preservation in a museum. It also depends on people retaining the possibility of practising, interpreting and transmitting what matters to them, while maintaining freedom of belief and an openness to change."
+      },
+      {
+        "id": "thh-018",
+        "type": "text",
+        "content": "*Culture lives through people, not motifs alone.*"
+      },
+      {
+        "id": "thh-019",
+        "type": "heading",
+        "content": "IV. The Limits of Imported Categories",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "thh-020",
+        "type": "text",
+        "content": "Indian design education benefits from knowledge developed throughout the world. I value empirical research, critical thinking, technical innovation, modern typography, documentation, accessibility and institutional accountability. These are valuable disciplines, not exclusive possessions of any civilisation."
+      },
+      {
+        "id": "thh-021",
+        "type": "text",
+        "content": "The problem arises when a framework is applied without investigating whether its assumptions fit the context. A designer may mistake unfamiliar material intelligence, patterns of community life or a different relationship to time for a lack of expertise."
+      },
+      {
+        "id": "thh-022",
+        "type": "image",
+        "content": "/blog/the-horse-headed-god-of-trafalgar-square/fig-03.webp",
+        "metadata": {
+          "alt": "Diagram: encounter (learn the framework), then examine (question assumptions), then immerse (study lived realities), then adapt (develop situated judgement)",
+          "caption": "Proposed inquiry process for working across intellectual traditions."
+        }
+      },
+      {
+        "id": "thh-023",
+        "type": "text",
+        "content": "This is why fieldwork is essential. Rather than beginning with assumptions about what people need, practitioners should study their institutions, routines and aspirations. The distinctions discussed in [Article 009, Adhikāra-Bheda: Inclusion, Done Honestly](/blog/adhikara-bheda-inclusion-done-honestly) are particularly important when considering individual preparedness, dignity and the freedom to pursue different paths."
+      },
+      {
+        "id": "thh-024",
+        "type": "text",
+        "content": "*Learn widely, but do not surrender the responsibility to think.*"
+      },
+      {
+        "id": "thh-025",
+        "type": "heading",
+        "content": "V. Recovery Without Romanticism",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "thh-026",
+        "type": "text",
+        "content": "Reclaiming intellectual independence cannot mean substituting one unexamined authority for another. Indian traditions contain disagreements, regional variations, profound intellectual achievements and practices that require critical examination. History should be studied with attention to evidence, including injustice and complexity."
+      },
+      {
+        "id": "thh-027",
+        "type": "text",
+        "content": "I want designers to engage primary texts, regional scholarship, skilled practitioners and modern scientific investigation. Where traditions are adapted, the reasoning must be explained. A claim of cultural authenticity should not become a defence against questions or a substitute for technical validation."
+      },
+      {
+        "id": "thh-028",
+        "type": "image",
+        "content": "/blog/the-horse-headed-god-of-trafalgar-square/fig-04.webp",
+        "metadata": {
+          "alt": "Two panels: romantic recovery (idealise the inherited past) and critical recovery (study, evaluate, retain and innovate with evidence)",
+          "caption": "A proposed distinction, not a judgement of any particular community."
+        }
+      },
+      {
+        "id": "thh-029",
+        "type": "text",
+        "content": "The same discipline applies to contemporary innovation. It matters whether a material, interface or educational activity works for the people it is intended to serve, not just whether the vocabulary used to describe it is Indian."
+      },
+      {
+        "id": "thh-030",
+        "type": "text",
+        "content": "*Intellectual sovereignty includes the freedom to disagree.*"
+      },
+      {
+        "id": "thh-031",
+        "type": "heading",
+        "content": "VI. A School Rooted in Its Own Ground",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "thh-032",
+        "type": "text",
+        "content": "The Svadharma Design Programme should develop a rigorous intellectual foundation in which Indian aesthetics, philosophical inquiry and cultural practices can be explored alongside contemporary technical competence. Students should study the contexts they inhabit, including family and community institutions, public administration, crafts and ecology."
+      },
+      {
+        "id": "thh-033",
+        "type": "image",
+        "content": "/blog/the-horse-headed-god-of-trafalgar-square/fig-05.webp",
+        "metadata": {
+          "alt": "Diagram: intellectual sovereignty (independent inquiry) leads to roots (languages and traditions), rigor (research and critique) and exchange (learn from the wider world)",
+          "caption": "Proposed academic framework."
+        }
+      },
+      {
+        "id": "thh-034",
+        "type": "text",
+        "content": "Regional-language scholarship can expand the kinds of knowledge accessible to a designer. International exchange remains important, but it should be genuinely reciprocal rather than based on the assumption that only one tradition can produce globally relevant ideas."
+      },
+      {
+        "id": "thh-035",
+        "type": "text",
+        "content": "I am especially interested in the possibility of developing original frameworks from prolonged engagement with people and institutions. Such ideas must be open to criticism, refined through evidence and evaluated independently of their cultural origin."
+      },
+      {
+        "id": "thh-036",
+        "type": "text",
+        "content": "*Rootedness and openness can strengthen each other.*"
+      },
+      {
+        "id": "thh-037",
+        "type": "heading",
+        "content": "VII. Studio: Learn Before Naming",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "thh-038",
+        "type": "text",
+        "content": "I would ask students to study an ordinary designed object, cultural practice or institution in their own region and document the language used by its practitioners. With permission, they would observe the underlying knowledge, decisions and constraints before attempting to translate their observations into a professional design vocabulary."
+      },
+      {
+        "id": "thh-039",
+        "type": "text",
+        "content": "They would compare multiple interpretations and identify where a familiar framework illuminates or obscures the experience. A locally developed conceptual model would need to be supported by observations and remain open to peer criticism."
+      },
+      {
+        "id": "thh-040",
+        "type": "image",
+        "content": "/blog/the-horse-headed-god-of-trafalgar-square/fig-06.webp",
+        "metadata": {
+          "alt": "Diagram: listen (learn local language), then observe (study practice), then compare (test interpretations), then articulate (develop an argument)",
+          "caption": "Proposed regional-knowledge research studio."
+        }
+      },
+      {
+        "id": "thh-041",
+        "type": "text",
+        "content": "The exercise would be assessed through the quality of primary research, attention to evidence, cultural sensitivity and the ability to explain an argument without depending on the reputation of a particular authority."
+      },
+      {
+        "id": "thh-042",
+        "type": "text",
+        "content": "*Let reality challenge the categories we use to describe it.*"
+      },
+      {
+        "id": "thh-043",
+        "type": "heading",
+        "content": "VIII. The Freedom to Create From Here",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "thh-044",
+        "type": "text",
+        "content": "For me, intellectual sovereignty is the capacity to recognise and value one’s inherited context without being limited by it. It is an invitation to produce original work, to learn from others, and to contribute to an ongoing civilisational conversation."
+      },
+      {
+        "id": "thh-045",
+        "type": "image",
+        "content": "/blog/the-horse-headed-god-of-trafalgar-square/fig-07.webp",
+        "metadata": {
+          "alt": "Concentric rings, from the centre outwards: belonging (learn one’s context), freedom (question independently), competence (develop real capabilities), contribution (create for the world)",
+          "caption": "A proposed disposition towards creative independence."
+        }
+      },
+      {
+        "id": "thh-046",
+        "type": "text",
+        "content": "The encounter between the familiar and unfamiliar should make us curious rather than defensive. A designer with independent judgement can acknowledge valuable contributions from every part of the world while also recognising the intelligence of the people and practices closest to home."
+      },
+      {
+        "id": "thh-047",
+        "type": "text",
+        "content": "In this sense the goal of Bharatiya design education is not to reach a final, fixed definition of Indian design. It is to develop people capable of making thoughtful decisions from their own ground, testing them with care and offering meaningful contributions to the wider world."
+      },
+      {
+        "id": "thh-048",
+        "type": "text",
+        "content": "*Learn from everywhere; create from a place of understanding.*"
+      },
+      {
+        "id": "thh-049",
+        "type": "heading",
+        "content": "References",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "thh-050",
+        "type": "text",
+        "content": "[1] V. Satyanarayana. Ha Ha Hu Hu: A Horse-headed God in Trafalgar Square. Translation by Velcheru Narayana Rao. Penguin India Classics (2018). [penguin.co.in](https://www.penguin.co.in/book/ha-ha-hu-hu/)"
+      },
+      {
+        "id": "thh-051",
+        "type": "text",
+        "content": "[2] Government of Goa. Ponda: regional history and cultural context. [goa.gov.in](https://www.goa.gov.in/places/ponda/)"
+      },
+      {
+        "id": "thh-052",
+        "type": "heading",
+        "content": "Research and authorship note",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "thh-053",
+        "type": "text",
+        "content": "Personal accounts and project interests derive from the author interview. The diagrams, pull quotes and studio briefs are editorially developed conceptual proposals. No project performance or institutional partnership is asserted without evidence. The cover is an AI-generated conceptual illustration. Research sources checked 30 December 2026."
+      }
+    ]
+  },
+  {
+    "id": "canon-027",
+    "title": "The Oldest Story, the Newest Instrument",
+    "excerpt": "On adapting Indian literature through emerging media without surrendering historical care or creative judgement.",
+    "date": "December 30, 2026",
+    "readTime": "5 min read",
+    "tags": [
+      "Indian Knowledge Systems",
+      "Design Philosophy",
+      "Design Education"
+    ],
+    "category": "DPI & Governance",
+    "slug": "the-oldest-story-the-newest-instrument",
+    "image": "/blog/the-oldest-story-the-newest-instrument/cover.jpg",
+    "content": [
+      {
+        "id": "tos-001",
+        "type": "heading",
+        "content": "I. An Old Story, A New Question",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tos-002",
+        "type": "text",
+        "content": "I chose Bankim Chandra Chatterjee’s Anandamath for exploration through AI-assisted filmmaking because of its literary significance, philosophical dimensions and place in the development of Indian national consciousness. The novel provides a rich opportunity to think about devotion, collective identity, sacrifice and moral responsibility."
+      },
+      {
+        "id": "tos-003",
+        "type": "text",
+        "content": "The Press Information Bureau records that Vande Mataram was composed independently before being incorporated into the novel, which appeared in 1882 [1]. Its later public significance cannot be understood simply by treating the novel as a literal historical record."
+      },
+      {
+        "id": "tos-004",
+        "type": "image",
+        "content": "/blog/the-oldest-story-the-newest-instrument/fig-01.webp",
+        "metadata": {
+          "alt": "Diagram: literature (original work), then context (historical inquiry), then interpretation (creative judgement), then film (contemporary encounter)",
+          "caption": "Conceptual adaptation framework; the series is in development."
+        }
+      },
+      {
+        "id": "tos-005",
+        "type": "text",
+        "content": "The proposed film series is an adaptation in development, not a completed production. My concern is how a new instrument can help contemporary audiences encounter an old work without flattening its historical, literary or ethical complexity."
+      },
+      {
+        "id": "tos-006",
+        "type": "text",
+        "content": "*A new instrument does not make the old questions easier.*"
+      },
+      {
+        "id": "tos-007",
+        "type": "heading",
+        "content": "II. The Literature and Its Worlds",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tos-008",
+        "type": "text",
+        "content": "A historical novel occupies several worlds at once: the circumstances it depicts, the author’s own time and the interpretations through which later generations encounter it. These distinctions are essential when adapting Anandamath."
+      },
+      {
+        "id": "tos-009",
+        "type": "image",
+        "content": "/blog/the-oldest-story-the-newest-instrument/fig-02.webp",
+        "metadata": {
+          "alt": "Concentric rings, from the centre outwards: text (literary narrative), history (documented context), reception (subsequent meanings), adaptation (present interpretation)",
+          "caption": "Four contexts to distinguish during development."
+        }
+      },
+      {
+        "id": "tos-010",
+        "type": "text",
+        "content": "My interest in the relationship between individual life and collective responsibility does not justify presenting fictional incidents as documented events or treating any community as a single moral category. A thoughtful adaptation should make space for disagreement, competing loyalties and the limits of what the sources establish."
+      },
+      {
+        "id": "tos-011",
+        "type": "text",
+        "content": "Studying the original text and reputable historical research is therefore part of the creative process. The film can invite viewers to engage the literature independently rather than claim to replace the reading experience."
+      },
+      {
+        "id": "tos-012",
+        "type": "text",
+        "content": "*Fiction is not the same thing as historical evidence.*"
+      },
+      {
+        "id": "tos-013",
+        "type": "heading",
+        "content": "III. An Instrument of Possibility",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tos-014",
+        "type": "text",
+        "content": "Generative AI has expanded the kinds of visual experiments that an independent practitioner can undertake. It enables preliminary scene exploration, concept development and the investigation of artistic directions that would once have demanded considerably more production resources."
+      },
+      {
+        "id": "tos-015",
+        "type": "text",
+        "content": "The importance of this possibility is not that it eliminates the role of filmmakers, illustrators, researchers or performers. It changes the relationship between preliminary creative exploration and the human expertise needed to make a coherent film."
+      },
+      {
+        "id": "tos-016",
+        "type": "image",
+        "content": "/blog/the-oldest-story-the-newest-instrument/fig-03.webp",
+        "metadata": {
+          "alt": "Two panels: rapid generation (explore visual alternatives) and human authorship (choose, verify, compose and accept responsibility)",
+          "caption": "Creative exploration and editorial authority remain distinct."
+        }
+      },
+      {
+        "id": "tos-017",
+        "type": "text",
+        "content": "As discussed in [Article 019, Authority in the Age of Generated Content](/blog/authority-in-the-age-of-generated-content), the responsibility of authorship remains with the practitioner. A generated sequence is useful when it contributes to the work’s intent and has been critically reviewed. An impressive output without appropriate context may be less valuable than a modest image developed from serious research."
+      },
+      {
+        "id": "tos-018",
+        "type": "text",
+        "content": "*The instrument provides alternatives; the author must exercise judgement.*"
+      },
+      {
+        "id": "tos-019",
+        "type": "heading",
+        "content": "IV. The Discipline of Continuity",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tos-020",
+        "type": "text",
+        "content": "The difficulties of AI-assisted storytelling are especially apparent when an image must belong to a sequence. Character consistency, costume, architecture, light, geography, movement and emotional tone should not vary arbitrarily simply because the tool is capable of producing variation."
+      },
+      {
+        "id": "tos-021",
+        "type": "text",
+        "content": "*Proposed reference discipline for a production team.*\n**Setting.** Reference and context\n**Character.** Original visual continuity\n**Sequence.** Narrative and emotion\n**Review.** Sources and permissions"
+      },
+      {
+        "id": "tos-022",
+        "type": "text",
+        "content": "I would develop a research-backed production reference system for the adaptation. It would distinguish verified historical material, plausible interpretation and deliberately fictional invention. Design decisions would then be documented so that visual continuity can be reviewed rather than left entirely to repeated generation."
+      },
+      {
+        "id": "tos-023",
+        "type": "text",
+        "content": "This is also an information-design problem: an evolving repository of references, scene decisions, production notes and source permissions must remain comprehensible to the people responsible for the work."
+      },
+      {
+        "id": "tos-024",
+        "type": "text",
+        "content": "*Consistency is a form of sustained attention.*"
+      },
+      {
+        "id": "tos-025",
+        "type": "heading",
+        "content": "V. Beyond the Spectacle",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tos-026",
+        "type": "text",
+        "content": "A work of historical fiction can be made superficially impressive through scale, costume and dramatic imagery. Yet my interest lies in the experiences and questions that the story opens: duty, competing aspirations, spiritual conviction and the relationship between a person and society."
+      },
+      {
+        "id": "tos-027",
+        "type": "image",
+        "content": "/blog/the-oldest-story-the-newest-instrument/fig-04.webp",
+        "metadata": {
+          "alt": "Diagram: narrative intention (an emotional and intellectual journey) leads to composition (visual relationships), rhythm (pacing and quiet) and context (historical and ethical care)",
+          "caption": "Elements of a considered film experience."
+        }
+      },
+      {
+        "id": "tos-028",
+        "type": "text",
+        "content": "This is where the Indian understanding of aesthetic experience becomes relevant. In [Article 008, Rasa: The Design of Evoked Experience](/blog/rasa-the-design-of-evoked-experience) I consider the depth of experience beyond visual delight. A film should not merely accumulate moments of visual intensity; its pacing, silences, composition and changes of perspective should be thoughtfully related to the narrative."
+      },
+      {
+        "id": "tos-029",
+        "type": "text",
+        "content": "Where a story touches contemporary identities or historical conflicts, dramatic treatment carries particular responsibilities. Creative freedom should be accompanied by intellectual honesty, and historical complexity must not become a convenient target for stereotyping."
+      },
+      {
+        "id": "tos-030",
+        "type": "text",
+        "content": "*Spectacle is not a substitute for meaning.*"
+      },
+      {
+        "id": "tos-031",
+        "type": "heading",
+        "content": "VI. Building a Responsible Production",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tos-032",
+        "type": "text",
+        "content": "A disciplined adaptation would start with source reading, then establish an interpretive direction, commission or create original material, review the work with knowledgeable specialists and revise as necessary. The provenance, consent and rights associated with any reference or commissioned material should be recorded."
+      },
+      {
+        "id": "tos-033",
+        "type": "text",
+        "content": "Generative imagery can be misleading if presented as recovered documentary evidence. An appropriate production should clearly identify recreated or speculative scenes and avoid implying that an invented visual representation proves a historical fact."
+      },
+      {
+        "id": "tos-034",
+        "type": "image",
+        "content": "/blog/the-oldest-story-the-newest-instrument/fig-05.webp",
+        "metadata": {
+          "alt": "Diagram: read (text and context), then develop (original interpretation), then review (specialist critique), then publish (transparent authorship)",
+          "caption": "Proposed development workflow, not a production status report."
+        }
+      },
+      {
+        "id": "tos-035",
+        "type": "text",
+        "content": "Authors, scholars, artists and production collaborators each bring particular capabilities. The opportunity is to coordinate this knowledge, not to assume that an AI tool can provide final authority in every domain."
+      },
+      {
+        "id": "tos-036",
+        "type": "text",
+        "content": "*Innovation requires more editorial care, not less.*"
+      },
+      {
+        "id": "tos-037",
+        "type": "heading",
+        "content": "VII. Studio: Literature into Moving Image",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tos-038",
+        "type": "text",
+        "content": "In the Svadharma programme, I would propose a short adaptation studio based on a verified public-domain or authorised text. Students would establish the historical and literary context, identify interpretive choices and prepare a storyboard using original visual material."
+      },
+      {
+        "id": "tos-039",
+        "type": "text",
+        "content": "The emphasis would be on the reasoning behind each image and scene, rather than the quantity that can be produced. Students would maintain source notes, acknowledge uncertainties, consult appropriate expertise and distinguish between historical evidence and creative interpretation."
+      },
+      {
+        "id": "tos-040",
+        "type": "image",
+        "content": "/blog/the-oldest-story-the-newest-instrument/fig-06.webp",
+        "metadata": {
+          "alt": "Diagram: source (read and research), then story (interpret and storyboard), then make (original visuals), then defend (critique and verify)",
+          "caption": "A proposed adaptation studio."
+        }
+      },
+      {
+        "id": "tos-041",
+        "type": "text",
+        "content": "An oral critique would examine narrative coherence, cultural integrity, the ethical treatment of represented people and the student’s ability to independently defend their decisions. This would connect research, visual design, filmmaking and intellectual responsibility."
+      },
+      {
+        "id": "tos-042",
+        "type": "text",
+        "content": "*The quality of the questions determines the quality of the work.*"
+      },
+      {
+        "id": "tos-043",
+        "type": "heading",
+        "content": "VIII. An Indian Storytelling Institution",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tos-044",
+        "type": "text",
+        "content": "My long-term vision for Dharmic Futures includes developing original stories, exploring significant literary works, producing educational experiences and building relationships across artistic disciplines. I want independent practitioners to discover the possibilities of contemporary instruments while taking the depth of Indian knowledge seriously."
+      },
+      {
+        "id": "tos-045",
+        "type": "image",
+        "content": "/blog/the-oldest-story-the-newest-instrument/fig-07.webp",
+        "metadata": {
+          "alt": "Concentric rings, from the centre outwards: literature (knowledge and language), art (original composition), technology (new capabilities), institution (sustained creative practice)",
+          "caption": "Long-term aspirations for Dharmic Futures."
+        }
+      },
+      {
+        "id": "tos-046",
+        "type": "text",
+        "content": "This ambition requires expertise beyond the ability to generate content rapidly. Regional languages, literary understanding, history, artistic practice and the mechanics of production all deserve serious attention."
+      },
+      {
+        "id": "tos-047",
+        "type": "text",
+        "content": "An institution capable of developing original Indian creative intellectual property should value the people who learn, interpret and create. The newest instrument is valuable when it enlarges their capacity to engage meaningfully with the world, and when the resulting work invites the audience to think beyond what is immediately shown."
+      },
+      {
+        "id": "tos-048",
+        "type": "text",
+        "content": "*Make contemporary instruments serve meaningful stories.*"
+      },
+      {
+        "id": "tos-049",
+        "type": "heading",
+        "content": "References",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tos-050",
+        "type": "text",
+        "content": "[1] Press Information Bureau. 150 years of Vande Mataram (2025); historical context and publication. [pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2186984&lang=2&reg=3)"
+      },
+      {
+        "id": "tos-051",
+        "type": "text",
+        "content": "[2] UNESCO. Recommendation on the Ethics of Artificial Intelligence (2021). [unesco.org](https://www.unesco.org/en/artificial-intelligence/recommendation-ethics)"
+      },
+      {
+        "id": "tos-052",
+        "type": "heading",
+        "content": "Research and authorship note",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tos-053",
+        "type": "text",
+        "content": "Personal accounts and project interests derive from the author interview. The diagrams, pull quotes and studio briefs are editorially developed conceptual proposals. No project performance or institutional partnership is asserted without evidence. The cover is an AI-generated conceptual illustration. Research sources checked 30 December 2026."
+      }
+    ]
+  },
+  {
+    "id": "canon-026",
+    "title": "The Festival City",
+    "excerpt": "On the possibility of turning Panaji into a living platform for play, learning and Indian creative enterprise.",
+    "date": "December 30, 2026",
+    "readTime": "5 min read",
+    "tags": [
+      "Design Philosophy",
+      "Leadership",
+      "Design Education"
+    ],
+    "category": "DPI & Governance",
+    "slug": "the-festival-city",
+    "image": "/blog/the-festival-city/cover.jpg",
+    "content": [
+      {
+        "id": "tfc-001",
+        "type": "heading",
+        "content": "I. A City That Plays",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tfc-002",
+        "type": "text",
+        "content": "The idea of a games festival in Goa emerged from the desire to create meaningful family experiences, support independent game designers and celebrate Indian traditions of play. I am interested in the festival not merely as an exhibition of products, but as a cultural institution that could make learning enjoyable and public life richer."
+      },
+      {
+        "id": "tfc-003",
+        "type": "image",
+        "content": "/blog/the-festival-city/fig-01.webp",
+        "metadata": {
+          "alt": "Concentric rings, from the centre outwards: play (shared experience), learning (knowledge through games), enterprise (original game makers), city (public cultural life)",
+          "caption": "Proposed purpose of the festival."
+        }
+      },
+      {
+        "id": "tfc-004",
+        "type": "text",
+        "content": "Panaji offers an interesting setting for this exploration. Its cultural precincts and history of hosting festivals provide precedents for thinking about a city as a platform for creative activity."
+      },
+      {
+        "id": "tfc-005",
+        "type": "text",
+        "content": "At present, the games festival is a developing concept. Its programme, partnerships, funding and venues would depend on feasibility studies, authorised institutional engagement and formal approval. The illustrations and design proposals in this article represent possibilities, not documentation of an announced festival."
+      },
+      {
+        "id": "tfc-006",
+        "type": "text",
+        "content": "*A festival can become a place where a city learns together.*"
+      },
+      {
+        "id": "tfc-007",
+        "type": "heading",
+        "content": "II. Why Panaji",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tfc-008",
+        "type": "text",
+        "content": "The Entertainment Society of Goa describes its role in organising the International Film Festival of India on behalf of the Goa government [1]. The festival’s public presence illustrates how institutional capacity can contribute to an enduring cultural identity."
+      },
+      {
+        "id": "tfc-009",
+        "type": "text",
+        "content": "This provides a precedent for research, not a claim of a partnership with ESG or IFFI. A games festival would require its own understanding of venues, access, operations, residents and local creative communities. It should never assume that an existing event infrastructure is automatically available."
+      },
+      {
+        "id": "tfc-010",
+        "type": "image",
+        "content": "/blog/the-festival-city/fig-02.webp",
+        "metadata": {
+          "alt": "Two panels: existing precedent (Goa’s established film-festival culture) and proposed inquiry (a distinct festival of games and public learning)",
+          "caption": "The precedent and the concept must remain separate."
+        }
+      },
+      {
+        "id": "tfc-011",
+        "type": "text",
+        "content": "The ambition is to investigate an approach that belongs to Goa, rather than import a convention format and simply change its location. My understanding of Goa as a place of living culture is developed further in [Article 010, Designing from Goa](/blog/designing-from-goa)."
+      },
+      {
+        "id": "tfc-012",
+        "type": "text",
+        "content": "*Begin with the character of the city.*"
+      },
+      {
+        "id": "tfc-013",
+        "type": "heading",
+        "content": "III. A Programme for Many Generations",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tfc-014",
+        "type": "text",
+        "content": "I envisage traditional Indian games alongside contemporary board games, independent studios, workshops, exhibitions and educational events. The variety is important: play can appeal to grandparents, children, researchers and professional makers for quite different reasons."
+      },
+      {
+        "id": "tfc-015",
+        "type": "image",
+        "content": "/blog/the-festival-city/fig-03.webp",
+        "metadata": {
+          "alt": "Diagram: festival programme (a shared cultural platform) leads to heritage (traditional games and histories), discovery (contemporary independent play) and learning (workshops and research)",
+          "caption": "Illustrative programme architecture; not confirmed programming."
+        }
+      },
+      {
+        "id": "tfc-016",
+        "type": "text",
+        "content": "There should be opportunities to learn a game without having to purchase it, to watch others play, to discover its history and to meet people who develop games. Participants should not be required to have the same familiarity with gaming culture or technology."
+      },
+      {
+        "id": "tfc-017",
+        "type": "text",
+        "content": "The Kashi concept discussed in [Article 023, Play as a Teacher](/blog/play-as-a-teacher) is one example of the questions original Indian games can investigate. The festival should invite multiple viewpoints, including games that entertain without an explicitly educational ambition."
+      },
+      {
+        "id": "tfc-018",
+        "type": "text",
+        "content": "*Different generations can meet around the same act of play.*"
+      },
+      {
+        "id": "tfc-019",
+        "type": "heading",
+        "content": "IV. The Public Experience",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tfc-020",
+        "type": "text",
+        "content": "A public festival is a design challenge extending beyond its exhibitions. People need reliable information, accessible arrival and participation, reasonable costs, rest areas, understandable schedules and a welcoming experience regardless of age or ability."
+      },
+      {
+        "id": "tfc-021",
+        "type": "text",
+        "content": "These requirements depend on competent event management, public authorities, venue owners, accessibility specialists and safety professionals. Before any event proceeds, designs must be reviewed against applicable permissions and professional standards."
+      },
+      {
+        "id": "tfc-022",
+        "type": "image",
+        "content": "/blog/the-festival-city/fig-04.webp",
+        "metadata": {
+          "alt": "Diagram: discover (clear information), then plan (access and affordability), then participate (welcoming programme), then return (feedback and continuity)",
+          "caption": "Proposed visitor journey; not an operational event plan."
+        }
+      },
+      {
+        "id": "tfc-023",
+        "type": "text",
+        "content": "The designer can contribute research and clear information architecture by examining how different visitors discover, plan and experience the festival. Accessibility and affordability must be considered from the beginning, rather than treated as additions after the programme has already been determined."
+      },
+      {
+        "id": "tfc-024",
+        "type": "text",
+        "content": "*The experience begins long before a visitor arrives.*"
+      },
+      {
+        "id": "tfc-025",
+        "type": "heading",
+        "content": "V. An Ecosystem for Original Work",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tfc-026",
+        "type": "text",
+        "content": "A festival could provide a setting for game designers, illustrators, programmers, educators, historians and craft practitioners to discover each other’s work. Original game development depends on an ecosystem of research, production, publishing, intellectual property and distribution."
+      },
+      {
+        "id": "tfc-027",
+        "type": "text",
+        "content": "*Possible ecosystem participants, not named commitments.*\n**Makers.** Original ideas and prototypes\n**Educators.** Play and research\n**Publishers.** Production and distribution\n**Audiences.** Feedback and discovery"
+      },
+      {
+        "id": "tfc-028",
+        "type": "text",
+        "content": "I would like the initiative to develop opportunities for independent game makers without confusing visibility with commercial success. A festival may help a promising product reach an audience, but a serious enterprise still has to solve production, quality and sustainability questions."
+      },
+      {
+        "id": "tfc-029",
+        "type": "text",
+        "content": "Srujanalaya’s concern with original creative enterprise in [Article 021, The Home of Creation](/blog/the-home-of-creation) connects directly to this ambition. The festival should support the people making new work, rather than merely occupy public attention for a few days."
+      },
+      {
+        "id": "tfc-030",
+        "type": "text",
+        "content": "*Celebration should strengthen the capacity to create.*"
+      },
+      {
+        "id": "tfc-031",
+        "type": "heading",
+        "content": "VI. The Festival as an Institution",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tfc-032",
+        "type": "text",
+        "content": "An annual cultural event cannot be sustained by a compelling visual identity alone. It needs a credible purpose, financial discipline, trusted collaborators, carefully defined responsibilities and learning from each edition. Public accountability is equally important where public resources or spaces are involved."
+      },
+      {
+        "id": "tfc-033",
+        "type": "text",
+        "content": "*Proposed evaluation dimensions; no measured results.*\n**Culture.** Depth and continuity\n**Access.** Who can participate\n**Enterprise.** Opportunities for makers\n**Stewardship.** Financial and ecological care"
+      },
+      {
+        "id": "tfc-034",
+        "type": "text",
+        "content": "The institution should consider the interests of residents, environmental responsibilities, cultural inclusivity and the professional requirements of those who contribute to it. The proposed festival would need to develop a governance and funding model that meets these conditions."
+      },
+      {
+        "id": "tfc-035",
+        "type": "text",
+        "content": "Its legacy should be measured over years through educational participation, opportunities for local practitioners, the quality of public experiences and independent evaluation. Attendance alone would not establish cultural value."
+      },
+      {
+        "id": "tfc-036",
+        "type": "text",
+        "content": "*Build an institution, not just an event.*"
+      },
+      {
+        "id": "tfc-037",
+        "type": "heading",
+        "content": "VII. Studio: Play in Public",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tfc-038",
+        "type": "text",
+        "content": "I would organise a studio in which students research a permitted cultural event or community play space. They would observe how people encounter activities, understand information and participate, particularly across age groups and different levels of mobility."
+      },
+      {
+        "id": "tfc-039",
+        "type": "text",
+        "content": "They could develop a speculative programme and visitor information system using fictional venue scenarios. Relevant event professionals would review questions of feasibility and safe public access. The brief would not authorise students to manage a live crowd or independently make operational safety decisions."
+      },
+      {
+        "id": "tfc-040",
+        "type": "image",
+        "content": "/blog/the-festival-city/fig-05.webp",
+        "metadata": {
+          "alt": "Diagram: research (observe with permission), then concept (programme and identity), then prototype (visitor information), then review (professional critique)",
+          "caption": "Proposed educational studio."
+        }
+      },
+      {
+        "id": "tfc-041",
+        "type": "text",
+        "content": "The evaluation would focus on evidence of audience understanding, accessibility, programme coherence, consideration of local communities and the ability to distinguish aspiration from operational readiness."
+      },
+      {
+        "id": "tfc-042",
+        "type": "text",
+        "content": "*Design the experience with those who must deliver it.*"
+      },
+      {
+        "id": "tfc-043",
+        "type": "heading",
+        "content": "VIII. Goa as a Creative Meeting Place",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tfc-044",
+        "type": "text",
+        "content": "I would like the concept to contribute to a Goa in which creative professionals can make sustained work, children encounter meaningful play and families find occasions to spend time together. The festival could also offer a setting for the exchange of ideas across India’s diverse traditions of games and storytelling."
+      },
+      {
+        "id": "tfc-045",
+        "type": "image",
+        "content": "/blog/the-festival-city/fig-06.webp",
+        "metadata": {
+          "alt": "Concentric rings, from the centre outwards: place (Goa’s living culture), people (intergenerational participation), practice (creative and educational work), legacy (a durable institution)",
+          "caption": "Long-term aspiration for the concept."
+        }
+      },
+      {
+        "id": "tfc-046",
+        "type": "text",
+        "content": "This requires patience: collaboration cannot be implied before agreements are established and an imagined future should not be presented as a delivered event. The most meaningful outcome would be an institution that earns its place in the annual life of the city through the quality of its contribution."
+      },
+      {
+        "id": "tfc-047",
+        "type": "text",
+        "content": "The process of building that institution is itself a design problem, one that asks for much more than designing the festival’s visual appearance."
+      },
+      {
+        "id": "tfc-048",
+        "type": "text",
+        "content": "*Let the festival leave something worth inheriting.*"
+      },
+      {
+        "id": "tfc-049",
+        "type": "heading",
+        "content": "References",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "tfc-050",
+        "type": "text",
+        "content": "[1] Entertainment Society of Goa. About ESG and its role in the International Film Festival of India. [esg.co.in](https://esg.co.in/about-us/)"
+      },
+      {
+        "id": "tfc-051",
+        "type": "text",
+        "content": "[2] International Film Festival of India. Institutional contacts. [iffigoa.org](https://www.iffigoa.org/contact-us)"
+      },
+      {
+        "id": "tfc-052",
+        "type": "heading",
+        "content": "Research and authorship note",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "tfc-053",
+        "type": "text",
+        "content": "Personal accounts and project interests derive from the author interview. The diagrams, pull quotes and studio briefs are editorially developed conceptual proposals. No project performance or institutional partnership is asserted without evidence. The cover is an AI-generated conceptual illustration. Research sources checked 30 December 2026."
+      }
+    ]
+  },
+  {
+    "id": "canon-025",
+    "title": "Design as World-Making",
+    "excerpt": "On the worlds that emerge from our decisions, and the responsibility to care for them across generations.",
+    "date": "December 30, 2026",
+    "readTime": "5 min read",
+    "tags": [
+      "Design Philosophy",
+      "Design Education",
+      "Human Factors"
+    ],
+    "category": "DPI & Governance",
+    "slug": "design-as-world-making",
+    "image": "/blog/design-as-world-making/cover.jpg",
+    "content": [
+      {
+        "id": "dwm-001",
+        "type": "heading",
+        "content": "I. The World Behind the Interface",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dwm-002",
+        "type": "text",
+        "content": "I began to understand the reach of design through professional interfaces, particularly systems in which decisions have consequences beyond the screen. Later, working with the land at Kuteeram brought this understanding into physical reality. A choice about a wall or a tree continues to affect the lives of people long after the drawing is finished."
+      },
+      {
+        "id": "dwm-003",
+        "type": "text",
+        "content": "Design is therefore more than the resolution of an immediate problem. Anne-Marie Willis describes an ontological relationship between people and the things they design: we shape our world, which in turn shapes us [1]. I find this reciprocal relationship useful for thinking about everything from digital infrastructure to domestic spaces."
+      },
+      {
+        "id": "dwm-004",
+        "type": "image",
+        "content": "/blog/design-as-world-making/fig-01.webp",
+        "metadata": {
+          "alt": "Diagram: intent (what we value), then artefact (what we make), then practice (how people adapt), then world (what becomes normal)",
+          "caption": "A conceptual feedback relationship; not a measured causal model."
+        }
+      },
+      {
+        "id": "dwm-005",
+        "type": "text",
+        "content": "A design leader must ask not only what an artefact enables today, but what forms of life its continued existence encourages tomorrow."
+      },
+      {
+        "id": "dwm-006",
+        "type": "text",
+        "content": "*A designed thing continues to design us.*"
+      },
+      {
+        "id": "dwm-007",
+        "type": "heading",
+        "content": "II. The New Everyday",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dwm-008",
+        "type": "text",
+        "content": "In rural Karnataka I have observed digital payments and messaging becoming integral to small businesses, despite inconsistent connectivity. A familiar transaction or conversation can become possible from a previously underserved place. This is an extraordinary expansion of capability."
+      },
+      {
+        "id": "dwm-009",
+        "type": "text",
+        "content": "At the same time, a technology that becomes ordinary can change expectations about availability, communication, work and trust. I worry about the erosion of attention and human relationships, but these are questions for empirical inquiry, not consequences that can simply be attributed to every digital product."
+      },
+      {
+        "id": "dwm-010",
+        "type": "image",
+        "content": "/blog/design-as-world-making/fig-02.webp",
+        "metadata": {
+          "alt": "Two panels: immediate success (a task completed easily) and continuing consequences (patterns of dependency, trust and agency over time)",
+          "caption": "Two distinct levels of evaluation."
+        }
+      },
+      {
+        "id": "dwm-011",
+        "type": "text",
+        "content": "The discussion in [Article 007, At the Scale of a Billion](/blog/at-the-scale-of-a-billion) extends this question to population-scale infrastructure. The designer must regard new capabilities as an invitation to understand the social arrangements around them, not as an excuse to digitise every aspect of life."
+      },
+      {
+        "id": "dwm-012",
+        "type": "text",
+        "content": "*A successful interaction is not necessarily a successful society.*"
+      },
+      {
+        "id": "dwm-013",
+        "type": "heading",
+        "content": "III. The Household as a Design Context",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dwm-014",
+        "type": "text",
+        "content": "My work on furniture, spaces and rural development has made me particularly attentive to the functional reality of families. A dining table can support regular shared meals; the organisation of a courtyard can create opportunities for conversation. Neither guarantees that people will use the space as intended."
+      },
+      {
+        "id": "dwm-015",
+        "type": "image",
+        "content": "/blog/design-as-world-making/fig-03.webp",
+        "metadata": {
+          "alt": "Concentric rings, from the centre outwards: person (dignity and agency), household (shared routines), community (relationships and trust), institution (conditions of flourishing)",
+          "caption": "Nested contexts of design responsibility; households differ in form."
+        }
+      },
+      {
+        "id": "dwm-016",
+        "type": "text",
+        "content": "A design philosophy attentive to families must also honour individual agency, different household forms and the freedom to seek assistance independently. The intention is to support relationships without forcing a particular arrangement on everyone."
+      },
+      {
+        "id": "dwm-017",
+        "type": "text",
+        "content": "In [Article 022, The Object in the Room](/blog/the-object-in-the-room) I consider the domestic object as an intergenerational responsibility. Designing for a household means understanding ordinary routines and the distribution of work, rather than merely producing an attractive representation of domestic life."
+      },
+      {
+        "id": "dwm-018",
+        "type": "text",
+        "content": "*Make room for relationships, not prescriptions.*"
+      },
+      {
+        "id": "dwm-019",
+        "type": "heading",
+        "content": "IV. The Habits We Reward",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dwm-020",
+        "type": "text",
+        "content": "A game, an interface and an educational institution each establish conditions under which certain behaviours become easier or more rewarding. In the Kashi game concept, this has led me to investigate consequences beyond the accumulation of wealth. In an interface, it means questioning whether repeated engagement is always an appropriate measure of success."
+      },
+      {
+        "id": "dwm-021",
+        "type": "text",
+        "content": "*Questions for investigating incentives and behavioural consequences.*\n**Incentive.** What the system rewards\n**Behaviour.** What people may adapt to\n**Trade-off.** What may become harder\n**Evaluation.** What needs evidence"
+      },
+      {
+        "id": "dwm-022",
+        "type": "text",
+        "content": "Rules and incentives can produce unexpected behaviours. This is why even a well-intentioned design should be open to criticism and evaluation by people whose circumstances differ from those of its maker."
+      },
+      {
+        "id": "dwm-023",
+        "type": "text",
+        "content": "Arturo Escobar’s Designs for the Pluriverse offers a way of considering design in relation to diverse forms of living [2]. My own approach begins with the values and practices of the communities I seek to serve."
+      },
+      {
+        "id": "dwm-024",
+        "type": "text",
+        "content": "*Do not let a convenient metric become a moral objective.*"
+      },
+      {
+        "id": "dwm-025",
+        "type": "heading",
+        "content": "V. The Long Consequence",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dwm-026",
+        "type": "text",
+        "content": "Land is particularly persuasive in teaching patience. A garden needs years of care, while the consequences of poor material choices may only become apparent after several seasons. The experience of developing Kuteeram has helped me recognise the limited authority of a drawing and the importance of people who maintain what is built."
+      },
+      {
+        "id": "dwm-027",
+        "type": "text",
+        "content": "Digital services also have long lives. Their maintenance, error recovery, institutional ownership and data practices matter after the initial enthusiasm of launch."
+      },
+      {
+        "id": "dwm-028",
+        "type": "image",
+        "content": "/blog/design-as-world-making/fig-04.webp",
+        "metadata": {
+          "alt": "Diagram: baseline (study conditions), then build (document choices), then observe (review over seasons), then revise (accept accountability)",
+          "caption": "Proposed longitudinal evaluation cycle."
+        }
+      },
+      {
+        "id": "dwm-029",
+        "type": "text",
+        "content": "The approach to land described in [Article 013, The Long Clock of the Land](/blog/the-long-clock-of-the-land) suggests a wider discipline: understand original conditions, document decisions, listen to affected people, study change over time and revisit assumptions. Surviving and remaining useful over generations can itself be a meaningful achievement."
+      },
+      {
+        "id": "dwm-030",
+        "type": "text",
+        "content": "*Care does not end at the moment of delivery.*"
+      },
+      {
+        "id": "dwm-031",
+        "type": "heading",
+        "content": "VI. The Values of a Possible World",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dwm-032",
+        "type": "text",
+        "content": "I want the work of UX8, Kuteeram, Dharmic Futures and Svadharma to express a coherent disposition towards human flourishing. Strong human relationships, meaningful livelihoods, cultural continuity, intellectual independence and ecological responsibility are aspirations rather than claims of achievements already secured."
+      },
+      {
+        "id": "dwm-033",
+        "type": "image",
+        "content": "/blog/design-as-world-making/fig-05.webp",
+        "metadata": {
+          "alt": "Diagram: human flourishing (a proposed direction) leads to people (freedom and dignity), community (care and continuity) and earth (ecological responsibility)",
+          "caption": "A value framework, not a universal prescription."
+        }
+      },
+      {
+        "id": "dwm-034",
+        "type": "text",
+        "content": "These values must be translated into decisions that can be challenged. A system claiming to serve communities should preserve privacy and personal choice; indigenous innovation should remain open to evidence and intellectual exchange. A design that benefits one group must be examined for possible burdens on others."
+      },
+      {
+        "id": "dwm-035",
+        "type": "text",
+        "content": "The measure of a value is not the frequency with which we mention it. It is the care with which we act when fulfilling it becomes inconvenient."
+      },
+      {
+        "id": "dwm-036",
+        "type": "text",
+        "content": "*Values become real through the decisions they constrain.*"
+      },
+      {
+        "id": "dwm-037",
+        "type": "heading",
+        "content": "VII. Studio: The Life of a Decision",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dwm-038",
+        "type": "text",
+        "content": "I would ask students to choose a mundane designed arrangement, such as a neighbourhood shared space or a public-service information counter. With permission, they would observe daytime use, interview willing participants and work with local stakeholders to understand the conditions that produced the arrangement."
+      },
+      {
+        "id": "dwm-039",
+        "type": "text",
+        "content": "Their task would be to map present benefits, exclusions, maintenance and possible longer-term consequences. Alternative concepts would be tested using appropriate prototypes, without treating hypothetical scenarios as observed facts."
+      },
+      {
+        "id": "dwm-040",
+        "type": "image",
+        "content": "/blog/design-as-world-making/fig-06.webp",
+        "metadata": {
+          "alt": "Diagram: observe (real routines), then map (relationships), then propose (alternatives), then review (consequences)",
+          "caption": "Proposed supervised field studio."
+        }
+      },
+      {
+        "id": "dwm-041",
+        "type": "text",
+        "content": "Assessment would consider the quality of observation, the student’s response to conflicting perspectives and the clarity of a future evaluation plan. The exercise would develop the capacity to think beyond the immediate design brief while respecting the limits of professional competence."
+      },
+      {
+        "id": "dwm-042",
+        "type": "text",
+        "content": "*A studio should examine the world a design enters.*"
+      },
+      {
+        "id": "dwm-043",
+        "type": "heading",
+        "content": "VIII. The Responsibility to Keep Caring",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dwm-044",
+        "type": "text",
+        "content": "The world we create through our choices will be inherited by people who did not participate in making them. This is both an opportunity and a responsibility. I do not think any designer can fully anticipate the consequences of their work; the appropriate response is humility and continuous care."
+      },
+      {
+        "id": "dwm-045",
+        "type": "image",
+        "content": "/blog/design-as-world-making/fig-07.webp",
+        "metadata": {
+          "alt": "Concentric rings, from the centre outwards: judgement (understand consequences), action (work responsibly), care (maintain and adapt), inheritance (future generations)",
+          "caption": "An intergenerational ethical framework."
+        }
+      },
+      {
+        "id": "dwm-046",
+        "type": "text",
+        "content": "The thought of creating enduring institutions, landscapes and objects is important to me because it invites an imagination beyond one’s lifetime. Yet endurance alone is not enough: institutions must remain capable of learning."
+      },
+      {
+        "id": "dwm-047",
+        "type": "text",
+        "content": "My ambition for design education is therefore not merely to produce skilled makers but to develop people who recognise the responsibility of their decisions, maintain their independence of judgement and remain attentive to the dignity of others."
+      },
+      {
+        "id": "dwm-048",
+        "type": "text",
+        "content": "*We are accountable for the worlds we help bring into being.*"
+      },
+      {
+        "id": "dwm-049",
+        "type": "heading",
+        "content": "References",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dwm-050",
+        "type": "text",
+        "content": "[1] Anne-Marie Willis. Ontological Designing. Design Philosophy Papers (2006). [tandfonline.com](https://www.tandfonline.com/doi/abs/10.2752/144871306X13966268131514)"
+      },
+      {
+        "id": "dwm-051",
+        "type": "text",
+        "content": "[2] Arturo Escobar. Designs for the Pluriverse. Duke University Press (2018). [dukeupress.edu](https://www.dukeupress.edu/designs-for-the-pluriverse)"
+      },
+      {
+        "id": "dwm-052",
+        "type": "heading",
+        "content": "Research and authorship note",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "dwm-053",
+        "type": "text",
+        "content": "Personal accounts and project interests derive from the author interview. The diagrams, pull quotes and studio briefs are editorially developed conceptual proposals. No project performance or institutional partnership is asserted without evidence. The cover is an AI-generated conceptual illustration. Research sources checked 30 December 2026."
+      }
+    ]
+  },
+  {
     "id": "canon-024",
     "title": "The Transdisciplinary Designer",
     "excerpt": "On the capacity to move responsibly between disciplines, cultivate judgement and connect otherwise fragmented knowledge.",
@@ -304,7 +1660,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "ttd-047",
         "type": "text",
-        "content": "This is the thread connecting my ventures and educational ambitions. I want the designer to become a practitioner capable of learning from reality, contributing with seriousness, and recognising their work as part of a larger civilisational and human inheritance. The world-making consequences of that disposition are considered in Article 025, Design as World-Making."
+        "content": "This is the thread connecting my ventures and educational ambitions. I want the designer to become a practitioner capable of learning from reality, contributing with seriousness, and recognising their work as part of a larger civilisational and human inheritance. The world-making consequences of that disposition are considered in [Article 025, Design as World-Making](/blog/design-as-world-making)."
       },
       {
         "id": "ttd-048",
@@ -345,7 +1701,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "ttd-054",
         "type": "text",
-        "content": "Personal accounts and project interests derive from the author interview. The diagrams, pull quotes and studio briefs are editorially developed conceptual proposals. No project performance or institutional partnership is asserted without evidence. The cover is an AI-generated conceptual illustration. Research sources checked 30 December 2026. Article 025, mentioned in the text, is not yet published on this site."
+        "content": "Personal accounts and project interests derive from the author interview. The diagrams, pull quotes and studio briefs are editorially developed conceptual proposals. No project performance or institutional partnership is asserted without evidence. The cover is an AI-generated conceptual illustration. Research sources checked 30 December 2026."
       }
     ]
   },
@@ -919,7 +2275,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "toir-035",
         "type": "text",
-        "content": "The quality of domestic design lies partly in its capacity to become ordinary. An object that quietly serves meaningful activities over a long period may accomplish more than an object that remains a permanent spectacle. My broader interest in the way designed environments shape behaviour is developed in Article 025, Design as World-Making."
+        "content": "The quality of domestic design lies partly in its capacity to become ordinary. An object that quietly serves meaningful activities over a long period may accomplish more than an object that remains a permanent spectacle. My broader interest in the way designed environments shape behaviour is developed in [Article 025, Design as World-Making](/blog/design-as-world-making)."
       },
       {
         "id": "toir-036",
@@ -1029,7 +2385,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "toir-053",
         "type": "text",
-        "content": "Personal accounts and project interests derive from the author interview. The diagrams, pull quotes and studio briefs are editorially developed conceptual proposals. No project performance or institutional partnership is asserted without evidence. The cover is an AI-generated conceptual illustration. Research sources checked 30 December 2026. Article 025, mentioned in the text, is not yet published on this site."
+        "content": "Personal accounts and project interests derive from the author interview. The diagrams, pull quotes and studio briefs are editorially developed conceptual proposals. No project performance or institutional partnership is asserted without evidence. The cover is an AI-generated conceptual illustration. Research sources checked 30 December 2026."
       }
     ]
   },
