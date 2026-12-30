@@ -57,6 +57,30 @@ export const SERIES: Record<string, { title: string; introduction: string }> = {
 };
 
 export const ESSAYS: Record<string, EssayEntry> = {
+  'the-transdisciplinary-designer': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['philosophy', 'leadership', 'education'],
+    projects: ['svadharma-school-of-design', 'kuteeram', 'predict'],
+  },
+  'play-as-a-teacher': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['philosophy', 'education', 'material'],
+    projects: ['kashi', 'svadharma-school-of-design'],
+  },
+  'the-object-in-the-room': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['material', 'philosophy', 'education'],
+    projects: ['the-vyasa-table', 'srijanalaya'],
+  },
+  'the-home-of-creation': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['material', 'leadership', 'philosophy'],
+    projects: ['srijanalaya', 'kuteeram'],
+  },
   'redesigning-time': {
     conceptualImages: true,
     type: 'Essay',
