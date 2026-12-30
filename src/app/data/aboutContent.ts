@@ -187,7 +187,7 @@ export const CAPABILITIES: { field: 'form' | 'direction' | 'intelligence'; disci
 /** The initiatives by the stage each has reached. */
 export const RESEARCH_STAGES = [
   { stage: 'Ongoing research', projects: ['dharmic-futures'], text: 'Concepts under study. Each must survive a project before it is kept.' },
-  { stage: 'Work in development', projects: ['dharmic-design-pocketbook', 'kuteeram'], text: 'The final edition is being merged, and the first cottage is under construction. Neither has yet been used for teaching.' },
+  { stage: 'Work in development', projects: ['dharmic-design-pocketbook', 'kuteeram'], text: 'The final edition is being finalised, and the first cottage is under construction. Neither has yet been used for teaching.' },
   { stage: 'Proposed education', projects: ['svadharma-school-of-design'], text: 'A programme in formation, without students or accreditation.' },
 ] as const;
 

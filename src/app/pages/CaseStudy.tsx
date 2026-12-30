@@ -281,6 +281,24 @@ export default function CaseStudy() {
     return block !== undefined ? (block.content !== undefined ? block.content : "") : defaultValue;
   };
 
+  // Visitors don't see a section, or its link in the contents, until it has
+  // something in it. Admins see every section, so they can fill it in.
+  const isEmptySection = (sectionId: string) => {
+    if (isAdminView || !sectionsData) return false;
+    const flatField: Record<string, string> = {
+      "context": "context",
+      "product-vision": "research",
+      "user-research": "research",
+      "design-direction": "designSystem",
+      "methods-processes": "prototyping",
+      "analysis-impact": "outcome",
+    };
+    const field = flatField[sectionId];
+    if (field && (editableProject as any)?.[field]?.trim()) return false;
+    const blocks = editableProject?.sectionsData?.find((s: any) => s.id === sectionId)?.content ?? [];
+    return !blocks.some((block: any) => block.content);
+  };
+
   // Dynamic carousel and story images based on project
   const getProjectImages = (projectId: string | undefined) => {
     // First check if there's custom carousel images in sectionsData
@@ -666,6 +684,7 @@ export default function CaseStudy() {
                 </a>
                 <a
                   href="#context"
+                  hidden={isEmptySection("context")}
                   onClick={(e) => handleNavClick(e, "context")}
                   className={`text-center text-[15px] font-bold tabular-nums transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] cursor-pointer ${
                     activeSection === "context"
@@ -677,6 +696,7 @@ export default function CaseStudy() {
                 </a>
                 <a
                   href="#product-vision"
+                  hidden={isEmptySection("product-vision")}
                   onClick={(e) => handleNavClick(e, "product-vision")}
                   className={`text-center text-[15px] font-bold tabular-nums transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] cursor-pointer ${
                     activeSection === "product-vision"
@@ -688,6 +708,7 @@ export default function CaseStudy() {
                 </a>
                 <a
                   href="#user-research"
+                  hidden={isEmptySection("user-research")}
                   onClick={(e) => handleNavClick(e, "user-research")}
                   className={`text-center text-[15px] font-bold tabular-nums transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] cursor-pointer ${
                     activeSection === "user-research"
@@ -699,6 +720,7 @@ export default function CaseStudy() {
                 </a>
                 <a
                   href="#design-direction"
+                  hidden={isEmptySection("design-direction")}
                   onClick={(e) => handleNavClick(e, "design-direction")}
                   className={`text-center text-[15px] font-bold tabular-nums transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] cursor-pointer ${
                     activeSection === "design-direction"
@@ -710,6 +732,7 @@ export default function CaseStudy() {
                 </a>
                 <a
                   href="#methods-processes"
+                  hidden={isEmptySection("methods-processes")}
                   onClick={(e) => handleNavClick(e, "methods-processes")}
                   className={`text-center text-[15px] font-bold tabular-nums transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] cursor-pointer ${
                     activeSection === "methods-processes"
@@ -721,6 +744,7 @@ export default function CaseStudy() {
                 </a>
                 <a
                   href="#design-deliverables"
+                  hidden={isEmptySection("design-deliverables")}
                   onClick={(e) => handleNavClick(e, "design-deliverables")}
                   className={`text-center text-[15px] font-bold tabular-nums transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] cursor-pointer ${
                     activeSection === "design-deliverables"
@@ -732,6 +756,7 @@ export default function CaseStudy() {
                 </a>
                 <a
                   href="#analysis-impact"
+                  hidden={isEmptySection("analysis-impact")}
                   onClick={(e) => handleNavClick(e, "analysis-impact")}
                   className={`text-center text-[15px] font-bold tabular-nums transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] cursor-pointer ${
                     activeSection === "analysis-impact"
@@ -743,6 +768,7 @@ export default function CaseStudy() {
                 </a>
                 <a
                   href="#future-scope"
+                  hidden={isEmptySection("future-scope")}
                   onClick={(e) => handleNavClick(e, "future-scope")}
                   className={`text-center text-[15px] font-bold tabular-nums transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] cursor-pointer ${
                     activeSection === "future-scope"
@@ -754,6 +780,7 @@ export default function CaseStudy() {
                 </a>
                 <a
                   href="#credits"
+                  hidden={isEmptySection("credits")}
                   onClick={(e) => handleNavClick(e, "credits")}
                   className={`text-center text-[15px] font-bold tabular-nums transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] cursor-pointer ${
                     activeSection === "credits"
@@ -814,6 +841,7 @@ export default function CaseStudy() {
                   </a>
                   <a
                     href="#context"
+                    hidden={isEmptySection("context")}
                     onClick={(e) => handleNavClick(e, "context")}
                     className={`group flex items-baseline gap-3.5 py-3.5 pl-5 text-[14.5px] transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] tracking-[-0.012em] border-l-[2.5px] -ml-[1.5px] cursor-pointer ${
                       activeSection === "context"
@@ -830,6 +858,7 @@ export default function CaseStudy() {
                   </a>
                   <a
                     href="#product-vision"
+                    hidden={isEmptySection("product-vision")}
                     onClick={(e) => handleNavClick(e, "product-vision")}
                     className={`group flex items-baseline gap-3.5 py-3.5 pl-5 text-[14.5px] transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] tracking-[-0.012em] border-l-[2.5px] -ml-[1.5px] cursor-pointer ${
                       activeSection === "product-vision"
@@ -846,6 +875,7 @@ export default function CaseStudy() {
                   </a>
                   <a
                     href="#user-research"
+                    hidden={isEmptySection("user-research")}
                     onClick={(e) => handleNavClick(e, "user-research")}
                     className={`group flex items-baseline gap-3.5 py-3.5 pl-5 text-[14.5px] transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] tracking-[-0.012em] border-l-[2.5px] -ml-[1.5px] cursor-pointer ${
                       activeSection === "user-research"
@@ -862,6 +892,7 @@ export default function CaseStudy() {
                   </a>
                   <a
                     href="#design-direction"
+                    hidden={isEmptySection("design-direction")}
                     onClick={(e) => handleNavClick(e, "design-direction")}
                     className={`group flex items-baseline gap-3.5 py-3.5 pl-5 text-[14.5px] transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] tracking-[-0.012em] border-l-[2.5px] -ml-[1.5px] cursor-pointer ${
                       activeSection === "design-direction"
@@ -878,6 +909,7 @@ export default function CaseStudy() {
                   </a>
                   <a
                     href="#methods-processes"
+                    hidden={isEmptySection("methods-processes")}
                     onClick={(e) => handleNavClick(e, "methods-processes")}
                     className={`group flex items-baseline gap-3.5 py-3.5 pl-5 text-[14.5px] transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] tracking-[-0.012em] border-l-[2.5px] -ml-[1.5px] cursor-pointer ${
                       activeSection === "methods-processes"
@@ -894,6 +926,7 @@ export default function CaseStudy() {
                   </a>
                   <a
                     href="#design-deliverables"
+                    hidden={isEmptySection("design-deliverables")}
                     onClick={(e) => handleNavClick(e, "design-deliverables")}
                     className={`group flex items-baseline gap-3.5 py-3.5 pl-5 text-[14.5px] transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] tracking-[-0.012em] border-l-[2.5px] -ml-[1.5px] cursor-pointer ${
                       activeSection === "design-deliverables"
@@ -910,6 +943,7 @@ export default function CaseStudy() {
                   </a>
                   <a
                     href="#analysis-impact"
+                    hidden={isEmptySection("analysis-impact")}
                     onClick={(e) => handleNavClick(e, "analysis-impact")}
                     className={`group flex items-baseline gap-3.5 py-3.5 pl-5 text-[14.5px] transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] tracking-[-0.012em] border-l-[2.5px] -ml-[1.5px] cursor-pointer ${
                       activeSection === "analysis-impact"
@@ -926,6 +960,7 @@ export default function CaseStudy() {
                   </a>
                   <a
                     href="#future-scope"
+                    hidden={isEmptySection("future-scope")}
                     onClick={(e) => handleNavClick(e, "future-scope")}
                     className={`group flex items-baseline gap-3.5 py-3.5 pl-5 text-[14.5px] transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] tracking-[-0.012em] border-l-[2.5px] -ml-[1.5px] cursor-pointer ${
                       activeSection === "future-scope"
@@ -942,6 +977,7 @@ export default function CaseStudy() {
                   </a>
                   <a
                     href="#credits"
+                    hidden={isEmptySection("credits")}
                     onClick={(e) => handleNavClick(e, "credits")}
                     className={`group flex items-baseline gap-3.5 py-3.5 pl-5 text-[14.5px] transition-all duration-250 ease-[cubic-bezier(0.4,0,0.2,1)] tracking-[-0.012em] border-l-[2.5px] -ml-[1.5px] cursor-pointer ${
                       activeSection === "credits"
@@ -966,6 +1002,7 @@ export default function CaseStudy() {
               {/* Context Section */}
               <motion.section
                 id="context"
+                hidden={isEmptySection("context")}
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-120px" }}
@@ -1425,6 +1462,7 @@ export default function CaseStudy() {
               {/* Research Section */}
               <motion.section 
                 id="product-vision"
+                hidden={isEmptySection("product-vision")}
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-120px" }}
@@ -1733,6 +1771,7 @@ export default function CaseStudy() {
               {/* User Research Section */}
               <motion.section 
                 id="user-research"
+                hidden={isEmptySection("user-research")}
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-120px" }}
@@ -1935,6 +1974,7 @@ export default function CaseStudy() {
               {/* Design Direction Section */}
               <motion.section 
                 id="design-direction"
+                hidden={isEmptySection("design-direction")}
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-120px" }}
@@ -2282,6 +2322,7 @@ export default function CaseStudy() {
               {/* Methods & Processes Section */}
               <motion.section
                 id="methods-processes"
+                hidden={isEmptySection("methods-processes")}
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-120px" }}
@@ -2496,6 +2537,7 @@ export default function CaseStudy() {
               {/* Design Deliverables Section */}
               <motion.section
                 id="design-deliverables"
+                hidden={isEmptySection("design-deliverables")}
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-120px" }}
@@ -2698,6 +2740,7 @@ export default function CaseStudy() {
               {/* Analysis & Impact Section */}
               <motion.section
                 id="analysis-impact"
+                hidden={isEmptySection("analysis-impact")}
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-120px" }}
@@ -2906,6 +2949,7 @@ export default function CaseStudy() {
               {/* Future Scope Section */}
               <motion.section
                 id="future-scope"
+                hidden={isEmptySection("future-scope")}
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-120px" }}
@@ -3108,6 +3152,7 @@ export default function CaseStudy() {
               {/* Credits Section */}
               <motion.section
                 id="credits"
+                hidden={isEmptySection("credits")}
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-120px" }}
@@ -3339,9 +3384,6 @@ export default function CaseStudy() {
                     <span className="text-[14px] font-medium text-muted-foreground/80 group-hover:text-foreground tracking-[-0.006em] transition-colors duration-400">
                       Like
                     </span>
-                    <span className="text-[14px] font-bold text-foreground/60 group-hover:text-foreground tabular-nums tracking-[0.01em] transition-colors duration-400 ml-0.5">
-                      156
-                    </span>
                   </motion.button>
 
                   <motion.button
@@ -3364,9 +3406,6 @@ export default function CaseStudy() {
                     />
                     <span className="text-[14px] font-medium text-muted-foreground/80 group-hover:text-foreground tracking-[-0.006em] transition-colors duration-400">
                       Love
-                    </span>
-                    <span className="text-[14px] font-bold text-foreground/60 group-hover:text-foreground tabular-nums tracking-[0.01em] transition-colors duration-400 ml-0.5">
-                      84
                     </span>
                   </motion.button>
 

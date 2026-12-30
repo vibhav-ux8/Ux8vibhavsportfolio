@@ -1529,7 +1529,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "toc-019",
         "type": "text",
-        "content": "One of our important design decisions was to build upon familiar interaction conventions found in widely used digital products, including Google and Microsoft’s productivity tools."
+        "content": "One of our important design decisions was to build upon familiar interaction conventions found in widely used digital products, including Google’s and Microsoft’s productivity tools."
       },
       {
         "id": "toc-020",
@@ -1868,7 +1868,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "toc-078",
         "type": "text",
-        "content": "A proposed studio for advanced design education. Ten weeks of interdisciplinary inquiry into consequential interfaces, human factors and institutional responsibility. This studio could contribute to the developing Svadharma Design Programme. It is a proposal awaiting pedagogical evaluation."
+        "content": "This is a proposed studio for advanced design education: ten weeks of interdisciplinary inquiry into consequential interfaces, human factors and institutional responsibility. This studio could contribute to the developing Svadharma Design Programme. It is a proposal awaiting pedagogical evaluation."
       },
       {
         "id": "toc-079",
@@ -1921,12 +1921,12 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "toc-088",
         "type": "text",
-        "content": "[7] Ministry of Home Affairs, Government of India. Dial 112 Emergency Response Support System (ERSS). [mha.gov.in](https://www.mha.gov.in/index.php/scheme/dial-112-emergency-response-support-system-erss)"
+        "content": "[7] Ministry of Home Affairs, Government of India. Dial 112 Emergency Response Support System (ERSS). [mha.gov.in](https://www.mha.gov.in/emergency-response-support-system-erss)"
       },
       {
         "id": "toc-089",
         "type": "text",
-        "content": "[8] Federal Communications Commission (2018). Hawaii Emergency Management Agency January 13, 2018 False Alert: Report and Recommendations. April. [docs.fcc.gov](https://docs.fcc.gov/public/attachments/DOC-350119A1.pdf)"
+        "content": "[8] Federal Communications Commission (April 2018). Hawaii Emergency Management Agency January 13, 2018 False Alert: Report and Recommendations. [docs.fcc.gov](https://docs.fcc.gov/public/attachments/DOC-350119A1.pdf)"
       },
       {
         "id": "toc-090",
@@ -1944,7 +1944,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "toc-092",
         "type": "text",
-        "content": "Author’s note: professional experiences are first-person reflections. Observed outcomes were informal; the proposed frameworks and studio have not been formally validated. Cover imagery is conceptual; diagrams are explanatory. The cover is a conceptual illustration, AI-generated; not an actual facility."
+        "content": "Author’s note: professional experiences are first-person reflections. Observed outcomes were informal; the proposed frameworks and studio have not been formally validated. Diagrams are explanatory. The cover is a conceptual illustration, AI-generated; not an actual facility."
       }
     ]
   },
@@ -2327,7 +2327,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "tuc-063",
         "type": "text",
-        "content": "I propose these five duties as a way of examining public-service design. They are a contemporary synthesis of my professional and personal reflections, not a validated instrument. Their purpose is to move beyond nominal inclusion toward an enquiry into the conditions through which people can genuinely benefit."
+        "content": "I propose these five duties as a way of examining public-service design. They are a contemporary synthesis of my professional and personal reflections, not a validated instrument. Their purpose is to move beyond nominal inclusion towards an enquiry into the conditions through which people can genuinely benefit."
       },
       {
         "id": "tuc-064",
@@ -2478,7 +2478,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "tuc-089",
         "type": "text",
-        "content": "In these two studios, the design object is a public service and the student’s ethical formation is as important as the prototype. When we take the experience of the underserved citizen seriously, we begin to see design as a responsibility toward the conditions of human life. We can only fulfil that responsibility through the patient work of learning, listening and returning to the people for whom we design."
+        "content": "In these two studios, the design object is a public service and the student’s ethical formation is as important as the prototype. When we take the experience of the underserved citizen seriously, we begin to see design as a responsibility towards the conditions of human life. We can only fulfil that responsibility through the patient work of learning, listening and returning to the people for whom we design."
       },
       {
         "id": "tuc-090",
@@ -2737,7 +2737,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "dog-029",
         "type": "text",
-        "content": "**01 Satyam — truth.** Is the information accurate, traceable and comprehensible? What might it conceal or misrepresent?\n**02 Śivam — welfare.** Who benefits, who bears the cost, and how does the design serve human and ecological well-being?\n**03 Sundaram — beauty.** Does form express the purpose with coherence, care and culturally intelligible richness?"
+        "content": "**01 Satyam — truth.** Is the information accurate, traceable and comprehensible? What might it conceal or misrepresent?\n**02 Śivam — welfare.** Who benefits, who bears the cost, and how does the design serve human and ecological wellbeing?\n**03 Sundaram — beauty.** Does form express the purpose with coherence, care and culturally intelligible richness?"
       },
       {
         "id": "dog-030",
@@ -3031,12 +3031,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "dog-077",
         "type": "text",
-        "content": "The question is not simply what one is capable of designing, but what one is responsible for doing with that capability. This is part of what the proposed"
-      },
-      {
-        "id": "dog-078",
-        "type": "text",
-        "content": "Svadharma Design Programme seeks to explore."
+        "content": "The question is not simply what one is capable of designing, but what one is responsible for doing with that capability. This is part of what the proposed Svadharma Design Programme seeks to explore."
       },
       {
         "id": "dog-079",
@@ -3451,7 +3446,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "dog-146",
         "type": "text",
-        "content": "**01 Satyam, śivam, sundaram.** Preserve the meaning of the decision, support the citizen's dignity and make the summary clear and well composed.\n**02 Ṛta.** Fit the summary into the existing court, translation and legal-aid workflow; make the authoritative source identifiable.\n**03 Rasa.** Communicate calmly and without false reassurance; do not exploit fear, distress or uncertainty.\n**04 Adhikāra-bheda.** Provide language and literacy-sensitive formats, accessible reading and appropriate human assistance without unequal rights.\n**05 Lokasaṅgraha.** Strengthen trust, equitable access and institutional accountability, not merely faster completion."
+        "content": "**01 Satyam, śivam, sundaram.** Preserve the meaning of the decision, support the citizen's dignity and make the summary clear and well composed.\n**02 Ṛta.** Fit the summary into the existing court, translation and legal-aid workflow; make the authoritative source identifiable.\n**03 Rasa.** Communicate calmly and without false reassurance; do not exploit fear, distress or uncertainty.\n**04 Adhikāra-bheda.** Provide language- and literacy-sensitive formats, accessible reading and appropriate human assistance without unequal rights.\n**05 Lokasaṅgraha.** Strengthen trust, equitable access and institutional accountability, not merely faster completion."
       },
       {
         "id": "dog-147",
@@ -4256,7 +4251,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "tft-107",
         "type": "text",
-        "content": "**Learning evidence.** Context map, evidence log, annotated prototypes, testing protocol, critique record and revised design.\n**What may be demonstrated.** Accuracy and usability of simulated handover tasks, accessibility and staff feedback within the test conditions.\n**What may not be claimed.** Reduced morbidity, mortality, faster actual treatment or improved referral outcomes without separately authorised real-world evaluation."
+        "content": "**Learning evidence.** Context map, evidence log, annotated prototypes, testing protocol, critique record and revised design.\n**What may be demonstrated.** Accuracy and usability of simulated handover tasks, accessibility and staff feedback within the test conditions.\n**What may not be claimed.** Reduced morbidity or mortality, faster treatment, or improved referral outcomes without separately authorised real-world evaluation."
       },
       {
         "id": "tft-108",
@@ -4717,7 +4712,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "tdrm-061",
         "type": "text",
-        "content": "The danger in celebrating constraint is that it can become an excuse to accept institutional failures. The danger in ignoring it is that the designer produces an immaculate artefact that dies at implementation. The craft lies between them: preserve the legitimate requirement, question the unnecessary burden, and work toward a practicable improvement."
+        "content": "The danger in celebrating constraint is that it can become an excuse to accept institutional failures. The danger in ignoring it is that the designer produces an immaculate artefact that dies at implementation. The craft lies between them: preserve the legitimate requirement, question the unnecessary burden, and work towards a practicable improvement."
       },
       {
         "id": "tdrm-062",
@@ -5081,7 +5076,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "tdrm-120",
         "type": "text",
-        "content": "India offers a different example. Barefoot College in Tilonia documented residential training in solar engineering for rural women with varying levels of literacy. [16] It challenges the assumption that formal credentials alone determine who can develop technical capability. The comparison is not that solar engineering and consequential design are identical. It is that sustained practical learning, in conditions meaningful to the learner, can develop competence that conventional selection mechanisms may overlook."
+        "content": "India offers a different example. Barefoot College in Tilonia has offered residential training in solar engineering to rural women with varying levels of literacy. [16] It challenges the assumption that formal credentials alone determine who can develop technical capability. The comparison is not that solar engineering and consequential design are identical. It is that sustained practical learning, in conditions meaningful to the learner, can develop competence that conventional selection mechanisms may overlook."
       },
       {
         "id": "tdrm-121",
@@ -5289,7 +5284,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "tdrm-155",
         "type": "text",
-        "content": "**Week 1.** Map existing official guidance, service channels and actors.\n**Week 2.** Study varied user contexts through authorised research or consented simulation.\n**Weeks 3–4.** Develop service blueprint and intervention prototypes; identify safeguards.\n**Week 5.** Test comprehension, safe exit and verification with consented participants.\n**Week 6.** Present revised design, implementation dependencies and limits of evidence."
+        "content": "**Week 1.** Map existing official guidance, service channels and actors.\n**Week 2.** Study varied user contexts through authorised research or simulation with consenting participants.\n**Weeks 3–4.** Develop service blueprint and intervention prototypes; identify safeguards.\n**Week 5.** Test comprehension, safe exit and verification with consenting participants.\n**Week 6.** Present revised design, implementation dependencies and limits of evidence."
       },
       {
         "id": "tdrm-156",
@@ -5315,7 +5310,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "tdrm-159",
         "type": "text",
-        "content": "Apply Chapter VI’s six assessment dimensions alongside the four fluencies."
+        "content": "Apply Section VI’s six assessment dimensions alongside the four fluencies."
       },
       {
         "id": "tdrm-160",
@@ -5369,7 +5364,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "tdrm-168",
         "type": "text",
-        "content": "[4] Ministry of Electronics and Information Technology, India. UX4G: Skill upgradation. [ux4g.gov.in](https://www.ux4g.gov.in/aboutus/skill-upgradation.php)"
+        "content": "[4] Ministry of Electronics and Information Technology, India. UX4G: Workshops. [ux4g.gov.in](https://www.ux4g.gov.in/community/events/workshops)"
       },
       {
         "id": "tdrm-169",
@@ -5414,12 +5409,12 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "tdrm-177",
         "type": "text",
-        "content": "[13] United States Digital Service. Mission and history. [usds.gov](https://www.usds.gov/mission)"
+        "content": "[13] The White House (11 August 2014). Fact sheet: Improving and Simplifying Digital Services. [obamawhitehouse.archives.gov](https://obamawhitehouse.archives.gov/the-press-office/2014/08/11/fact-sheet-improving-and-simplifying-digital-services)"
       },
       {
         "id": "tdrm-178",
         "type": "text",
-        "content": "[14] U.S. General Services Administration (19 March 2024). At 10 years, GSA’s tech consulting team 18F celebrates. [gsa.gov](https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/news-releases/at-10-years-gsas-tech-consulting-team-18f-cele-03192024)"
+        "content": "[14] U.S. General Services Administration (19 March 2024). At 10 years, GSA’s tech consulting team 18F celebrates. [gsa.gov](https://www.gsa.gov/about-gsa/newsroom/news-releases/at-10-years-gsas-tech-consulting-team-18f-cele-03192024)"
       },
       {
         "id": "tdrm-179",
@@ -5429,7 +5424,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "tdrm-180",
         "type": "text",
-        "content": "[16] Barefoot College. Annual Report 2008–09. [barefootcollege.org](https://barefootcollege.org/wp-content/uploads/2017/04/2009-annual-report.pdf)"
+        "content": "[16] WIPO Magazine (3 June 2009). Barefoot College, Teaching Grandmothers to be Solar Engineers. [wipo.int](https://www.wipo.int/en/web/wipo-magazine/articles/barefoot-college-teaching-grandmothers-to-be-solar-engineers-36804)"
       },
       {
         "id": "tdrm-181",
@@ -5688,7 +5683,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "tuwcl2-036",
         "type": "text",
-        "content": "In the Bhagavad Gītā, Lokasaṅgraha appears in the discussion of action and responsibility in chapter three. Krishna speaks to Arjuna of acting with regard for the maintenance and welfare of the wider world, rather than personal attainment alone. [18] Those who possess the capacity to act carry a responsibility that extends beyond themselves."
+        "content": "In the Bhagavad Gītā, lokasaṅgraha appears in the discussion of action and responsibility in chapter three. Krishna speaks to Arjuna of acting with regard for the maintenance and welfare of the wider world, rather than personal attainment alone. [18] Those who possess the capacity to act carry a responsibility that extends beyond themselves."
       },
       {
         "id": "tuwcl2-037",
@@ -6904,7 +6899,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "tuwcl-081",
         "type": "text",
-        "content": "Which decisions are supported by direct evidence? Which are grounded in human-factors research? Which depend upon expert testimony? Which remain hypotheses? This is a question of प्रमाण (*pramāṇa*), the grounds of valid knowledge. [28] A design decision must carry an account of its evidentiary basis and the validation it still requires."
+        "content": "Which decisions are supported by direct evidence? Which are grounded in human-factors research? Which depend upon expert testimony? Which remain hypotheses? This is a question of प्रमाण (*pramāṇa*), the grounds of valid knowledge. [15] A design decision must carry an account of its evidentiary basis and the validation it still requires."
       },
       {
         "id": "tuwcl-082",
@@ -7030,7 +7025,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "tuwcl-100",
         "type": "text",
-        "content": "The Therac-25 radiation-therapy accidents of the 1980s exposed interacting failures in software, safety assurance, feedback and organisational response. [5] Operators were placed in circumstances where information available to them did not adequately communicate the danger to patients. The person operating the machine was a bound user. So was the person lying beneath it."
+        "content": "The Therac-25 radiation-therapy accidents of the 1980s exposed interacting failures in software, safety assurance, feedback and organisational response. [5] Operators were placed in circumstances where the information available to them did not adequately communicate the danger to patients. The person operating the machine was a bound user. So was the person lying beneath it."
       },
       {
         "id": "tuwcl-101",
@@ -7090,7 +7085,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "tuwcl-110",
         "type": "text",
-        "content": "A nation may possess sophisticated technology and still struggle to translate that sophistication into dependable capability. Between what a machine can technically do and what an institution can accomplish stands an architecture of human understanding, judgement and coordination. In the age of artificial intelligence, this calls for विवेक (*viveka*), discernment: distinguishing a generated recommendation from sound judgement, and what can be automated from what ought to be. [28]"
+        "content": "A nation may possess sophisticated technology and still struggle to translate that sophistication into dependable capability. Between what a machine can technically do and what an institution can accomplish stands an architecture of human understanding, judgement and coordination. In the age of artificial intelligence, this calls for विवेक (*viveka*), discernment: distinguishing a generated recommendation from sound judgement, and what can be automated from what ought to be. [15]"
       },
       {
         "id": "tuwcl-111",
@@ -7288,7 +7283,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "tuwcl-142",
         "type": "text",
-        "content": "These are not peripheral considerations. They are part of the specification. The same holds inside the state: equipment, training, staffing and institutional relationships influence what a system can reasonably demand of its operators. India must combine international scientific knowledge with contextual understanding that sustained engagement with its own people and institutions can produce."
+        "content": "These are not peripheral considerations. They are part of the specification. The same holds inside the state: equipment, training, staffing and institutional relationships influence what a system can reasonably demand of its operators. India must combine international scientific knowledge with the contextual understanding that sustained engagement with its own people and institutions can produce."
       },
       {
         "id": "tuwcl-143",
@@ -7351,7 +7346,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "tuwcl-152",
         "type": "text",
-        "content": "*Bracketed citations retain their numbering in the complete essay. Web sources checked 18 and 19 December 2026.*"
+        "content": "*Web sources checked 18 and 19 December 2026.*"
       },
       {
         "id": "tuwcl-153",
@@ -7426,7 +7421,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "tuwcl-167",
         "type": "text",
-        "content": "[28] Monier-Williams, M. (1899). *A Sanskrit–English Dictionary*. Digital edition hosted by the University of Hyderabad. Dictionary entries: [pramāṇa](https://sanskrit.uohyd.ac.in/SKT/MW/169.html) · [viveka](https://sanskrit.uohyd.ac.in/SKT/MW/242.html) · [yukti](https://sanskrit.uohyd.ac.in/SKT/MW/212.html) · [karuṇā](https://sanskrit.uohyd.ac.in/SKT/MW/58.html)"
+        "content": "[15] Monier-Williams, M. (1899). *A Sanskrit–English Dictionary*. Digital edition hosted by the University of Hyderabad. Dictionary entries: [pramāṇa](https://sanskrit.uohyd.ac.in/SKT/MW/169.html) · [viveka](https://sanskrit.uohyd.ac.in/SKT/MW/242.html) · [yukti](https://sanskrit.uohyd.ac.in/SKT/MW/212.html) · [karuṇā](https://sanskrit.uohyd.ac.in/SKT/MW/58.html)"
       }
     ]
   }

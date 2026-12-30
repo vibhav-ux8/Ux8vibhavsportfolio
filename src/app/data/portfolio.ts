@@ -111,7 +111,7 @@ export const DISCIPLINE_GROUPS = {
   specialisation: {
     label: 'I specialise in',
     description:
-      'Translating complex, high-stakes systems into intuitive, secure, and trust-centered user experiences built for global scalability.',
+      'Translating complex, high-stakes systems into intuitive, secure, and trust-centred user experiences built for global scalability.',
   },
 } as const;
 
@@ -156,7 +156,7 @@ export const PROJECTS: PortfolioEntry[] = [
   {
     id: 'predict',
     title: 'Predict',
-    description: 'Comprehensive Investigation and Analysis platform for Law Enforcement Agencies',
+    description: 'Comprehensive Investigation and Analysis Platform for Law Enforcement Agencies',
     year: '2024-2026',
     domain: 'technology',
     disciplines: [
@@ -192,7 +192,7 @@ export const PROJECTS: PortfolioEntry[] = [
   {
     id: 'kavach',
     title: 'Kavach',
-    description: 'Defense Grade Intelligence for Mission Critical Security',
+    description: 'Defence-Grade Intelligence for Mission-Critical Security',
     year: '2026',
     domain: 'technology',
     disciplines: ['ui-ux', 'product-design', 'ai-product-design', 'decision-platforms'],
@@ -204,7 +204,7 @@ export const PROJECTS: PortfolioEntry[] = [
   {
     id: 'manav',
     title: 'Manav',
-    description: 'AI Powered Human Resource Management System for Safer Workplaces',
+    description: 'AI-Powered Human Resource Management System for Safer Workplaces',
     year: '2026',
     domain: 'technology',
     disciplines: ['ui-ux', 'product-design', 'ai-product-design', 'decision-platforms'],
@@ -218,8 +218,8 @@ export const PROJECTS: PortfolioEntry[] = [
   {
     id: 'aranya',
     title: 'Aranya',
-    description: 'Designing Real Time Monitoring Systems for Human - Wildlife Co-existance',
-    year: '2024-26',
+    description: 'Designing Real-Time Monitoring Systems for Human–Wildlife Coexistence',
+    year: '2024-2026',
     domain: 'society',
     disciplines: ['ui-ux', 'product-design', 'decision-platforms'],
     featured: true,
@@ -249,7 +249,7 @@ export const PROJECTS: PortfolioEntry[] = [
   {
     id: 'krishak',
     title: 'Krishak',
-    description: 'Shaping India’s Agriculture Through intelligent Insights',
+    description: 'Shaping India’s Agriculture Through Intelligent Insights',
     year: '2025-2026',
     domain: 'society',
     disciplines: ['ui-ux', 'product-design', 'ai-product-design', 'human-ai-interaction', 'decision-platforms'],
@@ -433,7 +433,7 @@ export const PROJECTS: PortfolioEntry[] = [
     year: '2026',
     domain: 'philosophy',
     disciplines: ['visual-design'],
-    status: 'Final edition being merged',
+    status: 'Final edition being finalised',
     kind: 'Book, typography and pedagogy',
     inquiry: 'Design books explain. Few accompany.',
     image: 'dharmic-design-pocketbook',

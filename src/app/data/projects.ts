@@ -37,7 +37,7 @@ export const projects: Project[] = [
   {
     id: "ai-assisted-decision-platform",
     title: "Predict",
-    description: "Comprehensive Investigation and Analysis platform for Law Enforcement Agencies",
+    description: "Comprehensive Investigation and Analysis Platform for Law Enforcement Agencies",
     tags: ["Law enforcement", "Investigative tools", "Case study", "Digital forensics"],
     category: "LEA & Defence",
     sector: "UI-UX Design",
