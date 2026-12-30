@@ -57,6 +57,12 @@ export const SERIES: Record<string, { title: string; introduction: string }> = {
 };
 
 export const ESSAYS: Record<string, EssayEntry> = {
+  'rasa-the-design-of-evoked-experience': {
+    conceptualImages: true,
+    type: 'Essay',
+    themes: ['philosophy', 'material', 'education'],
+    projects: ['kuteeram', 'dharmic-futures', 'kashi'],
+  },
   'at-the-scale-of-a-billion': {
     conceptualImages: true,
     type: 'Essay',
