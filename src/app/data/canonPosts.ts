@@ -5,6 +5,2117 @@ import type { BlogPost } from './blog';
 
 export const canonPosts: BlogPost[] = [
   {
+    "id": "canon-020",
+    "title": "Redesigning Time",
+    "excerpt": "On Parv Darshini, the pañcāṅga and making the intelligence of Indian time-reckoning accessible without flattening its structure.",
+    "date": "December 30, 2026",
+    "readTime": "7 min read",
+    "tags": [
+      "Indian Knowledge Systems",
+      "Design Philosophy",
+      "Design Education"
+    ],
+    "category": "DPI & Governance",
+    "slug": "redesigning-time",
+    "image": "/blog/redesigning-time/cover.jpg",
+    "content": [
+      {
+        "id": "rdt-001",
+        "type": "heading",
+        "content": "I. An Interface We Live With",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rdt-002",
+        "type": "text",
+        "content": "Parv Darshini is an effort to make a contemporary pañcāṅga more accessible while preserving the cultural and astronomical knowledge that gives it meaning. I am interested in a calendar as a household artefact, a sophisticated information system and a recurring encounter with cultural life."
+      },
+      {
+        "id": "rdt-003",
+        "type": "text",
+        "content": "A calendar is an unusually consequential form of information design because it is consulted repeatedly, often across years and generations. It helps organise activities, remembrance, ritual, seasons and relationships with other people. Its organisation of time is not merely a matter of visual arrangement; it reflects choices about which events and relationships should be made visible."
+      },
+      {
+        "id": "rdt-004",
+        "type": "image",
+        "content": "/blog/redesigning-time/fig-01.webp",
+        "metadata": {
+          "alt": "Diagram: astronomy (calculated relationships), then culture (practices and festivals), then design (a readable system), then life (daily and seasonal use)",
+          "caption": "Conceptual relationship of information, culture and the household."
+        }
+      },
+      {
+        "id": "rdt-005",
+        "type": "text",
+        "content": "The design challenge is to retain the richness of a traditional system while making it legible to people with different levels of familiarity. My intention is not to replace established almanacs or claim authority over regional calculations. It is to explore the relationship between contemporary design practice and an information tradition developed over a very long period. This is a particular application of the differentiated learning principle in [Article 009, Adhikāra-Bheda: Inclusion, Done Honestly](/blog/adhikara-bheda-inclusion-done-honestly)."
+      },
+      {
+        "id": "rdt-006",
+        "type": "text",
+        "content": "*A calendar is an interface through which we encounter time.*"
+      },
+      {
+        "id": "rdt-007",
+        "type": "heading",
+        "content": "II. Time Has Several Dimensions",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rdt-008",
+        "type": "text",
+        "content": "The Gregorian calendar is valuable for civil coordination across institutions and regions. Indian calendars serve additional purposes through a variety of lunisolar and solar systems, regional conventions and calendrical practices. I do not regard these as mutually exclusive: a person may use a civil date to coordinate work and a traditional almanac to participate in other aspects of life."
+      },
+      {
+        "id": "rdt-009",
+        "type": "image",
+        "content": "/blog/redesigning-time/fig-02.webp",
+        "metadata": {
+          "alt": "Two panels: civil time, a straight line with regular marks (sequential dates and coordination), and cyclical time, a ring of points (recurrence, phases and seasons)",
+          "caption": "Conceptual illustration of two coexisting perspectives, not a calendar calculation."
+        }
+      },
+      {
+        "id": "rdt-010",
+        "type": "text",
+        "content": "Cyclical time is particularly meaningful to me: festivals recur, agricultural activities respond to seasons, families mark events across generations, and the experience of a year is shaped by rhythms rather than merely a sequence of deadlines. This is not a claim that one civilisation understands only linear time and another only cyclical time. Both dimensions can coexist within experience and within mathematical systems of reckoning."
+      },
+      {
+        "id": "rdt-011",
+        "type": "text",
+        "content": "A designer can make these relationships visible without reducing one to the other. At Kuteeram, the jowar field, vegetable garden and the changing conditions of the land have made the meaning of seasonal rhythms concrete. The related ecological argument is developed in [Article 013, The Long Clock of the Land](/blog/the-long-clock-of-the-land)."
+      },
+      {
+        "id": "rdt-012",
+        "type": "text",
+        "content": "*Different dimensions of time can remain visible together.*"
+      },
+      {
+        "id": "rdt-013",
+        "type": "heading",
+        "content": "III. The Five Limbs",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rdt-014",
+        "type": "text",
+        "content": "The name pañcāṅga refers to five limbs: vāra, tithi, nakṣatra, yoga and karaṇa. A conventional astronomical description relates the weekday to the seven-day cycle; the tithi to successive 12-degree increments of the Moon’s angular separation from the Sun; the karaṇa to half a tithi; the nakṣatra to segments of the Moon’s sidereal longitude; and yoga to segments of the combined solar and lunar longitudes [1–2]."
+      },
+      {
+        "id": "rdt-015",
+        "type": "image",
+        "content": "/blog/redesigning-time/fig-03.webp",
+        "metadata": {
+          "alt": "Pañcāṅga at the centre of five numbered circles: 1 vāra (weekday), 2 tithi (Sun–Moon separation), 3 nakṣatra (lunar sidereal segment), 4 yoga (combined longitudes), 5 karaṇa (half a tithi)",
+          "caption": "Five conventional components of a pañcāṅga [1–2]; diagram does not show calculated values."
+        }
+      },
+      {
+        "id": "rdt-016",
+        "type": "text",
+        "content": "These are related but not interchangeable measurements. A tithi does not simply correspond to a civil date of fixed duration. The timing of a transition, location-dependent sunrise and regional rules may affect the way the calendar is used. The graphic above is therefore conceptual: it does not calculate an actual day or provide instructions for determining an observance."
+      },
+      {
+        "id": "rdt-017",
+        "type": "text",
+        "content": "What impresses me as a designer is that these different layers can be present in a portable form consulted in everyday life. The richness lies in their relationships. A contemporary design should investigate how to make those relationships legible rather than assuming it has to take them away."
+      },
+      {
+        "id": "rdt-018",
+        "type": "text",
+        "content": "*The density is part of the intelligence.*"
+      },
+      {
+        "id": "rdt-019",
+        "type": "heading",
+        "content": "IV. Redesigning Without Flattening",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rdt-020",
+        "type": "text",
+        "content": "One of the most difficult tasks in Parv Darshini is establishing information hierarchy. A person who wants to understand the date and a festival should be able to do so without first mastering every astronomical term. Another person who depends on the traditional details should be able to find them without having them removed by a modernisation exercise."
+      },
+      {
+        "id": "rdt-021",
+        "type": "image",
+        "content": "/blog/redesigning-time/fig-04.webp",
+        "metadata": {
+          "alt": "An illustrative date cell showing a large 24, then tithi / nakṣatra, festival / observance, and timing and source, beside a list of its layers: civil date, traditional layer, event, detail",
+          "caption": "Illustrative layout hierarchy using a dummy date, with no festival or astronomical calculation."
+        }
+      },
+      {
+        "id": "rdt-022",
+        "type": "text",
+        "content": "I have explored colour-coded information layers, date grids, festival representation and refined typography. The design should make repeated structures visible and distinguish different categories of information through more than colour alone. Legibility across age groups, scripts and different levels of traditional knowledge needs deliberate evaluation. These are design directions; I am not claiming that every detail of the proposed system has been independently validated."
+      },
+      {
+        "id": "rdt-023",
+        "type": "text",
+        "content": "Edward Tufte’s work on information display argues that the arrangement of data, rather than its mere quantity, is essential to the comprehension of complexity [3]. The pañcāṅga is an instructive challenge to the tendency to equate simplicity with removing content. It requires a hierarchy that helps people enter the information at different levels."
+      },
+      {
+        "id": "rdt-024",
+        "type": "text",
+        "content": "*Simplify access to the structure, not the structure itself.*"
+      },
+      {
+        "id": "rdt-025",
+        "type": "heading",
+        "content": "V. A Calendar of Many Regions",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rdt-026",
+        "type": "text",
+        "content": "India’s calendrical practices differ across regions and traditions. A national standard for civic purposes and a locally meaningful almanac need not perform the same role. In 1952 the Government of India appointed a Calendar Reform Committee led by Meghnad Saha. The committee recommended a unified national calendar and modern astronomical computation; the India Meteorological Department’s Positional Astronomy Centre subsequently undertook this work [4]."
+      },
+      {
+        "id": "rdt-027",
+        "type": "text",
+        "content": "The Centre’s Rashtriya Panchang has been published since 1957–58 and is issued in numerous Indian languages, with calculated astronomical and calendrical information [1]. It is a valuable reference for examining the intersection of scientific computation and the diversity of calendrical practice."
+      },
+      {
+        "id": "rdt-028",
+        "type": "image",
+        "content": "/blog/redesigning-time/fig-05.webp",
+        "metadata": {
+          "alt": "Diagram: reference data (verified astronomical source), then convention (define locality and rules), then editorial review (check meanings and dates), then edition (identify audience and provenance)",
+          "caption": "Proposed production verification; not a computational algorithm."
+        }
+      },
+      {
+        "id": "rdt-029",
+        "type": "text",
+        "content": "For Parv Darshini, the implications are practical. The source, calculation conventions, edition, region and intended audience should be identifiable. If there is a difference between an astronomical event and a regionally determined observance, the publication should explain the distinction rather than silently collapse them. The design must be reviewed with appropriate astronomical and traditional expertise before publication."
+      },
+      {
+        "id": "rdt-030",
+        "type": "text",
+        "content": "*Standardisation should make conventions explicit, not erase diversity.*"
+      },
+      {
+        "id": "rdt-031",
+        "type": "heading",
+        "content": "VI. Sacred Geography and the Year",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rdt-032",
+        "type": "text",
+        "content": "The cultural character of Parv Darshini includes the possibility of connecting the calendar to sacred geography. My illustrated series draws upon places across the Indian subcontinent. The images invite a person to recognise the particularity of architecture, landscape and the traditions associated with a place rather than to treat sacred sites as interchangeable illustrations."
+      },
+      {
+        "id": "rdt-033",
+        "type": "image",
+        "content": "/blog/redesigning-time/fig-06.webp",
+        "metadata": {
+          "alt": "A circular diagram with a central point, inner circle, spokes and outer ring, beside a list: place (distinct sacred geography), time (rhythms and seasonal context), image (a considered interpretation), context (sources and further learning)",
+          "caption": "Conceptual relationship of sacred geography and calendar design."
+        }
+      },
+      {
+        "id": "rdt-034",
+        "type": "text",
+        "content": "The visual experience of a calendar can make the cultural rhythms of a year present within a household. Festivals, anniversaries, seasonal transitions and family practices become opportunities to reflect on relationships across time. Their meanings differ across communities, and I do not want the aesthetic language of a publication to obscure this plurality."
+      },
+      {
+        "id": "rdt-035",
+        "type": "text",
+        "content": "The sacred-site illustrations are original creative interpretations, not substitutes for documentary references or authoritative accounts of ritual. For me the project combines the work of information design with the aspiration to create an enduring visual artefact. The principles governing culturally situated imagery are developed further in [Article 018, Indic Aesthetics in the Feed](/blog/indic-aesthetics-in-the-feed)."
+      },
+      {
+        "id": "rdt-036",
+        "type": "text",
+        "content": "*The year can become an encounter with cultural continuity.*"
+      },
+      {
+        "id": "rdt-037",
+        "type": "heading",
+        "content": "VII. Studio: The Living Almanac",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rdt-038",
+        "type": "text",
+        "content": "A Svadharma studio could ask students to study how different households, practitioners and institutions use calendars. They would examine real artefacts, conduct appropriately consented interviews across age groups and languages, and identify needs that may not be obvious from a designer’s assumptions."
+      },
+      {
+        "id": "rdt-039",
+        "type": "text",
+        "content": "Students would then prototype a bounded component of a contemporary almanac: a printed spread, a digital exploration of a cycle, or an explanation of traditional terms. Any actual dates and timings would require verification against authoritative astronomical data and the relevant regional convention. A prototype using synthetic examples must be clearly labelled."
+      },
+      {
+        "id": "rdt-040",
+        "type": "image",
+        "content": "/blog/redesigning-time/fig-07.webp",
+        "metadata": {
+          "alt": "Diagram: study (compare artefacts and practices), then model (understand information relationships), then design (prototype readable layers), then review (verify with users and experts)",
+          "caption": "Proposed educational studio; no calculated calendar information."
+        }
+      },
+      {
+        "id": "rdt-041",
+        "type": "text",
+        "content": "The assessment would combine comprehension, preservation of meaningful detail, clarity of data provenance, accessibility and the capacity to explain the relationships represented. Students should be able to defend their choices to people with different kinds of knowledge. Such a studio would bring information design, culture, astronomy, typography and responsible editorial practice into a genuinely interdisciplinary encounter."
+      },
+      {
+        "id": "rdt-042",
+        "type": "text",
+        "content": "*The challenge is the relationship between accuracy and experience.*"
+      },
+      {
+        "id": "rdt-043",
+        "type": "heading",
+        "content": "VIII. A Different Experience of Time",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rdt-044",
+        "type": "text",
+        "content": "I see a future for Parv Darshini in thoughtfully designed printed editions, interactive digital forms, regional editions, astronomical visualisations, educational material and collaboration with traditional experts. The printed object can have a particularly meaningful place in a household, while a digital form may reveal relationships and provide optional layers of explanation."
+      },
+      {
+        "id": "rdt-045",
+        "type": "image",
+        "content": "/blog/redesigning-time/fig-08.webp",
+        "metadata": {
+          "alt": "Concentric rings, from the centre outwards: day (everyday coordination), season (nature and work), year (festivals and memory), generations (continuity and change)",
+          "caption": "Conceptual time horizons; not an astronomical diagram."
+        }
+      },
+      {
+        "id": "rdt-046",
+        "type": "text",
+        "content": "Neither format is intrinsically superior. The design should be guided by the needs and preferences of the people who will use it and by a commitment to maintain the quality of the underlying information. A digital product that simplifies everything to notifications may lose important relationships; a printed publication that becomes too difficult to read may exclude people who wish to learn."
+      },
+      {
+        "id": "rdt-047",
+        "type": "text",
+        "content": "The larger ambition is to create an experience of time in which coordination, seasons, cultural memory, family and contemplation remain visible alongside one another. A designer cannot determine how a person should live. But a thoughtfully composed artefact can invite an awareness of the multiple rhythms through which life unfolds."
+      },
+      {
+        "id": "rdt-048",
+        "type": "text",
+        "content": "*Design time as something we live, not merely something we schedule.*"
+      },
+      {
+        "id": "rdt-049",
+        "type": "heading",
+        "content": "References",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "rdt-050",
+        "type": "text",
+        "content": "[1] India Meteorological Department. Rashtriya Panchang, Positional Astronomy Centre. [mausam.imd.gov.in](https://mausam.imd.gov.in/responsive/rashtriyPanchang.php)"
+      },
+      {
+        "id": "rdt-051",
+        "type": "text",
+        "content": "[2] Panchang USA. The five limbs of the Panchang, explanatory astronomical overview. [panchangusa.com](https://panchangusa.com/learn/five-limbs/)"
+      },
+      {
+        "id": "rdt-052",
+        "type": "text",
+        "content": "[3] Edward Tufte. Envisioning Information, 1990; summary and excerpts on information display. [blas.com](https://blas.com/wp-content/uploads/2020/03/On-Edward-Tufte.pdf)"
+      },
+      {
+        "id": "rdt-053",
+        "type": "text",
+        "content": "[4] India Meteorological Department. Positional Astronomy Centre brochure; calendar reform history. [mausam.imd.gov.in](https://mausam.imd.gov.in/imd_latest/contents/pdf/pubbrochures/Positional%20Astronomy%20Centre.pdf)"
+      },
+      {
+        "id": "rdt-054",
+        "type": "heading",
+        "content": "Research and authorship note",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "rdt-055",
+        "type": "text",
+        "content": "Personal accounts and project interests derive from the author interview. The diagrams, pull quotes and studio briefs are editorially developed conceptual proposals. No project performance or institutional partnership is asserted without evidence. The cover is an AI-generated conceptual illustration. Research sources checked 30 December 2026."
+      }
+    ]
+  },
+  {
+    "id": "canon-019",
+    "title": "Authority in the Age of Generated Content",
+    "excerpt": "On accountable human experience, intellectual honesty and the question of authorship when the production of plausible content becomes abundant.",
+    "date": "December 30, 2026",
+    "readTime": "7 min read",
+    "tags": [
+      "AI/ML",
+      "Leadership",
+      "Design Education"
+    ],
+    "category": "DPI & Governance",
+    "slug": "authority-in-the-age-of-generated-content",
+    "image": "/blog/authority-in-the-age-of-generated-content/cover.jpg",
+    "content": [
+      {
+        "id": "agc-001",
+        "type": "heading",
+        "content": "I. The Practitioner and the Machine",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "agc-002",
+        "type": "text",
+        "content": "Generative AI now participates in many parts of my professional practice: visual exploration, interface prototyping, research assistance, writing, architectural visualisation, educational material and website development. The possibilities are remarkable. A designer can examine alternatives and communicate ideas more rapidly than was possible with many earlier tools."
+      },
+      {
+        "id": "agc-003",
+        "type": "text",
+        "content": "My own experience also makes clear that the ability to generate a plausible representation is different from the capacity to understand the world that representation describes. I may find an image of a proposed cottage persuasive, while the actual work of construction will require calculations, material knowledge, logistics and the cooperation of people on the site. The image is useful only in relation to that larger reality."
+      },
+      {
+        "id": "agc-004",
+        "type": "image",
+        "content": "/blog/authority-in-the-age-of-generated-content/fig-01.webp",
+        "metadata": {
+          "alt": "Diagram: generative assistance (explore and represent possibilities) alongside grounded practice (learn from reality and accept consequences)",
+          "caption": "Two complementary but distinct professional activities."
+        }
+      },
+      {
+        "id": "agc-005",
+        "type": "text",
+        "content": "The question is not whether a professional should use these tools. It is how one sustains the quality of judgement, authenticity and accountability while using them. If expression becomes easier to produce, the distinction between expression and understanding becomes more significant. The work of a designer must be grounded in something beyond the fluency of the artefact."
+      },
+      {
+        "id": "agc-006",
+        "type": "text",
+        "content": "*The quality of an artefact is not proof of the quality of understanding.*"
+      },
+      {
+        "id": "agc-007",
+        "type": "heading",
+        "content": "II. Scarcity Changes Its Character",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "agc-008",
+        "type": "text",
+        "content": "The abundance of generated material raises a question about what is becoming scarce. A polished interface, a convincing illustration and a fluent essay may be produced with less effort than before. This need not diminish their usefulness, but it affects the weight we can reasonably give to polish as a signal of professional expertise."
+      },
+      {
+        "id": "agc-009",
+        "type": "text",
+        "content": "A 2024 study published in Nature investigated the effect of repeated training on generated data and found a phenomenon the authors call model collapse, including loss of representation of rarer parts of the original distributions under the studied conditions [1]. It is not proof that all synthetic training data is harmful, nor that every future AI system will collapse. It points to the importance of how generated data is used and the continuing significance of authentic data."
+      },
+      {
+        "id": "agc-010",
+        "type": "image",
+        "content": "/blog/authority-in-the-age-of-generated-content/fig-02.webp",
+        "metadata": {
+          "alt": "Diagram: abundance (more plausible artefacts), then verification (greater need to test evidence), then particularity (specific encounters and constraints), then accountability (people answer for claims)",
+          "caption": "Conceptual interpretation; not a prediction of market value."
+        }
+      },
+      {
+        "id": "agc-011",
+        "type": "text",
+        "content": "For me, the parallel in design is a concern about work becoming detached from the particulars of the people and situations it purports to understand. An image or argument assembled from patterns can be valuable; it should not masquerade as primary evidence. We need to preserve the distinction between a representation and an encounter."
+      },
+      {
+        "id": "agc-012",
+        "type": "text",
+        "content": "*When polish becomes abundant, judgement becomes more important.*"
+      },
+      {
+        "id": "agc-013",
+        "type": "heading",
+        "content": "III. Śabda and the Accountable Speaker",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "agc-014",
+        "type": "text",
+        "content": "Indian philosophical inquiry offers a useful vocabulary for considering the relationship between words and knowledge. In Nyāya, śabda is recognised as a means of knowledge through the statement of a qualified speaker. The notion of āpta includes the capacity to know and the disposition to communicate without deception [2–3]. Other schools differ in their understanding of testimonial knowledge."
+      },
+      {
+        "id": "agc-015",
+        "type": "text",
+        "content": "*Four commonly recognised Nyāya means of knowledge [2]; not a taxonomy shared by every school.*\n**Pratyakṣa.** Perceptual knowledge\n**Anumāna.** Inference\n**Upamāna.** Comparison in Nyāya\n**Śabda.** Qualified verbal testimony"
+      },
+      {
+        "id": "agc-016",
+        "type": "text",
+        "content": "This distinction interests me because generated text makes it possible to encounter an assertion that appears to come from a knowledgeable voice, without necessarily having an accountable witness behind the specific claim. An AI system can help articulate a verified understanding; its fluent statement alone does not establish knowledge or the integrity of its source."
+      },
+      {
+        "id": "agc-017",
+        "type": "text",
+        "content": "The lesson I would draw is not that every source must be a firsthand witness. Much of our knowledge depends on reliable transmission, evidence and reasoning beyond direct experience. It is that claims should remain connected to the grounds on which they are made. In the contemporary design of knowledge systems, provenance and a willingness to be corrected acquire particular importance."
+      },
+      {
+        "id": "agc-018",
+        "type": "text",
+        "content": "*A statement deserves scrutiny of its grounds, not only its expression.*"
+      },
+      {
+        "id": "agc-019",
+        "type": "heading",
+        "content": "IV. Knowledge from the Ground",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "agc-020",
+        "type": "text",
+        "content": "At Kuteeram I have encountered constraints of physical construction, material supply and the knowledge of people who build. I have also learnt through leading designers in demanding institutional environments, where the responsibility for a decision extends beyond the appearance of an interface. These experiences shape my questions about design education."
+      },
+      {
+        "id": "agc-021",
+        "type": "image",
+        "content": "/blog/authority-in-the-age-of-generated-content/fig-03.webp",
+        "metadata": {
+          "alt": "Concentric rings, from the centre outwards: encounter (experience of particular circumstances), knowledge (what is learnt and tested), judgement (decisions under constraints), consequence (responsibility for outcomes)",
+          "caption": "Proposed relationship between lived practice and professional judgement."
+        }
+      },
+      {
+        "id": "agc-022",
+        "type": "text",
+        "content": "A representation can help me evaluate alternatives before committing to an action, but it cannot substitute for the builders’ knowledge, the mathematics of the actual site or the judgement required when circumstances change. Likewise, a conceptual description of leadership cannot substitute for the time spent helping people develop their own capabilities."
+      },
+      {
+        "id": "agc-023",
+        "type": "text",
+        "content": "This is why I value field immersion, cultural belonging, professional relationships and direct accountability. They do not make my judgement infallible. They make it situated, revisable and answerable to particular circumstances. The construction lessons appear in [Article 011, Designing a Place, Not a Screen](/blog/designing-a-place-not-a-screen) and the operator context in [Article 006, The Operator’s Console](/blog/the-operators-console). Both give substance to the claim that designers need real domains of work from which to develop their thinking."
+      },
+      {
+        "id": "agc-024",
+        "type": "text",
+        "content": "*The ground is not a metaphor when one has to build on it.*"
+      },
+      {
+        "id": "agc-025",
+        "type": "heading",
+        "content": "V. Authorship and Assistance",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "agc-026",
+        "type": "text",
+        "content": "I use generative tools in writing as well as visual work. I establish the intent, bring professional experiences and cultural commitments to the inquiry, examine alternative formulations and remain responsible for the decisions about what is eventually published. An assistant can be enormously useful in articulation and research without becoming the source of my lived experience."
+      },
+      {
+        "id": "agc-027",
+        "type": "image",
+        "content": "/blog/authority-in-the-age-of-generated-content/fig-04.webp",
+        "metadata": {
+          "alt": "Diagram: human authorship (intent and accountability) branches into AI assistance (exploration and articulation), evidence (sources and field experience) and review (verification and editorial decisions)",
+          "caption": "Editorial working model; the human author is responsible for the final claims."
+        }
+      },
+      {
+        "id": "agc-028",
+        "type": "text",
+        "content": "In practice this requires a distinction between material I have personally observed, evidence gathered from external sources, conceptual interpretations and illustrative examples. Claims need to be verified; quotations and references require inspection; generated imagery should not be presented as documentary evidence. Meaningful AI assistance should be acknowledged, particularly where a reader might otherwise misunderstand the nature of an artefact."
+      },
+      {
+        "id": "agc-029",
+        "type": "text",
+        "content": "The responsibility for a work cannot be delegated to the system that helped produce it. I also cannot assume that every generated suggestion is appropriate simply because I directed the process. The appropriate degree of review depends on the consequences of the work and the limits of my own expertise."
+      },
+      {
+        "id": "agc-030",
+        "type": "text",
+        "content": "*Assistance does not transfer responsibility.*"
+      },
+      {
+        "id": "agc-031",
+        "type": "heading",
+        "content": "VI. What to Recruit for Now",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "agc-032",
+        "type": "text",
+        "content": "In design recruitment, the growing ability to produce visually accomplished work changes what a portfolio can establish. A designer may show a polished prototype while having limited understanding of the domain, constraints, user needs or reasoning that should guide the decisions. Equally, a talented designer may use generative tools effectively while possessing substantial expertise."
+      },
+      {
+        "id": "agc-033",
+        "type": "text",
+        "content": "*Proposed recruitment assessment dimensions.*\n**Reasoning.** Explain and defend decisions\n**Evidence.** Document actual research and role\n**Practice.** Demonstrate relevant capability\n**Judgement.** Review results and consequences"
+      },
+      {
+        "id": "agc-034",
+        "type": "text",
+        "content": "I would therefore evaluate independent judgement, curiosity, foundational design capability, domain understanding, and the ability to explain and revise decisions. A conversation about a project should examine the evidence that shaped it, alternatives considered, the person’s role and what they learnt from constraints and criticism."
+      },
+      {
+        "id": "agc-035",
+        "type": "text",
+        "content": "The objective is not to test whether a candidate can work without AI in all circumstances. It is to understand what knowledge and responsibility they bring to the work. As I have learnt through mentorship, people develop at different rates and in different ways. A fair assessment should offer different ways to demonstrate competence while maintaining serious standards, as discussed in [Article 009, Adhikāra-Bheda: Inclusion, Done Honestly](/blog/adhikara-bheda-inclusion-done-honestly)."
+      },
+      {
+        "id": "agc-036",
+        "type": "text",
+        "content": "*Evaluate the practitioner, not only the presentation.*"
+      },
+      {
+        "id": "agc-037",
+        "type": "heading",
+        "content": "VII. Studio: The Evidence Behind the Artefact",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "agc-038",
+        "type": "text",
+        "content": "I would ask design students to undertake a project in which their final artefact is accompanied by an evidence portfolio. They could work in a permitted real domain or with a carefully documented simulated brief, using generative tools where appropriate."
+      },
+      {
+        "id": "agc-039",
+        "type": "text",
+        "content": "The portfolio would distinguish field observations, cited research, reasoning, exploratory alternatives, AI-generated material and the final decisions. It would explain what was verified, which assumptions remained unresolved and why particular suggestions were rejected. The student would defend the work orally and respond to a changed constraint, allowing the teacher to examine how well the student understands the design."
+      },
+      {
+        "id": "agc-040",
+        "type": "image",
+        "content": "/blog/authority-in-the-age-of-generated-content/fig-05.webp",
+        "metadata": {
+          "alt": "Diagram: investigate (learn from evidence), then generate (explore possible approaches), then review (check assumptions and sources), then defend (explain accountable choices)",
+          "caption": "Proposed Svadharma assessment studio."
+        }
+      },
+      {
+        "id": "agc-041",
+        "type": "text",
+        "content": "The assessment should reward the intellectual integrity of the process and the quality of the outcome, rather than penalising the use of a tool by default. Students also need to learn about privacy, confidentiality and the risks of sending sensitive information to external services. The aim is to cultivate independence of thought alongside the capacity to work intelligently with emerging instruments."
+      },
+      {
+        "id": "agc-042",
+        "type": "text",
+        "content": "*The evidence behind the work is part of the work.*"
+      },
+      {
+        "id": "agc-043",
+        "type": "heading",
+        "content": "VIII. The Durable Signal",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "agc-044",
+        "type": "text",
+        "content": "I do not wish to position human creativity against machine assistance as though they were mutually exclusive. The technology expands the range of things we can attempt; it also demands that we examine the sources of our confidence more carefully. A convincing artefact should make us curious about its grounds rather than relieve us of the need to ask."
+      },
+      {
+        "id": "agc-045",
+        "type": "image",
+        "content": "/blog/authority-in-the-age-of-generated-content/fig-06.webp",
+        "metadata": {
+          "alt": "Concentric rings, from the centre outwards: experience (situated practice), discernment (independent judgement), expression (tools and articulation), responsibility (accountability and correction)",
+          "caption": "A proposed professional framework in the age of AI."
+        }
+      },
+      {
+        "id": "agc-046",
+        "type": "text",
+        "content": "The distinctive contribution of a practitioner is the quality of the relationships between knowledge, experience, judgement and responsibility. That contribution can be strengthened through tools, provided that the designer continues to learn from the world and remains honest about what the work actually establishes."
+      },
+      {
+        "id": "agc-047",
+        "type": "text",
+        "content": "My ambition for design education is to prepare people who have the courage to investigate, the capacity to work across disciplines and the maturity to accept accountability. When the production of expression becomes easier, those human dispositions matter increasingly. We must continue to develop people who can create a meaningful world, not merely a persuasive representation of one."
+      },
+      {
+        "id": "agc-048",
+        "type": "text",
+        "content": "*The author is answerable for the work.*"
+      },
+      {
+        "id": "agc-049",
+        "type": "heading",
+        "content": "References",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "agc-050",
+        "type": "text",
+        "content": "[1] Shumailov et al. AI models collapse when trained on recursively generated data. Nature 631, 755–759, 2024. [nature.com](https://www.nature.com/articles/s41586-024-07566-y)"
+      },
+      {
+        "id": "agc-051",
+        "type": "text",
+        "content": "[2] Internet Encyclopedia of Philosophy. Nyāya, including testimony and pramāṇas. [iep.utm.edu](https://iep.utm.edu/nyaya/)"
+      },
+      {
+        "id": "agc-052",
+        "type": "text",
+        "content": "[3] Stanford Encyclopedia of Philosophy. Epistemology in Classical Indian Philosophy. [plato.stanford.edu](https://plato.stanford.edu/entries/epistemology-india/)"
+      },
+      {
+        "id": "agc-053",
+        "type": "heading",
+        "content": "Research and authorship note",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "agc-054",
+        "type": "text",
+        "content": "Personal accounts and project interests derive from the author interview. The diagrams, pull quotes and studio briefs are editorially developed conceptual proposals. No project performance or institutional partnership is asserted without evidence. The cover is an AI-generated conceptual illustration. Research sources checked 30 December 2026."
+      }
+    ]
+  },
+  {
+    "id": "canon-018",
+    "title": "Indic Aesthetics in the Feed",
+    "excerpt": "On preserving civilisational depth in contemporary visual media, and composing experiences that invite attention rather than capture it.",
+    "date": "December 30, 2026",
+    "readTime": "7 min read",
+    "tags": [
+      "Indian Knowledge Systems",
+      "Design Philosophy",
+      "Design Education"
+    ],
+    "category": "DPI & Governance",
+    "slug": "indic-aesthetics-in-the-feed",
+    "image": "/blog/indic-aesthetics-in-the-feed/cover.jpg",
+    "content": [
+      {
+        "id": "iaf-001",
+        "type": "heading",
+        "content": "I. The Feed as a Threshold",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "iaf-002",
+        "type": "text",
+        "content": "The world through which much visual culture arrives today is a rapidly moving feed. A person may encounter an image of a deity, a philosophical idea or a sacred place between commercial messages, everyday conversations and entertainment. The medium changes the conditions of the encounter."
+      },
+      {
+        "id": "iaf-003",
+        "type": "text",
+        "content": "I am disappointed by representations of Indian culture that rely on superficially recognisable symbols without understanding their significance. An elaborate decorative pattern may appear Indian at first glance, yet say very little about the tradition it purports to represent. The danger is not simply a decline in aesthetic quality; it is that repeated representations can teach people to understand a tradition through its most easily consumed features."
+      },
+      {
+        "id": "iaf-004",
+        "type": "image",
+        "content": "/blog/indic-aesthetics-in-the-feed/fig-01.webp",
+        "metadata": {
+          "alt": "Diagram: encounter (a fragment enters the feed), then recognition (the person senses meaning), then invitation (a path offers context), then reflection (attention becomes voluntary)",
+          "caption": "Proposed encounter sequence rather than a measured engagement funnel."
+        }
+      },
+      {
+        "id": "iaf-005",
+        "type": "text",
+        "content": "My interest is in developing a contemporary visual language that can live within modern media without surrendering the depth of what it carries. Dharmic Futures, Srujanalaya, Parv Darshini, Kashi and my sacred-site illustrations are different expressions of that interest. I do not claim that they have resolved the tension; they are environments in which to examine it."
+      },
+      {
+        "id": "iaf-006",
+        "type": "text",
+        "content": "*The feed can be a threshold, not the destination.*"
+      },
+      {
+        "id": "iaf-007",
+        "type": "heading",
+        "content": "II. Attention Is a Resource",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "iaf-008",
+        "type": "text",
+        "content": "Herbert Simon’s analysis of information-rich environments identifies a critical inversion: abundant information competes for limited human attention [1]. This insight matters more than a simple demand to create striking thumbnails or high-performing posts. What we ask of a person’s attention is itself an ethical design decision."
+      },
+      {
+        "id": "iaf-009",
+        "type": "text",
+        "content": "The attraction of the feed is that it can make a fragment of knowledge accessible to people who may not have encountered it otherwise. The danger is that the same medium encourages simplification, repetition and rapid consumption. Different platforms and audiences behave differently, but the temptation to pursue immediate measurable engagement is real."
+      },
+      {
+        "id": "iaf-010",
+        "type": "image",
+        "content": "/blog/indic-aesthetics-in-the-feed/fig-02.webp",
+        "metadata": {
+          "alt": "Diagram: attention capture (maximise immediate response) alongside attention care (invite meaningful engagement and respect choice)",
+          "caption": "Proposed ethical distinction, not a claim about platform metrics."
+        }
+      },
+      {
+        "id": "iaf-011",
+        "type": "text",
+        "content": "I would design for the possibility of contemplation rather than simply for the duration of exposure. That may involve a refined image, carefully paced movement, an invitation to read further, or silence and restraint. It is possible to create a compelling visual presence without insisting that someone remain engaged. The experiential argument connects to [Article 008, Rasa: The Design of Evoked Experience](/blog/rasa-the-design-of-evoked-experience), where I discuss rasa and the limits of a designed emotion."
+      },
+      {
+        "id": "iaf-012",
+        "type": "text",
+        "content": "*A person’s attention should be respected, not appropriated.*"
+      },
+      {
+        "id": "iaf-013",
+        "type": "heading",
+        "content": "III. Grammar, Not Garnish",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "iaf-014",
+        "type": "text",
+        "content": "The traditions of Indian painting offer a vocabulary for considering the relationship between form, proportion, feeling, grace, likeness and the handling of colour. The six limbs often called ṣaḍaṅga are discussed in Indian art education as interconnected aspects of pictorial practice [2]. Their significance extends beyond a list of decorative features."
+      },
+      {
+        "id": "iaf-015",
+        "type": "text",
+        "content": "*Six traditional painting principles, grouped for contemporary reflection [2]; interpretations vary.*\n**Rūpabheda / pramāṇa.** Distinction of form; proportion and measure\n**Bhāva / lāvaṇya.** Expression; grace and aesthetic articulation\n**Sādṛśya / varṇikābhaṅga.** Likeness; skilful treatment of colour"
+      },
+      {
+        "id": "iaf-016",
+        "type": "text",
+        "content": "When I design a representation informed by sacred geometry or temple architecture, I want to understand what the form is doing. A diagram may convey a cosmological relationship; a spatial arrangement may express a sequence of approach; an iconographic attribute may distinguish a particular manifestation. These meanings cannot automatically be transferred between traditions."
+      },
+      {
+        "id": "iaf-017",
+        "type": "text",
+        "content": "A contemporary designer need not copy a historical object in order to learn from its grammar. One can consider proportion, compositional order, the experience of a threshold and the relationship between light and form while developing a new visual language. The task is to transform with understanding, rather than simply borrow a recognisable surface."
+      },
+      {
+        "id": "iaf-018",
+        "type": "text",
+        "content": "*Carry the grammar of a tradition, not merely its surface.*"
+      },
+      {
+        "id": "iaf-019",
+        "type": "heading",
+        "content": "IV. Reproduction and Responsibility",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "iaf-020",
+        "type": "text",
+        "content": "Raja Ravi Varma’s work provides an important historical encounter between Indian mythological imagery, European academic painting techniques and the possibilities of mass reproduction. The Museum of Art and Photography traces the role of his press in disseminating a new visual vocabulary across a much wider audience [3]."
+      },
+      {
+        "id": "iaf-021",
+        "type": "text",
+        "content": "This is an example of cultural synthesis rather than a simple story of purity or decline. The technology helped bring widely recognisable representations into homes and public culture. It also raises questions about how repeated images shape collective expectations, and whether the familiarity of one visual interpretation can obscure other traditions."
+      },
+      {
+        "id": "iaf-022",
+        "type": "image",
+        "content": "/blog/indic-aesthetics-in-the-feed/fig-03.webp",
+        "metadata": {
+          "alt": "Diagram: tradition (plural artistic and sacred contexts), then interpretation (an artist’s situated choices), then reproduction (distribution at greater scale), then reception (shared memory and new meanings)",
+          "caption": "Conceptual reading of the Ravi Varma example [3]."
+        }
+      },
+      {
+        "id": "iaf-023",
+        "type": "text",
+        "content": "Contemporary digital distribution intensifies these questions. A designer who chooses an image of a sacred site or deity is not simply choosing what will be attractive on a screen. They are participating in the representation of a cultural inheritance. I would therefore study precedents, acknowledge differences and distinguish a creative interpretation from an established iconographic depiction. Fidelity does not require mechanical repetition, but it does require knowledge."
+      },
+      {
+        "id": "iaf-024",
+        "type": "text",
+        "content": "*Every medium carries a responsibility for what it makes familiar.*"
+      },
+      {
+        "id": "iaf-025",
+        "type": "heading",
+        "content": "V. A Visual Language for Dharmic Futures",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "iaf-026",
+        "type": "text",
+        "content": "In Dharmic Futures I have explored a language of mystery, celestial depth and refined movement. The direction is dark and spacious, with subtle animation rather than constant spectacle. The work has considered concepts including avyakta, ṛta and bindu, and the dynamic relationship of sṛṣṭi, sthiti and laya."
+      },
+      {
+        "id": "iaf-027",
+        "type": "image",
+        "content": "/blog/indic-aesthetics-in-the-feed/fig-04.webp",
+        "metadata": {
+          "alt": "Three fine lines, in orange, white and teal, rising and falling across a dark ground, under the words sṛṣṭi (emergence), sthiti (continuity) and laya (dissolution)",
+          "caption": "Illustrative rhythm derived from the design exploration; not a traditional cosmological diagram."
+        }
+      },
+      {
+        "id": "iaf-028",
+        "type": "text",
+        "content": "These are philosophical concepts with different traditions of interpretation; an animation cannot be assumed to convey their full meanings. I see the visual exploration as an invitation to think, not a literal scientific or metaphysical explanation. A field of movement, a point emerging from relative stillness or a rhythm of appearance and disappearance can suggest a relationship while leaving interpretive space."
+      },
+      {
+        "id": "iaf-029",
+        "type": "text",
+        "content": "Srujanalaya has also prompted me to think about the refined use of colour and movement, and Kashi about the relationship between cultural imagination and interaction. The same principle can take different visual forms across projects. Consistency should arise from the underlying disposition, rather than from applying a single decorative style to every subject."
+      },
+      {
+        "id": "iaf-030",
+        "type": "text",
+        "content": "*Movement can suggest an idea without claiming to explain it.*"
+      },
+      {
+        "id": "iaf-031",
+        "type": "heading",
+        "content": "VI. The Sacred-Site Illustration Series",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "iaf-032",
+        "type": "text",
+        "content": "My sacred-site illustration work has involved exploring places including Amarnath, Krishna Janmasthan, Kamakhya, Arunachaleshwara, Janaki Mandir and others. The recurring circular composition provides a way to find a relationship between the framing geometry and the subject at the heart of an image."
+      },
+      {
+        "id": "iaf-033",
+        "type": "image",
+        "content": "/blog/indic-aesthetics-in-the-feed/fig-05.webp",
+        "metadata": {
+          "alt": "A circular composition with a central point, inner circle, spokes and outer ring, beside a list: context (place, tradition and architectural reference), centre (distinctive subject and composition), frame (consistent visual geometry), review (respectful, accurate interpretation)",
+          "caption": "Conceptual composition study; not a depiction of a particular shrine."
+        }
+      },
+      {
+        "id": "iaf-034",
+        "type": "text",
+        "content": "The project requires attention to both the uniqueness of each place and the coherence of the series. The central subject should not simply be substituted into a generic religious composition. Architecture, landscape, iconography, atmosphere and ritual context vary. Understanding these differences is essential, particularly when visualisation tools may generate plausible-looking details without knowledge of their significance."
+      },
+      {
+        "id": "iaf-035",
+        "type": "text",
+        "content": "The illustrations are creative interpretations, not documentary records. I value the ability to use contemporary visual tools to explore lighting, composition and atmosphere, while examining the output against appropriate references and the knowledge of practitioners. The wider question of authorship and AI is developed in [Article 019, Authority in the Age of Generated Content](/blog/authority-in-the-age-of-generated-content)."
+      },
+      {
+        "id": "iaf-036",
+        "type": "text",
+        "content": "*A shared visual grammar must leave room for particularity.*"
+      },
+      {
+        "id": "iaf-037",
+        "type": "heading",
+        "content": "VII. Studio: One Tradition, Two Media",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "iaf-038",
+        "type": "text",
+        "content": "Students could examine a particular visual practice or sacred place in Goa through appropriate permissions, primary references and consultation with knowledgeable people. They would study the relationships between form, colour, narrative, spatial experience and cultural context, rather than collecting imagery as a mood board."
+      },
+      {
+        "id": "iaf-039",
+        "type": "text",
+        "content": "The studio would ask them to produce both a short-form digital composition and a deeper explanatory artefact. They should be able to articulate what they retained, what they transformed and what they deliberately omitted. Any AI-assisted material would be reviewed for inaccurate or unsupported details, and the sources and creative decisions documented."
+      },
+      {
+        "id": "iaf-040",
+        "type": "image",
+        "content": "/blog/indic-aesthetics-in-the-feed/fig-06.webp",
+        "metadata": {
+          "alt": "Diagram: immerse (study context and sources), then interpret (identify visual grammar), then compose (create across two media), then defend (explain choices and review)",
+          "caption": "Proposed Svadharma studio; consultation and permissions are prerequisites."
+        }
+      },
+      {
+        "id": "iaf-041",
+        "type": "text",
+        "content": "Assessment would consider accuracy, sensitivity, visual articulation, the quality of contextual research and the experience of a willing audience. Views or shares may be useful secondary observations, but not the principal measure of success. The student should learn to make contemporary work without either freezing a tradition in the past or treating it as a resource to be consumed."
+      },
+      {
+        "id": "iaf-042",
+        "type": "text",
+        "content": "*Tradition should be encountered before it is interpreted.*"
+      },
+      {
+        "id": "iaf-043",
+        "type": "heading",
+        "content": "VIII. Give Depth a Contemporary Form",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "iaf-044",
+        "type": "text",
+        "content": "My ideal is not a digital environment that looks old. Indian visual intelligence can inform an exceptionally contemporary experience through proportion, subtle transitions, light, rhythm, symbolic relationships and the capacity to evoke wonder. Such a language can be individual and innovative without severing its ties to the cultural worlds that made it possible."
+      },
+      {
+        "id": "iaf-045",
+        "type": "image",
+        "content": "/blog/indic-aesthetics-in-the-feed/fig-07.webp",
+        "metadata": {
+          "alt": "Concentric rings, from the centre outwards: form (experienced qualities), meaning (context and symbolism), practice (rigorous creative work), continuity (living cultural knowledge)",
+          "caption": "Conceptual dimensions of culturally situated design."
+        }
+      },
+      {
+        "id": "iaf-046",
+        "type": "text",
+        "content": "The challenge lies in retaining intellectual and aesthetic seriousness while using a medium designed for rapid movement. A short visual encounter can invite a deeper experience if the work gives someone a clear way to continue. The next step may be reading, visiting a place, learning a practice or simply pausing to consider something."
+      },
+      {
+        "id": "iaf-047",
+        "type": "text",
+        "content": "I want Indic aesthetics to be understood not as a category of decorative assets but as a continuing field of creative practice. That is a cultural and professional responsibility. The quality of the work depends not on how many symbols are visible, but on the depth of understanding from which the form emerges."
+      },
+      {
+        "id": "iaf-048",
+        "type": "text",
+        "content": "*Let the form carry an understanding worth encountering.*"
+      },
+      {
+        "id": "iaf-049",
+        "type": "heading",
+        "content": "References",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "iaf-050",
+        "type": "text",
+        "content": "[1] Herbert A. Simon. Designing Organizations for an Information-Rich World, 1971. [atelierdesfuturs.org](https://atelierdesfuturs.org/wp-content/uploads/2025/07/1971-simon.pdf)"
+      },
+      {
+        "id": "iaf-051",
+        "type": "text",
+        "content": "[2] Consortium for Educational Communication. Shadanga, six limbs of painting. [cec.nic.in](https://cec.nic.in/webpath/curriculum/Module/FART/Paper26/6/downloads/faq.pdf)"
+      },
+      {
+        "id": "iaf-052",
+        "type": "text",
+        "content": "[3] Museum of Art and Photography. When the Gods Came Home: Raja Ravi Varma and popular visual culture. [artsandculture.google.com](https://artsandculture.google.com/story/mAVxcZVst3JgLw?hl=en)"
+      },
+      {
+        "id": "iaf-053",
+        "type": "heading",
+        "content": "Research and authorship note",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "iaf-054",
+        "type": "text",
+        "content": "Personal accounts and project interests derive from the author interview. The diagrams, pull quotes and studio briefs are editorially developed conceptual proposals. No project performance or institutional partnership is asserted without evidence. The cover is an AI-generated conceptual illustration. Research sources checked 30 December 2026."
+      }
+    ]
+  },
+  {
+    "id": "canon-017",
+    "title": "Designing Trust in Health",
+    "excerpt": "On the design of professional services surrounding specialist medicine, the dignity of the patient and the difference between persuasion and care.",
+    "date": "December 30, 2026",
+    "readTime": "7 min read",
+    "tags": [
+      "Leadership",
+      "Human Factors",
+      "Design Education"
+    ],
+    "category": "DPI & Governance",
+    "slug": "designing-trust-in-health",
+    "image": "/blog/designing-trust-in-health/cover.jpg",
+    "content": [
+      {
+        "id": "dth-001",
+        "type": "heading",
+        "content": "I. The Care Before the Care",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dth-002",
+        "type": "text",
+        "content": "My involvement with a robotic orthopaedic centre in Goa has brought me into the world of professional services surrounding high-speciality medical practice. The work is connected to a family relationship and confidence in the clinician’s expertise, but it also raises a larger design question: how should the institution communicate with the person who needs its help?"
+      },
+      {
+        "id": "dth-003",
+        "type": "text",
+        "content": "A patient considering orthopaedic treatment may be living with pain, uncertain about mobility, worried about finances or concerned about recovery. Family members may participate in the decision. Some people arrive well informed; others are trying to interpret unfamiliar terminology, conflicting information and a procedure they have never experienced before. Not every patient feels the same apprehension, and the designer should not assume that vulnerability means a lack of agency."
+      },
+      {
+        "id": "dth-004",
+        "type": "image",
+        "content": "/blog/designing-trust-in-health/fig-01.webp",
+        "metadata": {
+          "alt": "Diagram: discover (find credible information), then understand (learn what can be discussed), then consult (meet qualified professionals), then decide (consider personal circumstances)",
+          "caption": "A general service journey, not a treatment pathway or observed patient study."
+        }
+      },
+      {
+        "id": "dth-005",
+        "type": "text",
+        "content": "Before a consultation even begins, the patient may encounter the clinic’s website, visual identity, explanatory materials and arrangements for making contact. These touchpoints constitute a form of service around medical care. Their purpose should be to make the next encounter intelligible, dignified and appropriately informed."
+      },
+      {
+        "id": "dth-006",
+        "type": "text",
+        "content": "*Communication is part of the care surrounding care.*"
+      },
+      {
+        "id": "dth-007",
+        "type": "heading",
+        "content": "II. Be Worth Trusting",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dth-008",
+        "type": "text",
+        "content": "Onora O’Neill’s 2002 Reith Lectures distinguish the problem of trusting from the more fundamental problem of establishing grounds for justified trust [1]. The distinction matters in branding: a beautifully made visual identity can communicate confidence without establishing whether an institution deserves it."
+      },
+      {
+        "id": "dth-009",
+        "type": "text",
+        "content": "I would like our communication to make actual professional competence legible rather than simulate the feelings associated with competence. This means showing appropriate credentials, providing accurate descriptions of services, explaining the limits of information and giving people a reliable route to speak to qualified professionals."
+      },
+      {
+        "id": "dth-010",
+        "type": "image",
+        "content": "/blog/designing-trust-in-health/fig-02.webp",
+        "metadata": {
+          "alt": "Diagram: perceived trust (what design can signal) alongside trustworthiness (what the institution must demonstrate)",
+          "caption": "Conceptual distinction informed by O’Neill [1]."
+        }
+      },
+      {
+        "id": "dth-011",
+        "type": "text",
+        "content": "A designer should recognise that the confidence one can create through type, colour, imagery and tone can be powerful. It is therefore a responsibility, not merely a resource for increasing conversions. Genuine trust has to be sustained through what happens in the consultation, treatment and subsequent encounters, none of which brand design can guarantee. I apply the same distinction between appearance and reality to the problem of digital discovery in [Article 015, Being Found](/blog/being-found)."
+      },
+      {
+        "id": "dth-012",
+        "type": "text",
+        "content": "*Make trustworthiness legible; do not manufacture trust.*"
+      },
+      {
+        "id": "dth-013",
+        "type": "heading",
+        "content": "III. Do Not Exploit Fear",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dth-014",
+        "type": "text",
+        "content": "There is a temptation in healthcare marketing to amplify the anxieties a person already has. The promise of relief can be presented as an urgent choice, and a sophisticated technology can be made to look like the only answer to a complex condition. This is especially concerning when the visitor has not yet had the opportunity for a considered medical discussion."
+      },
+      {
+        "id": "dth-015",
+        "type": "image",
+        "content": "/blog/designing-trust-in-health/fig-03.webp",
+        "metadata": {
+          "alt": "Diagram: patient encounter (respect vulnerability and agency) branches into clarity (understand the information), support (ask qualified professionals) and freedom (consider options without pressure)",
+          "caption": "Proposed communication principles; not a clinical risk assessment."
+        }
+      },
+      {
+        "id": "dth-016",
+        "type": "text",
+        "content": "My preference is for calm communication without exaggerated promises. Not every clinical warning should be softened: a genuine urgent concern requires a clear, appropriate response guided by qualified clinicians. The ethical distinction is between communicating a real risk for the person’s benefit and creating pressure to secure a conversion."
+      },
+      {
+        "id": "dth-017",
+        "type": "text",
+        "content": "A useful design should help people formulate questions about available options, possible benefits, limitations, recovery and individual circumstances. It should not decide on their behalf. The need for different levels of assistance, including accessible language and opportunities to ask questions, follows the principle described in [Article 009, Adhikāra-Bheda: Inclusion, Done Honestly](/blog/adhikara-bheda-inclusion-done-honestly). The patient remains the person whose dignity and freedom are at stake."
+      },
+      {
+        "id": "dth-018",
+        "type": "text",
+        "content": "*Reassurance should come from understanding, not pressure.*"
+      },
+      {
+        "id": "dth-019",
+        "type": "heading",
+        "content": "IV. The Geometry of Movement",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dth-020",
+        "type": "text",
+        "content": "For the centre’s identity I have explored a visual language called The Geometry of Movement. The deep ink navy and surgical teal palette is intended to communicate scientific precision and composure. Fine flowing lines suggest human movement and the relationship between measurement, anatomical form and mobility."
+      },
+      {
+        "id": "dth-021",
+        "type": "image",
+        "content": "/blog/designing-trust-in-health/fig-04.webp",
+        "metadata": {
+          "alt": "Fine teal lines flowing in a shallow curve across a dark navy ground, above four colour swatches: ink navy #0A1F33, surgical teal #0A6C74, mist #E3EAEE and warm accent #B4532F",
+          "caption": "Brand palette and conceptual movement motif; not a reproduction of the full identity or clinical illustration."
+        }
+      },
+      {
+        "id": "dth-022",
+        "type": "text",
+        "content": "The challenge is to present sophisticated technology without making the person disappear behind it. Anatomical illustrations should be accurate, and the treatment of the image should be refined without making a promise about the outcome. The choice to avoid disturbing or sensational medical imagery is consistent with creating a calm environment for someone seeking information."
+      },
+      {
+        "id": "dth-023",
+        "type": "text",
+        "content": "I want the identity to work across different media: explanatory graphics, online communication and physical touchpoints. Consistency helps make the institution recognisable, while good hierarchy makes the content easier to read. These are design intentions, not evidence that the identity has increased patient trust or clinical outcomes. Whether it achieves its communicative objectives must be evaluated with people and the clinical team."
+      },
+      {
+        "id": "dth-024",
+        "type": "text",
+        "content": "*The human aspiration is mobility, not technology for its own sake.*"
+      },
+      {
+        "id": "dth-025",
+        "type": "heading",
+        "content": "V. Communicating Robotics Without Myth",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dth-026",
+        "type": "text",
+        "content": "Robotic-assisted orthopaedic surgery should be described in a way that distinguishes the technology, the clinical team’s expertise and the individual patient’s circumstances. An image of a robot should not imply that it independently decides a person’s treatment or that its use guarantees a superior result."
+      },
+      {
+        "id": "dth-027",
+        "type": "text",
+        "content": "The American Academy of Orthopaedic Surgeons’ 2022 surgical management guideline describes evidence suggesting no significant short-term difference in function, outcomes or complications between robotic-assisted and conventional total knee arthroplasty, with a limited-strength option reflecting study differences [2]. This is a bounded guideline finding, not a universal conclusion about every system, patient or later study. Claims about any particular service must be reviewed against current evidence by relevant clinicians."
+      },
+      {
+        "id": "dth-028",
+        "type": "image",
+        "content": "/blog/designing-trust-in-health/fig-05.webp",
+        "metadata": {
+          "alt": "Diagram: technology (planning and surgical assistance; explain its role) alongside clinical judgement (individual assessment and decisions by qualified professionals)",
+          "caption": "Communication distinction, not a recommendation for or against a procedure."
+        }
+      },
+      {
+        "id": "dth-029",
+        "type": "text",
+        "content": "The designer’s task is to present approved explanations, distinguish general educational information from individual medical advice, and preserve uncertainty honestly. Benefits, limitations and alternatives belong within an informed clinical conversation. Technical precision in a visual representation cannot itself establish clinical effectiveness."
+      },
+      {
+        "id": "dth-030",
+        "type": "text",
+        "content": "*Do not let a technology become a promise.*"
+      },
+      {
+        "id": "dth-031",
+        "type": "heading",
+        "content": "VI. Shared Decision-Making as a Design Context",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dth-032",
+        "type": "text",
+        "content": "The AHRQ SHARE approach describes shared decision-making as dialogue in which the patient and clinician explore options, discuss benefits and harms, consider the person’s preferences and revisit decisions [3]. It is a useful framework for understanding the kinds of interactions a communication designer can support, not an instruction to replace the clinical process."
+      },
+      {
+        "id": "dth-033",
+        "type": "text",
+        "content": "A well-organised information service can help someone prepare for a consultation. It can present general explanations in understandable language, provide appropriate questions, explain whom to contact, and distinguish verified material from promotional communication. A family member may help a person understand information when the patient wants that involvement, but the patient’s own preferences and privacy remain central."
+      },
+      {
+        "id": "dth-034",
+        "type": "image",
+        "content": "/blog/designing-trust-in-health/fig-06.webp",
+        "metadata": {
+          "alt": "Diagram: information (understand general options), then dialogue (discuss with clinician), then values (express individual priorities), then follow-up (revisit understanding)",
+          "caption": "Design interpretation of shared decision-making [3]; clinician-led."
+        }
+      },
+      {
+        "id": "dth-035",
+        "type": "text",
+        "content": "My concern is that clarity should continue from the first digital encounter into the physical service. A professional healthcare institution needs consistency between what it communicates and what patients actually experience. This involves administrative staff, clinicians and designers, rather than a website functioning independently of the institution."
+      },
+      {
+        "id": "dth-036",
+        "type": "text",
+        "content": "*The designer supports the conversation; the clinician and patient make the decision.*"
+      },
+      {
+        "id": "dth-037",
+        "type": "heading",
+        "content": "VII. Studio: The Patient’s Questions",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dth-038",
+        "type": "text",
+        "content": "A design education studio could work with a willing clinical institution to investigate the information needs surrounding a specialist consultation. Students would use consented research or hypothetical scenarios, avoid collecting unnecessary clinical information and work with qualified professionals to verify the accuracy of educational content."
+      },
+      {
+        "id": "dth-039",
+        "type": "text",
+        "content": "The design challenge could include a multilingual service map, a consultation-preparation guide or an explanatory illustration. Each element would be assessed for readability, medically appropriate wording, accessibility and whether it helps a person ask meaningful questions. Students would not offer clinical advice, enter patient records into unapproved systems or use real identifiable patient cases in prototypes."
+      },
+      {
+        "id": "dth-040",
+        "type": "image",
+        "content": "/blog/designing-trust-in-health/fig-07.webp",
+        "metadata": {
+          "alt": "Diagram: observe (consent-based service research), then explain (clinician-reviewed content), then test (comprehension and agency), then revise (incorporate feedback)",
+          "caption": "Proposed academic studio, not an existing clinical collaboration."
+        }
+      },
+      {
+        "id": "dth-041",
+        "type": "text",
+        "content": "The evaluation would combine patient comprehension, qualitative feedback and clinician review. Conversion is an inappropriate sole measure because the outcome might properly be a further consultation, a second opinion, or a decision not to pursue an intervention. The student’s responsibility is to support understanding, not to prescribe the result."
+      },
+      {
+        "id": "dth-042",
+        "type": "text",
+        "content": "*Evaluate understanding, not merely conversion.*"
+      },
+      {
+        "id": "dth-043",
+        "type": "heading",
+        "content": "VIII. Trust Compounds Through Practice",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dth-044",
+        "type": "text",
+        "content": "The quality of communication is inseparable from the professional culture of the institution it represents. When accurate information, dependable arrangements and respectful human interaction reinforce one another, the person has a greater opportunity to evaluate whether trust is well placed. Visual design alone cannot create those conditions."
+      },
+      {
+        "id": "dth-045",
+        "type": "image",
+        "content": "/blog/designing-trust-in-health/fig-08.webp",
+        "metadata": {
+          "alt": "Concentric rings, from the centre outwards: information (truthful explanations), experience (respectful encounters), institution (accountable practice), trust (grounds for confidence)",
+          "caption": "Proposed relationship between trustworthy service and communication."
+        }
+      },
+      {
+        "id": "dth-046",
+        "type": "text",
+        "content": "I regard specialist medicine as a domain in which designers can make an important contribution to the surrounding professional services. Their work includes the articulation of expertise, the organisation of information, the design of service encounters and the sensitive representation of matters that carry considerable significance for families."
+      },
+      {
+        "id": "dth-047",
+        "type": "text",
+        "content": "I would measure the work by whether people have a clearer understanding of their situation and the appropriate possibilities for their next encounter with a clinical professional. The deeper responsibility is the same as in the design of other consequential systems: respect the human being whose life is touched by the choices we make. Design deserves trust only when it helps the institution honour that responsibility."
+      },
+      {
+        "id": "dth-048",
+        "type": "text",
+        "content": "*Dignity is not a marketing strategy; it is a responsibility.*"
+      },
+      {
+        "id": "dth-049",
+        "type": "heading",
+        "content": "References",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "dth-050",
+        "type": "text",
+        "content": "[1] Onora O’Neill. A Question of Trust, Reith Lectures 2002, lecture 5. [downloads.bbc.co.uk](https://downloads.bbc.co.uk/rmhttp/radio4/transcripts/20020501_reith.pdf)"
+      },
+      {
+        "id": "dth-051",
+        "type": "text",
+        "content": "[2] AAOS. Surgical Management of Osteoarthritis of the Knee, 2022; robotics in total knee arthroplasty. [aaos.org](https://www.aaos.org/globalassets/quality-and-practice-resources/surgical-management-knee/smoak2cpg.pdf#page=61)"
+      },
+      {
+        "id": "dth-052",
+        "type": "text",
+        "content": "[3] AHRQ. The SHARE Approach: Essential Steps of Shared Decision Making. [ahrq.gov](https://www.ahrq.gov/health-literacy/professional-training/shared-decision/tools/share-poster.html)"
+      },
+      {
+        "id": "dth-053",
+        "type": "heading",
+        "content": "Research and authorship note",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "dth-054",
+        "type": "text",
+        "content": "Personal accounts and project interests derive from the author interview. The diagrams, pull quotes and studio briefs are editorially developed conceptual proposals. No project performance or institutional partnership is asserted without evidence. The cover is an AI-generated conceptual illustration. Research sources checked 30 December 2026."
+      }
+    ]
+  },
+  {
+    "id": "canon-016",
+    "title": "The Answer, Not the Link",
+    "excerpt": "On conversational discovery, epistemic power and preserving the plurality of knowledge in the age of AI.",
+    "date": "December 30, 2026",
+    "readTime": "7 min read",
+    "tags": [
+      "AI/ML",
+      "Indian Knowledge Systems",
+      "Design Education"
+    ],
+    "category": "DPI & Governance",
+    "slug": "the-answer-not-the-link",
+    "image": "/blog/the-answer-not-the-link/cover.jpg",
+    "content": [
+      {
+        "id": "anl-001",
+        "type": "heading",
+        "content": "I. A Conversation Before a Choice",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "anl-002",
+        "type": "text",
+        "content": "In 2023 I used AI-assisted inquiry while trying to identify an appropriate eye surgery clinic in Bengaluru. The experience illustrates a shift in how I approach researching choices. Rather than only assembling a list of websites, I can articulate a question, refine the criteria and explore the landscape through a conversation. I do not imply that an AI recommendation established the clinical suitability of a particular provider."
+      },
+      {
+        "id": "anl-003",
+        "type": "text",
+        "content": "This approach has since become part of everyday professional research. I use AI to explore unfamiliar domains, synthesise information, identify further questions and generate alternative perspectives. It is a powerful way to begin understanding, and an equally important reason to verify the answers independently."
+      },
+      {
+        "id": "anl-004",
+        "type": "image",
+        "content": "/blog/the-answer-not-the-link/fig-01.webp",
+        "metadata": {
+          "alt": "Diagram: question (articulate a need), then conversation (refine criteria and options), then verification (consult appropriate sources), then judgement (make an informed choice)",
+          "caption": "Conceptual inquiry path; not a clinical decision tool."
+        }
+      },
+      {
+        "id": "anl-005",
+        "type": "text",
+        "content": "The distinction matters: a system capable of producing a useful shortlist is not necessarily capable of establishing the quality of a medical institution, a historical claim or an engineering decision. A designer should recognise where conversational assistance ends and domain-specific evidence and judgement begin. The earlier essay on discoverability, [Article 015, Being Found](/blog/being-found), considers how work enters these pathways."
+      },
+      {
+        "id": "anl-006",
+        "type": "text",
+        "content": "*An answer is the beginning of judgement, not its replacement.*"
+      },
+      {
+        "id": "anl-007",
+        "type": "heading",
+        "content": "II. A Different Economy of Attention",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "anl-008",
+        "type": "text",
+        "content": "A ranked list makes sources visible as distinct destinations. A synthesised answer may make the relationships between claims easier to understand, but it may also make the sources less visible. The person can obtain useful information without necessarily visiting the institution that produced it."
+      },
+      {
+        "id": "anl-009",
+        "type": "text",
+        "content": "The 2025 Pew study of US Google browsing identified a lower frequency of clicks on conventional results when an AI summary appeared, 8% rather than 15% of visits [1]. This is not proof that the summary caused all of the difference, nor a measure of every answer-engine interaction. It indicates that designers should take the changing relationship between answers and source visits seriously."
+      },
+      {
+        "id": "anl-010",
+        "type": "image",
+        "content": "/blog/the-answer-not-the-link/fig-02.webp",
+        "metadata": {
+          "alt": "Diagram: ranked retrieval (separate resources; reader navigates) alongside synthesised answer (combined claims; sources must remain traceable)",
+          "caption": "Different modes can coexist; the comparison is conceptual."
+        }
+      },
+      {
+        "id": "anl-011",
+        "type": "text",
+        "content": "Being cited in an answer is therefore a possible new dimension of discoverability. It is not necessarily more valuable than being visited, and the system’s choice to cite someone does not confer genuine authority. The question for a practitioner is how to make useful knowledge identifiable and inspectable even when access begins through another system."
+      },
+      {
+        "id": "anl-012",
+        "type": "text",
+        "content": "*Visibility is not the same as epistemic authority.*"
+      },
+      {
+        "id": "anl-013",
+        "type": "heading",
+        "content": "III. Authority Is Not a Ranking Signal",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "anl-014",
+        "type": "text",
+        "content": "It is tempting to imagine that a machine will consistently prefer the most truthful expert, or that clear structure guarantees citation. Retrieval and generation systems depend on changing combinations of indexing, relevance, ranking and model behaviours. They can produce misleading attributions, conflate sources or repeat confident claims unsupported by evidence."
+      },
+      {
+        "id": "anl-015",
+        "type": "text",
+        "content": "*A proposed claim-level documentation framework.*\n**Claim.** A precise statement\n**Basis.** Source or direct evidence\n**Context.** Scope and conditions\n**Review.** Correction and uncertainty"
+      },
+      {
+        "id": "anl-016",
+        "type": "text",
+        "content": "Google acknowledged unusual and erroneous AI Overviews after its US launch in May 2024 [2]. That episode is a reminder that the appearance of a synthesis should not imply that the underlying sources have been evaluated as a careful human expert would evaluate them."
+      },
+      {
+        "id": "anl-017",
+        "type": "text",
+        "content": "What should an author do? I would make claims precise, expose their sources, document original work, acknowledge uncertainties and provide enough context for a reader to check the reasoning. This is a commitment to trustworthiness regardless of whether an algorithm rewards it. In [Article 019, Authority in the Age of Generated Content](/blog/authority-in-the-age-of-generated-content) I develop the related question of the accountable human voice. An author need not write for a machine at the expense of a person."
+      },
+      {
+        "id": "anl-018",
+        "type": "text",
+        "content": "*Write to be checked, not merely quoted.*"
+      },
+      {
+        "id": "anl-019",
+        "type": "heading",
+        "content": "IV. The Risk of the Single Answer",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "anl-020",
+        "type": "text",
+        "content": "I have encountered AI systems misrepresenting matters I know better through my own experience: Indian philosophy, history, religious traditions and questions of architecture and construction. I am not claiming a measured bias across every model; these encounters are reasons to investigate rather than reasons to accept or reject a technology wholesale."
+      },
+      {
+        "id": "anl-021",
+        "type": "image",
+        "content": "/blog/the-answer-not-the-link/fig-03.webp",
+        "metadata": {
+          "alt": "Diagram: contested question (make disagreement visible) branches into position A (reason and supporting sources), position B (reason and supporting sources) and uncertainty (explain unresolved issues)",
+          "caption": "Proposed presentation of a genuine dispute, not an obligation to balance unsupported claims."
+        }
+      },
+      {
+        "id": "anl-022",
+        "type": "text",
+        "content": "When an answer is smoothly composed, it can conceal the difference between an agreed fact, an interpretation and an unresolved disagreement. It can also make cultural assumptions difficult to identify. For issues where legitimate schools of thought disagree, the system should help a reader understand both their positions and the grounds on which they make their claims."
+      },
+      {
+        "id": "anl-023",
+        "type": "text",
+        "content": "The danger is not that an answer exists. It is that a seemingly authoritative voice can obscure the process of selecting, interpreting and excluding material. The designer should distinguish well-established findings from genuine disputes, rather than manufacture false balance for settled facts. An answer must invite scrutiny proportional to its consequences."
+      },
+      {
+        "id": "anl-024",
+        "type": "text",
+        "content": "*A synthesis should not erase its own conditions.*"
+      },
+      {
+        "id": "anl-025",
+        "type": "heading",
+        "content": "V. Indian Knowledge and Ways of Thinking",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "anl-026",
+        "type": "text",
+        "content": "My concern is not only the representation of Indian knowledge as a collection of facts. It is the representation of its ways of thinking: concepts, logic, methods of argument, interpretive traditions and the distinct questions that have occupied its intellectual schools."
+      },
+      {
+        "id": "anl-027",
+        "type": "text",
+        "content": "*A proposed framework for representing knowledge in context.*\n**Primary material.** Texts, language and provenance\n**Interpretation.** Distinct philosophical traditions\n**Reasoning.** Logic, concepts and argument\n**Lived context.** Practitioners and historical setting"
+      },
+      {
+        "id": "anl-028",
+        "type": "text",
+        "content": "The Indian philosophical literature contains diverse accounts of pramāṇas, or means of knowledge. Nyāya, for instance, distinguishes perception, inference, comparison and testimony, while other schools differ in the means they accept and how they understand them [3]. That diversity is significant for the design of knowledge systems."
+      },
+      {
+        "id": "anl-029",
+        "type": "text",
+        "content": "A system that translates everything into familiar categories may make a text accessible while also losing its conceptual organisation. I would want primary sources, regional languages, qualified practitioners and multiple interpretations to be available alongside clear explanations. Digitisation is important, but it is not sufficient: translation, source provenance, scholarly debate and the ability to question an interpretation are equally necessary. The larger cultural argument appears in [Article 010, Designing from Goa](/blog/designing-from-goa)."
+      },
+      {
+        "id": "anl-030",
+        "type": "text",
+        "content": "*Preserve the logic of a tradition, not only its vocabulary.*"
+      },
+      {
+        "id": "anl-031",
+        "type": "heading",
+        "content": "VI. AI as Strategic Infrastructure",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "anl-032",
+        "type": "text",
+        "content": "For India, the ability to develop and govern its own AI capabilities is an important question of sovereignty. I regard AI infrastructure as particularly consequential where it supports public institutions, national security, scientific work or sensitive citizen services. Sovereignty is not the same as isolation from the wider world."
+      },
+      {
+        "id": "anl-033",
+        "type": "image",
+        "content": "/blog/the-answer-not-the-link/fig-04.webp",
+        "metadata": {
+          "alt": "Diagram: accountable AI infrastructure (capability and governance) branches into compute (dependable access), knowledge (quality data and languages) and evaluation (security, rights and reliability)",
+          "caption": "Proposed capability dimensions informed by IndiaAI policy [4–5]."
+        }
+      },
+      {
+        "id": "anl-034",
+        "type": "text",
+        "content": "The IndiaAI Mission approved in March 2024 identifies shared computing capacity, indigenous foundational models, datasets and responsible AI capabilities among its objectives [4]. The 2025 governance guidelines also articulate responsible adoption across sectors [5]. These are policy initiatives; their announcement should not be confused with evidence that every capability or safeguard has already been achieved."
+      },
+      {
+        "id": "anl-035",
+        "type": "text",
+        "content": "I would evaluate sovereignty through the ability to choose and govern models, data access, deployment and evaluation, while protecting citizens’ rights and enabling interoperability. An indigenous system can still reproduce misinformation or unjust outcomes. Design leadership must engage technical specialists, public institutions and affected communities. The population-scale perspective is developed in [Article 007, At the Scale of a Billion](/blog/at-the-scale-of-a-billion)."
+      },
+      {
+        "id": "anl-036",
+        "type": "text",
+        "content": "*Sovereignty requires the capacity to govern, not just to possess.*"
+      },
+      {
+        "id": "anl-037",
+        "type": "heading",
+        "content": "VII. Studio: Audit an Answer",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "anl-038",
+        "type": "text",
+        "content": "Students could compare the outputs of several publicly available answer engines on a set of carefully chosen, non-sensitive questions about Indian culture, public information or design. The questions should span straightforward facts, domain-specific concepts and genuine scholarly disagreements."
+      },
+      {
+        "id": "anl-039",
+        "type": "text",
+        "content": "For each answer, they would identify factual claims, open the cited sources, verify whether the sources support those claims and record omissions, uncertainty and plausible alternative interpretations. Domain specialists should review the evaluation criteria. The students should avoid treating the answers of one system as the ground truth for another."
+      },
+      {
+        "id": "anl-040",
+        "type": "image",
+        "content": "/blog/the-answer-not-the-link/fig-05.webp",
+        "metadata": {
+          "alt": "Diagram: query (define a bounded question), then trace (inspect sources and claims), then evaluate (review with domain expertise), then design (improve evidence visibility)",
+          "caption": "Proposed educational audit; not a completed comparative study."
+        }
+      },
+      {
+        "id": "anl-041",
+        "type": "text",
+        "content": "The deliverable would be a small evidence-based evaluation and a prototype for presenting claims, sources and competing interpretations more intelligibly. Repeatability matters: record the tool, date and query, and acknowledge that outputs can vary. This exercise would teach information architecture, source analysis, the limits of automated inference and intellectual responsibility together, rather than presenting AI use as a mere productivity skill."
+      },
+      {
+        "id": "anl-042",
+        "type": "text",
+        "content": "*Teach students to investigate the answer.*"
+      },
+      {
+        "id": "anl-043",
+        "type": "heading",
+        "content": "VIII. Keep the Reader Free to Think",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "anl-044",
+        "type": "text",
+        "content": "I value the speed with which AI can help me explore a complex question. But ease of access should not be allowed to undermine the ability to think independently. The purpose of an answer should be to give a person a better starting point for understanding, not to foreclose the possibility of thought."
+      },
+      {
+        "id": "anl-045",
+        "type": "image",
+        "content": "/blog/the-answer-not-the-link/fig-06.webp",
+        "metadata": {
+          "alt": "Concentric rings, from the centre outwards: answer (immediate understanding), sources (traceable evidence), plurality (context and alternatives), agency (independent judgement)",
+          "caption": "Proposed relationship between answer and critical inquiry."
+        }
+      },
+      {
+        "id": "anl-046",
+        "type": "text",
+        "content": "There are situations where a short answer is appropriate. There are others where context, uncertainty, dissent or the importance of consulting a professional must become visible. A design that ignores these distinctions treats every knowledge problem as though it were a simple factual lookup."
+      },
+      {
+        "id": "anl-047",
+        "type": "text",
+        "content": "The ambition I have for knowledge systems is not that they offer a single universally authoritative voice. It is that they make knowledge available while sustaining the institutional and intellectual conditions through which people can challenge, deepen and revise it. A reader should retain the freedom to examine the answer and go beyond it."
+      },
+      {
+        "id": "anl-048",
+        "type": "text",
+        "content": "*The answer should keep the door to inquiry open.*"
+      },
+      {
+        "id": "anl-049",
+        "type": "heading",
+        "content": "References",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "anl-050",
+        "type": "text",
+        "content": "[1] Pew Research Center. Google AI summaries and link clicks, 22 July 2025. [pewresearch.org](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)"
+      },
+      {
+        "id": "anl-051",
+        "type": "text",
+        "content": "[2] Google. AI Overviews: About last week, 30 May 2024. [blog.google](https://blog.google/products-and-platforms/products/search/ai-overviews-update-may-2024/)"
+      },
+      {
+        "id": "anl-052",
+        "type": "text",
+        "content": "[3] Stanford Encyclopedia of Philosophy. Epistemology in Classical Indian Philosophy. [plato.stanford.edu](https://plato.stanford.edu/entries/epistemology-india/)"
+      },
+      {
+        "id": "anl-053",
+        "type": "text",
+        "content": "[4] Press Information Bureau. Cabinet approval of IndiaAI Mission, 7 March 2024. [pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2012355&lang=1&reg=3)"
+      },
+      {
+        "id": "anl-054",
+        "type": "text",
+        "content": "[5] Press Information Bureau. India AI Governance Guidelines, November 2025. [pib.gov.in](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2186639&lang=2&reg=3)"
+      },
+      {
+        "id": "anl-055",
+        "type": "heading",
+        "content": "Research and authorship note",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "anl-056",
+        "type": "text",
+        "content": "Personal accounts and project interests derive from the author interview. The diagrams, pull quotes and studio briefs are editorially developed conceptual proposals. No project performance or institutional partnership is asserted without evidence. The cover is an AI-generated conceptual illustration. Research sources checked 30 December 2026."
+      }
+    ]
+  },
+  {
+    "id": "canon-015",
+    "title": "Being Found",
+    "excerpt": "On discoverability as a design responsibility, and the changing pathways between meaningful work and the people who need it.",
+    "date": "December 30, 2026",
+    "readTime": "8 min read",
+    "tags": [
+      "Human Factors",
+      "Public Systems",
+      "Design Education"
+    ],
+    "category": "DPI & Governance",
+    "slug": "being-found",
+    "image": "/blog/being-found/cover.jpg",
+    "content": [
+      {
+        "id": "bfd-001",
+        "type": "heading",
+        "content": "I. The Work That No One Finds",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "bfd-002",
+        "type": "text",
+        "content": "A work may be carefully designed, genuinely useful and worthy of a much larger audience, yet remain difficult to discover. I have encountered this question in Parv Darshini, Predict and Immune. These are examples from my own professional experience, rather than a claim about their measured search traffic or commercial performance."
+      },
+      {
+        "id": "bfd-003",
+        "type": "text",
+        "content": "A designer is usually asked to consider what happens once a person encounters a product. But there is another sequence that precedes the encounter: recognising a need, knowing what to ask, finding possible sources, developing confidence and deciding whether to engage. Every one of those steps can place obstacles between a person and a useful service."
+      },
+      {
+        "id": "bfd-004",
+        "type": "image",
+        "content": "/blog/being-found/fig-01.webp",
+        "metadata": {
+          "alt": "Diagram: need (a question arises), then discovery (suitable work becomes visible), then understanding (the relevance becomes clear), then action (a person can choose)",
+          "caption": "A conceptual journey from need to meaningful encounter."
+        }
+      },
+      {
+        "id": "bfd-005",
+        "type": "text",
+        "content": "The work of discoverability therefore belongs within the design brief, rather than being a promotional exercise undertaken once the product has been completed. It extends from the way we describe the work to the way it can be understood by people and by the systems through which people find information. This is as important to a public institution or rural enterprise as it is to a commercial product."
+      },
+      {
+        "id": "bfd-006",
+        "type": "text",
+        "content": "*The path of arrival is part of the work.*"
+      },
+      {
+        "id": "bfd-007",
+        "type": "heading",
+        "content": "II. From Searching to Conversing",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "bfd-008",
+        "type": "text",
+        "content": "Increasingly, I find that people arrive at choices by engaging in a conversation with AI rather than by issuing an isolated search query. They may describe a problem, add personal constraints, request alternatives and refine their understanding over several turns. A website is no longer necessarily the first destination."
+      },
+      {
+        "id": "bfd-009",
+        "type": "text",
+        "content": "There is emerging quantitative evidence for this change. A 2025 NBER study of consumer ChatGPT usage estimated that roughly 49% of messages were requests for information or clarification, 40% involved producing outputs or undertaking tasks, and 11% were expressive [1]. This is a classification of messages, not a measurement of the proportion of searches that have migrated to AI."
+      },
+      {
+        "id": "bfd-010",
+        "type": "image",
+        "content": "/blog/being-found/fig-02.webp",
+        "metadata": {
+          "alt": "Bar chart of visits on which a traditional search result was clicked: 8% with an AI summary, 15% without one",
+          "caption": "Traditional result clicks per visit: Pew, US panel, March 2025 [2]."
+        }
+      },
+      {
+        "id": "bfd-011",
+        "type": "text",
+        "content": "A separate Pew Research Center analysis tracked Google browsing among 900 US adults in March 2025. Traditional results were clicked on 8% of visits with an AI summary, compared with 15% without one; links within the summaries were clicked on 1% of such visits [2]. The comparison is observational and US-specific. Neither study establishes that search engines have ceased to matter in India."
+      },
+      {
+        "id": "bfd-012",
+        "type": "text",
+        "content": "A 2026 Adobe survey of more than 5,000 US respondents found that 39% reported having used AI for online shopping [7]. That is self-reported use, not a share of purchases or a global estimate. It offers more direct evidence of AI entering consumer choice."
+      },
+      {
+        "id": "bfd-013",
+        "type": "text",
+        "content": "The design implication is to consider the entire process of discovery and synthesis, not merely a position in a ranked list. I examine the responsibility of answer engines in [Article 016, The Answer, Not the Link](/blog/the-answer-not-the-link)."
+      },
+      {
+        "id": "bfd-014",
+        "type": "text",
+        "content": "*Discovery is becoming a conversation as well as a search.*"
+      },
+      {
+        "id": "bfd-015",
+        "type": "heading",
+        "content": "III. Ranganathan and the Duty of Arrival",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "bfd-016",
+        "type": "text",
+        "content": "In 1931 S. R. Ranganathan articulated five organising principles of library science [3]. They concern the use of books, the relationship between books and their readers, the reader’s time and the continuing growth of the library. The insight is not that a digital search system is literally a librarian, but that access is an indispensable part of a knowledge institution."
+      },
+      {
+        "id": "bfd-017",
+        "type": "text",
+        "content": "*Contemporary design interpretation of Ranganathan’s principles [3].*\n**Use.** Make knowledge genuinely useful\n**Pairing.** Connect the right work and reader\n**Time.** Remove unnecessary effort\n**Growth.** Maintain and improve the collection"
+      },
+      {
+        "id": "bfd-018",
+        "type": "text",
+        "content": "I find this particularly relevant when a well-made object or an informed voice remains unavailable to the person who needs it. The design of an index, classification, title or cross-reference is not a lesser activity than the creation of the information itself. It determines whether the work is able to enter another person’s life."
+      },
+      {
+        "id": "bfd-019",
+        "type": "text",
+        "content": "Search engines and AI systems are technical intermediaries with changing retrieval and ranking mechanisms. They do not understand or serve people in a human sense. But treating their requirements as a design constraint helps us create legible, accurately described material. It is a metaphor for an additional reader, not a justification for giving the machine precedence over human beings."
+      },
+      {
+        "id": "bfd-020",
+        "type": "text",
+        "content": "*A useful collection must also be accessible.*"
+      },
+      {
+        "id": "bfd-021",
+        "type": "heading",
+        "content": "IV. Structure Is Legibility",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "bfd-022",
+        "type": "text",
+        "content": "A clear information architecture helps the person who arrives at a website understand where they are and what they can do next. It also makes the subject and relationships of pages easier for retrieval systems to interpret. Clear names, meaningful headings, descriptive links and coherent organisation serve both purposes."
+      },
+      {
+        "id": "bfd-023",
+        "type": "image",
+        "content": "/blog/being-found/fig-03.webp",
+        "metadata": {
+          "alt": "Diagram: meaningful content (accurate and human-centred) branches into architecture (names and relationships), technical access (crawlable, reliable pages) and evidence (documented claims)",
+          "caption": "A proposed site-level discoverability model."
+        }
+      },
+      {
+        "id": "bfd-024",
+        "type": "text",
+        "content": "In developing UX8 and associated initiatives, I have been concerned with audience needs, project documentation, categories and the connections between bodies of work. I am still experimenting with the discipline. A portfolio is not merely an archive of completed projects; it should explain the relationships between the practitioner’s domains, ongoing questions and the evidence of work."
+      },
+      {
+        "id": "bfd-025",
+        "type": "text",
+        "content": "Technical foundations also matter: accessible textual content, crawlable links, appropriate metadata, reliable delivery and structured data that accurately represents what is visible to a visitor. Google’s own advice for AI-enabled search retains the importance of established SEO practices [4]. These are conditions of eligibility and legibility, not a guarantee of ranking or citation. The designer must avoid promising what a retrieval system cannot be controlled to deliver."
+      },
+      {
+        "id": "bfd-026",
+        "type": "text",
+        "content": "*Make meaning explicit before pursuing visibility.*"
+      },
+      {
+        "id": "bfd-027",
+        "type": "heading",
+        "content": "V. Authentic Results Should Not Look Paid",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "bfd-028",
+        "type": "text",
+        "content": "I want authentic search results to look authentic. The concern is not that an institution should never pay to communicate its work. Transparent advertising can be a legitimate way to make people aware of a service. The problem arises when sponsorship masquerades as independent recommendation, or when a designer attempts to manufacture the appearance of authority."
+      },
+      {
+        "id": "bfd-029",
+        "type": "text",
+        "content": "Artificial reviews, fabricated credentials, misleading titles and links purchased to manipulate ranking are inconsistent with the kind of trust I wish to create. Google’s guidance explicitly warns against artificial linking schemes [5]. More importantly, these practices mislead human beings even when a particular system fails to detect them."
+      },
+      {
+        "id": "bfd-030",
+        "type": "image",
+        "content": "/blog/being-found/fig-04.webp",
+        "metadata": {
+          "alt": "Diagram: earned visibility (real relevance, evidence and independent recognition) alongside paid visibility (legitimate when sponsorship is clearly disclosed)",
+          "caption": "Two legitimate but distinct routes to visibility; deception crosses the boundary."
+        }
+      },
+      {
+        "id": "bfd-031",
+        "type": "text",
+        "content": "The distinction between an advertisement and an organic result must be legible. A person should be able to understand why a recommendation appears, what evidence supports it and whether a commercial relationship is relevant. In the case of public services and healthcare, confusing these categories can have consequences far beyond marketing. The principle of trustworthiness is explored further in [Article 017, Designing Trust in Health](/blog/designing-trust-in-health)."
+      },
+      {
+        "id": "bfd-032",
+        "type": "text",
+        "content": "*The appearance of authority must not substitute for authority.*"
+      },
+      {
+        "id": "bfd-033",
+        "type": "heading",
+        "content": "VI. Findability as a Civic Responsibility",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "bfd-034",
+        "type": "text",
+        "content": "Government schemes, legal procedures, agricultural knowledge and local professional services can be difficult to discover even when relevant information exists. A citizen who does not know the institution’s terminology may be unable to formulate the search that leads to the correct page. Language, connectivity and familiarity compound that difficulty."
+      },
+      {
+        "id": "bfd-035",
+        "type": "text",
+        "content": "*Proposed public-service discovery requirements.*\n**Language.** Search using familiar expressions\n**Navigation.** Clear institutional names and routes\n**Assistance.** Trusted people and alternative channels\n**Verification.** Recognisable official sources"
+      },
+      {
+        "id": "bfd-036",
+        "type": "text",
+        "content": "I have discussed the burden of navigating institutions in [Article 005, The Underserved Citizen](/blog/the-underserved-citizen) and the different forms of assistance required in [Article 009, Adhikāra-Bheda: Inclusion, Done Honestly](/blog/adhikara-bheda-inclusion-done-honestly). Finding information is part of that burden. A person using a regional language, an inexpensive device or asking for help from someone else should not be treated as an exceptional case."
+      },
+      {
+        "id": "bfd-037",
+        "type": "text",
+        "content": "The UK Government Service Manual, for example, connects digital service design with user research, accessibility, naming, measurement and assisted access [6]. Its context cannot simply be imported into India, but those relationships are worth studying. The challenge here is to create discovery pathways which recognise the plurality of our languages, geographies and institutional realities."
+      },
+      {
+        "id": "bfd-038",
+        "type": "text",
+        "content": "*A right that cannot be found is harder to exercise.*"
+      },
+      {
+        "id": "bfd-039",
+        "type": "heading",
+        "content": "VII. Studio: The Design of Arrival",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "bfd-040",
+        "type": "text",
+        "content": "In a Svadharma field studio, students could identify a real public-information need in a village or district, working with people and authorised institutions. They would examine the words people use to describe the need, the routes through which they seek help and which sources are accessible to them."
+      },
+      {
+        "id": "bfd-041",
+        "type": "text",
+        "content": "The proposed design work would include an information architecture, a source-verification approach and a multilingual prototype. Students would compare results obtained through conventional search, AI-assisted discovery and human assistance using transparent, documented methods. They should not enter sensitive personal information into external services."
+      },
+      {
+        "id": "bfd-042",
+        "type": "image",
+        "content": "/blog/being-found/fig-05.webp",
+        "metadata": {
+          "alt": "Diagram: listen (learn people’s actual language), then map (trace discovery paths), then prototype (design accessible arrival), then evaluate (test comprehension and trust)",
+          "caption": "Proposed educational studio; no claim of deployment."
+        }
+      },
+      {
+        "id": "bfd-043",
+        "type": "text",
+        "content": "Evaluation should not stop at search impressions. Can someone reach an authoritative source, understand their next legitimate step and recognise who produced the information? Are misleading alternatives presented as equivalent? We would test the experience with willing participants, using fictional or approved public-service scenarios. Success is not merely the ability to attract a visit; it is the ability to support informed action."
+      },
+      {
+        "id": "bfd-044",
+        "type": "text",
+        "content": "*Measure whether people find the right thing.*"
+      },
+      {
+        "id": "bfd-045",
+        "type": "heading",
+        "content": "VIII. The Work Continues After Publication",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "bfd-046",
+        "type": "text",
+        "content": "A body of work grows across years. The designer must maintain meaningful relationships between its parts, revise inaccurate information and make new contributions legible within the existing collection. This is why I want my essays and projects to refer to one another rather than repeat everything independently."
+      },
+      {
+        "id": "bfd-047",
+        "type": "image",
+        "content": "/blog/being-found/fig-06.webp",
+        "metadata": {
+          "alt": "Concentric rings, from the centre outwards: work (original contribution), structure (meaningful organisation), discovery (trusted pathways), use (actual human benefit)",
+          "caption": "A proposed stewardship model for discovery."
+        }
+      },
+      {
+        "id": "bfd-048",
+        "type": "text",
+        "content": "Discoverability requires an ongoing commitment to evidence, technical care and communication. I would evaluate it using both quantitative measures, such as relevant queries and observed arrival routes, and qualitative evidence about the needs people were trying to meet. Raw traffic is not the same as usefulness; a ranking is not the same as trust."
+      },
+      {
+        "id": "bfd-049",
+        "type": "text",
+        "content": "My ambition is not to capture attention for its own sake. It is to create pathways through which meaningful work, whether in design, public service, cultural knowledge or local enterprise, can become available to the people who need it. The next essay considers what happens when the path leads not to the original work but to an answer generated on its behalf."
+      },
+      {
+        "id": "bfd-050",
+        "type": "text",
+        "content": "*Being found is part of being useful.*"
+      },
+      {
+        "id": "bfd-051",
+        "type": "heading",
+        "content": "References",
+        "metadata": {
+          "level": 2
+        }
+      },
+      {
+        "id": "bfd-052",
+        "type": "text",
+        "content": "[1] Chatterji et al. How People Use ChatGPT. NBER Working Paper 34255, September 2025. [nber.org](https://www.nber.org/papers/w34255)"
+      },
+      {
+        "id": "bfd-053",
+        "type": "text",
+        "content": "[2] Pew Research Center. Google users are less likely to click on links when an AI summary appears, July 2025. [pewresearch.org](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)"
+      },
+      {
+        "id": "bfd-054",
+        "type": "text",
+        "content": "[3] S. R. Ranganathan. The Five Laws of Library Science, 1931. Catalogue and digitised edition. [discover.library.unt.edu](https://discover.library.unt.edu/catalog/b5729809)"
+      },
+      {
+        "id": "bfd-055",
+        "type": "text",
+        "content": "[4] Google Search Central. Optimizing your website for generative AI features. [developers.google.com](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)"
+      },
+      {
+        "id": "bfd-056",
+        "type": "text",
+        "content": "[5] Google Search Central. Site position FAQ; unnatural links guidance. [developers.google.com](https://developers.google.com/search/help/site-position-in-search-faq)"
+      },
+      {
+        "id": "bfd-057",
+        "type": "text",
+        "content": "[6] Government Digital Service. GOV.UK Service Manual. [gov.uk](https://www.gov.uk/service-manual)"
+      },
+      {
+        "id": "bfd-058",
+        "type": "text",
+        "content": "[7] Adobe Digital Insights. AI traffic surge and retail search visibility, 2026; survey of US consumers. [business.adobe.com](https://business.adobe.com/blog/ai-traffic-surge-retail-sites-not-machine-readable)"
+      },
+      {
+        "id": "bfd-059",
+        "type": "heading",
+        "content": "Research and authorship note",
+        "metadata": {
+          "level": 3
+        }
+      },
+      {
+        "id": "bfd-060",
+        "type": "text",
+        "content": "Personal accounts and project interests derive from the author interview. The diagrams, pull quotes and studio briefs are editorially developed conceptual proposals. No project performance or institutional partnership is asserted without evidence. The cover is an AI-generated conceptual illustration. Research sources checked 30 December 2026."
+      }
+    ]
+  },
+  {
     "id": "canon-014",
     "title": "Ashram-Making",
     "excerpt": "Imagining a residential design institution in which living, action, belief and professional practice become coherent.",
@@ -3024,7 +5135,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "asb-020",
         "type": "text",
-        "content": "Imagine a citizen arriving at a centre after travelling a long distance, without her own smartphone. That is a design scenario, not a person I claim to have interviewed. Test the full journey with such circumstances in mind, not only the successful transaction. As I argue in Article 015, Being Found, discovery and arrival are part of delivery itself."
+        "content": "Imagine a citizen arriving at a centre after travelling a long distance, without her own smartphone. That is a design scenario, not a person I claim to have interviewed. Test the full journey with such circumstances in mind, not only the successful transaction. As I argue in [Article 015, Being Found](/blog/being-found), discovery and arrival are part of delivery itself."
       },
       {
         "id": "asb-021",
@@ -3575,7 +5686,7 @@ export const canonPosts: BlogPost[] = [
       {
         "id": "asb-116",
         "type": "text",
-        "content": "Rural Karnataka and Goa observations are the author’s reported experiences; they are not representative studies. No claim is made that the author designed UPI, Aadhaar, CoWIN or the cited digital infrastructure. The illustrations, numerical scenarios, dimensions, teaching proposals and evaluation matrix are conceptual; the cover is AI-generated. The studio is fictional and requires qualified review. Sources checked 27 December 2026. Philosophical concepts are contemporary interpretations, not prescriptive religious or legal claims. Articles 015 and 024, mentioned in the text, are not yet published on this site."
+        "content": "Rural Karnataka and Goa observations are the author’s reported experiences; they are not representative studies. No claim is made that the author designed UPI, Aadhaar, CoWIN or the cited digital infrastructure. The illustrations, numerical scenarios, dimensions, teaching proposals and evaluation matrix are conceptual; the cover is AI-generated. The studio is fictional and requires qualified review. Sources checked 27 December 2026. Philosophical concepts are contemporary interpretations, not prescriptive religious or legal claims. Article 024, mentioned in the text, is not yet published on this site."
       }
     ]
   },
